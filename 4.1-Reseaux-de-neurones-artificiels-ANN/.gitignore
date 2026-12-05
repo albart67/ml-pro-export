@@ -1,0 +1,9 @@
+.venv
+CORRECTIONS
+TESTS
+__pycache__/
+pyproject.toml
+uv.lock
+datasets/cifar-10-python.tar.gz
+datasets/cifar-10-batches-py
+datasets/coursera

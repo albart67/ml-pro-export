@@ -1,0 +1,9 @@
+name: MLproject_demo
+
+conda_env: conda.yaml
+
+entry_points:
+  main:
+    parameters:
+      n_estimators: {type: int, default: 100}
+    command: "python train.py --n_estimators {n_estimators}"

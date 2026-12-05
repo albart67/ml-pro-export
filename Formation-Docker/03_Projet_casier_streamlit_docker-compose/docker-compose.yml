@@ -1,0 +1,10 @@
+services:
+  app-streamlit:
+    build: .
+    image: mon_super_casier_image:1.0
+    ports:
+      - "8501:8501"
+    volumes:
+      - ./med_donnes:/data
+    restart: unless-stopped
+  

@@ -1,0 +1,1025 @@
+2025-03-11 17:54:06,334 - INFO - Produit TOY-001-BLUE ajouté à la file d'attente de assemblage.
+2025-03-11 17:54:06,335 - INFO - Produit TOY-002-RED ajouté à la file d'attente de assemblage.
+2025-03-11 17:54:06,335 - INFO - Produit TOY-003-BLUE ajouté à la file d'attente de assemblage.
+2025-03-11 17:54:06,335 - INFO - Produit TOY-004-RED ajouté à la file d'attente de assemblage.
+2025-03-11 17:54:06,335 - INFO - Produit TOY-005-RED ajouté à la file d'attente de assemblage.
+2025-03-11 17:54:06,335 - INFO - Produit TOY-006-BLUE ajouté à la file d'attente de assemblage.
+2025-03-11 17:54:06,335 - INFO - Produit TOY-007-GREEN ajouté à la file d'attente de assemblage.
+2025-03-11 17:54:06,335 - INFO - Produit TOY-008-GREEN ajouté à la file d'attente de assemblage.
+2025-03-11 17:54:06,335 - INFO - Produit TOY-009-RED ajouté à la file d'attente de assemblage.
+2025-03-11 17:54:06,335 - INFO - Produit TOY-010-BLUE ajouté à la file d'attente de assemblage.
+2025-03-11 17:54:06,532 - INFO - Produit TOY-001-BLUE a terminé l'étape assemblage en 1.92s.
+2025-03-11 17:54:06,532 - INFO - Produit TOY-001-BLUE ajouté à la file d'attente de peinture.
+2025-03-11 17:54:06,763 - INFO - Produit TOY-001-BLUE a terminé l'étape peinture en 2.28s.
+2025-03-11 17:54:06,763 - INFO - Produit TOY-001-BLUE ajouté à la file d'attente de controle_qualite.
+2025-03-11 17:54:06,878 - INFO - Produit TOY-001-BLUE a terminé l'étape controle_qualite en 1.10s.
+2025-03-11 17:54:06,879 - INFO - Produit TOY-001-BLUE ajouté à la file d'attente de emballage.
+2025-03-11 17:54:07,029 - INFO - Produit TOY-001-BLUE a terminé l'étape emballage en 1.46s.
+2025-03-11 17:54:07,147 - INFO - Produit TOY-002-RED a terminé l'étape assemblage en 1.14s.
+2025-03-11 17:54:07,147 - INFO - Produit TOY-002-RED ajouté à la file d'attente de peinture.
+2025-03-11 17:54:07,374 - INFO - Produit TOY-002-RED a terminé l'étape peinture en 2.23s.
+2025-03-11 17:54:07,375 - INFO - Produit TOY-002-RED ajouté à la file d'attente de controle_qualite.
+2025-03-11 17:54:07,443 - INFO - Produit TOY-002-RED a terminé l'étape controle_qualite en 0.63s.
+2025-03-11 17:54:07,444 - INFO - Produit TOY-002-RED ajouté à la file d'attente de emballage.
+2025-03-11 17:54:07,545 - INFO - Produit TOY-002-RED a terminé l'étape emballage en 0.99s.
+2025-03-11 17:54:07,720 - INFO - Produit TOY-003-BLUE a terminé l'étape assemblage en 1.69s.
+2025-03-11 17:54:07,720 - INFO - Produit TOY-003-BLUE ajouté à la file d'attente de peinture.
+2025-03-11 17:54:08,024 - INFO - Produit TOY-003-BLUE a terminé l'étape peinture en 3.01s.
+2025-03-11 17:54:08,024 - INFO - Produit TOY-003-BLUE ajouté à la file d'attente de controle_qualite.
+2025-03-11 17:54:08,154 - INFO - Produit TOY-003-BLUE a terminé l'étape controle_qualite en 1.25s.
+2025-03-11 17:54:08,154 - WARNING - Produit TOY-003-BLUE marqué comme défectueux, ajouté à la pile.
+2025-03-11 17:54:08,154 - INFO - Produit TOY-003-BLUE renvoyé à l'étape assemblage pour correction (tentative 2).
+2025-03-11 17:54:08,154 - INFO - Produit TOY-003-BLUE ajouté à la file d'attente de assemblage.
+2025-03-11 17:54:08,455 - INFO - Produit TOY-004-RED a terminé l'étape assemblage en 2.96s.
+2025-03-11 17:54:08,455 - INFO - Produit TOY-004-RED ajouté à la file d'attente de peinture.
+2025-03-11 17:54:08,645 - INFO - Produit TOY-004-RED a terminé l'étape peinture en 1.87s.
+2025-03-11 17:54:08,645 - INFO - Produit TOY-004-RED ajouté à la file d'attente de controle_qualite.
+2025-03-11 17:54:08,795 - INFO - Produit TOY-004-RED a terminé l'étape controle_qualite en 1.46s.
+2025-03-11 17:54:08,795 - INFO - Produit TOY-004-RED ajouté à la file d'attente de emballage.
+2025-03-11 17:54:08,856 - INFO - Produit TOY-004-RED a terminé l'étape emballage en 0.55s.
+2025-03-11 17:54:09,155 - INFO - Produit TOY-005-RED a terminé l'étape assemblage en 2.94s.
+2025-03-11 17:54:09,155 - INFO - Produit TOY-005-RED ajouté à la file d'attente de peinture.
+2025-03-11 17:54:09,541 - INFO - Produit TOY-005-RED a terminé l'étape peinture en 3.81s.
+2025-03-11 17:54:09,541 - INFO - Produit TOY-005-RED ajouté à la file d'attente de controle_qualite.
+2025-03-11 17:54:09,608 - INFO - Produit TOY-005-RED a terminé l'étape controle_qualite en 0.62s.
+2025-03-11 17:54:09,608 - INFO - Produit TOY-005-RED ajouté à la file d'attente de emballage.
+2025-03-11 17:54:09,738 - INFO - Produit TOY-005-RED a terminé l'étape emballage en 1.24s.
+2025-03-11 17:54:09,892 - INFO - Produit TOY-006-BLUE a terminé l'étape assemblage en 1.50s.
+2025-03-11 17:54:09,892 - INFO - Produit TOY-006-BLUE ajouté à la file d'attente de peinture.
+2025-03-11 17:54:10,279 - INFO - Produit TOY-006-BLUE a terminé l'étape peinture en 3.82s.
+2025-03-11 17:54:10,280 - INFO - Produit TOY-006-BLUE ajouté à la file d'attente de controle_qualite.
+2025-03-11 17:54:10,410 - INFO - Produit TOY-006-BLUE a terminé l'étape controle_qualite en 1.26s.
+2025-03-11 17:54:10,410 - INFO - Produit TOY-006-BLUE ajouté à la file d'attente de emballage.
+2025-03-11 17:54:10,467 - INFO - Produit TOY-006-BLUE a terminé l'étape emballage en 0.55s.
+2025-03-11 17:54:10,729 - INFO - Produit TOY-007-GREEN a terminé l'étape assemblage en 2.59s.
+2025-03-11 17:54:10,729 - INFO - Produit TOY-007-GREEN ajouté à la file d'attente de peinture.
+2025-03-11 17:54:11,112 - INFO - Produit TOY-007-GREEN a terminé l'étape peinture en 3.78s.
+2025-03-11 17:54:11,114 - INFO - Produit TOY-007-GREEN ajouté à la file d'attente de controle_qualite.
+2025-03-11 17:54:11,178 - INFO - Produit TOY-007-GREEN a terminé l'étape controle_qualite en 0.60s.
+2025-03-11 17:54:11,179 - INFO - Produit TOY-007-GREEN ajouté à la file d'attente de emballage.
+2025-03-11 17:54:11,275 - INFO - Produit TOY-007-GREEN a terminé l'étape emballage en 0.91s.
+2025-03-11 17:54:11,414 - INFO - Produit TOY-008-GREEN a terminé l'étape assemblage en 1.33s.
+2025-03-11 17:54:11,414 - INFO - Produit TOY-008-GREEN ajouté à la file d'attente de peinture.
+2025-03-11 17:54:11,827 - INFO - Produit TOY-008-GREEN a terminé l'étape peinture en 4.08s.
+2025-03-11 17:54:11,827 - INFO - Produit TOY-008-GREEN ajouté à la file d'attente de controle_qualite.
+2025-03-11 17:54:11,916 - INFO - Produit TOY-008-GREEN a terminé l'étape controle_qualite en 0.84s.
+2025-03-11 17:54:11,916 - INFO - Produit TOY-008-GREEN ajouté à la file d'attente de emballage.
+2025-03-11 17:54:12,038 - INFO - Produit TOY-008-GREEN a terminé l'étape emballage en 1.20s.
+2025-03-11 17:54:12,339 - INFO - Produit TOY-009-RED a terminé l'étape assemblage en 3.00s.
+2025-03-11 17:54:12,339 - INFO - Produit TOY-009-RED ajouté à la file d'attente de peinture.
+2025-03-11 17:54:12,512 - INFO - Produit TOY-009-RED a terminé l'étape peinture en 1.68s.
+2025-03-11 17:54:12,512 - INFO - Produit TOY-009-RED ajouté à la file d'attente de controle_qualite.
+2025-03-11 17:54:12,636 - INFO - Produit TOY-009-RED a terminé l'étape controle_qualite en 1.23s.
+2025-03-11 17:54:12,637 - INFO - Produit TOY-009-RED ajouté à la file d'attente de emballage.
+2025-03-11 17:54:12,743 - INFO - Produit TOY-009-RED a terminé l'étape emballage en 1.01s.
+2025-03-11 17:54:13,003 - INFO - Produit TOY-010-BLUE a terminé l'étape assemblage en 2.56s.
+2025-03-11 17:54:13,005 - INFO - Produit TOY-010-BLUE ajouté à la file d'attente de peinture.
+2025-03-11 17:54:13,264 - INFO - Produit TOY-010-BLUE a terminé l'étape peinture en 2.54s.
+2025-03-11 17:54:13,265 - INFO - Produit TOY-010-BLUE ajouté à la file d'attente de controle_qualite.
+2025-03-11 17:54:13,372 - INFO - Produit TOY-010-BLUE a terminé l'étape controle_qualite en 1.05s.
+2025-03-11 17:54:13,372 - INFO - Produit TOY-010-BLUE ajouté à la file d'attente de emballage.
+2025-03-11 17:54:13,466 - INFO - Produit TOY-010-BLUE a terminé l'étape emballage en 0.89s.
+2025-03-11 17:54:13,737 - INFO - Produit TOY-003-BLUE a terminé l'étape assemblage en 2.69s.
+2025-03-11 17:54:13,737 - INFO - Produit TOY-003-BLUE ajouté à la file d'attente de peinture.
+2025-03-11 17:54:14,192 - INFO - Produit TOY-003-BLUE a terminé l'étape peinture en 4.49s.
+2025-03-11 17:54:14,192 - INFO - Produit TOY-003-BLUE ajouté à la file d'attente de controle_qualite.
+2025-03-11 17:54:14,336 - INFO - Produit TOY-003-BLUE a terminé l'étape controle_qualite en 1.39s.
+2025-03-11 17:54:14,336 - INFO - Produit TOY-003-BLUE ajouté à la file d'attente de emballage.
+2025-03-11 17:54:14,434 - INFO - Produit TOY-003-BLUE a terminé l'étape emballage en 0.96s.
+2025-03-11 17:58:11,158 - INFO - Produit TOY-001-RED ajouté à la file d'attente de assemblage.
+2025-03-11 17:58:11,158 - INFO - Produit TOY-002-RED ajouté à la file d'attente de assemblage.
+2025-03-11 17:58:11,158 - INFO - Produit TOY-003-GREEN ajouté à la file d'attente de assemblage.
+2025-03-11 17:58:11,158 - INFO - Produit TOY-004-BLUE ajouté à la file d'attente de assemblage.
+2025-03-11 17:58:11,158 - INFO - Produit TOY-005-RED ajouté à la file d'attente de assemblage.
+2025-03-11 17:58:11,158 - INFO - Produit TOY-006-GREEN ajouté à la file d'attente de assemblage.
+2025-03-11 17:58:11,158 - INFO - Produit TOY-007-BLUE ajouté à la file d'attente de assemblage.
+2025-03-11 17:58:11,158 - INFO - Produit TOY-008-RED ajouté à la file d'attente de assemblage.
+2025-03-11 17:58:11,158 - INFO - Produit TOY-009-GREEN ajouté à la file d'attente de assemblage.
+2025-03-11 17:58:11,158 - INFO - Produit TOY-010-RED ajouté à la file d'attente de assemblage.
+2025-03-11 17:58:11,298 - INFO - Produit TOY-001-RED a terminé l'étape assemblage en 1.34s.
+2025-03-11 17:58:11,298 - INFO - Produit TOY-001-RED ajouté à la file d'attente de peinture.
+2025-03-11 17:58:11,575 - INFO - Produit TOY-001-RED a terminé l'étape peinture en 2.75s.
+2025-03-11 17:58:11,575 - INFO - Produit TOY-001-RED ajouté à la file d'attente de controle_qualite.
+2025-03-11 17:58:11,639 - INFO - Produit TOY-001-RED a terminé l'étape controle_qualite en 0.63s.
+2025-03-11 17:58:11,639 - INFO - Produit TOY-001-RED ajouté à la file d'attente de emballage.
+2025-03-11 17:58:11,780 - INFO - Produit TOY-001-RED a terminé l'étape emballage en 1.39s.
+2025-03-11 17:58:11,998 - INFO - Produit TOY-002-RED a terminé l'étape assemblage en 2.14s.
+2025-03-11 17:58:11,999 - INFO - Produit TOY-002-RED ajouté à la file d'attente de peinture.
+2025-03-11 17:58:12,282 - INFO - Produit TOY-002-RED a terminé l'étape peinture en 2.77s.
+2025-03-11 17:58:12,282 - INFO - Produit TOY-002-RED ajouté à la file d'attente de controle_qualite.
+2025-03-11 17:58:12,414 - INFO - Produit TOY-002-RED a terminé l'étape controle_qualite en 1.31s.
+2025-03-11 17:58:12,414 - INFO - Produit TOY-002-RED ajouté à la file d'attente de emballage.
+2025-03-11 17:58:12,514 - INFO - Produit TOY-002-RED a terminé l'étape emballage en 0.96s.
+2025-03-11 17:58:12,786 - INFO - Produit TOY-003-GREEN a terminé l'étape assemblage en 2.67s.
+2025-03-11 17:58:12,787 - INFO - Produit TOY-003-GREEN ajouté à la file d'attente de peinture.
+2025-03-11 17:58:13,222 - INFO - Produit TOY-003-GREEN a terminé l'étape peinture en 4.32s.
+2025-03-11 17:58:13,223 - INFO - Produit TOY-003-GREEN ajouté à la file d'attente de controle_qualite.
+2025-03-11 17:58:13,335 - INFO - Produit TOY-003-GREEN a terminé l'étape controle_qualite en 1.06s.
+2025-03-11 17:58:13,336 - INFO - Produit TOY-003-GREEN ajouté à la file d'attente de emballage.
+2025-03-11 17:58:13,404 - INFO - Produit TOY-003-GREEN a terminé l'étape emballage en 0.64s.
+2025-03-11 17:58:13,519 - INFO - Produit TOY-004-BLUE a terminé l'étape assemblage en 1.08s.
+2025-03-11 17:58:13,519 - INFO - Produit TOY-004-BLUE ajouté à la file d'attente de peinture.
+2025-03-11 17:58:13,692 - INFO - Produit TOY-004-BLUE a terminé l'étape peinture en 1.69s.
+2025-03-11 17:58:13,692 - INFO - Produit TOY-004-BLUE ajouté à la file d'attente de controle_qualite.
+2025-03-11 17:58:13,768 - INFO - Produit TOY-004-BLUE a terminé l'étape controle_qualite en 0.71s.
+2025-03-11 17:58:13,769 - INFO - Produit TOY-004-BLUE ajouté à la file d'attente de emballage.
+2025-03-11 17:58:13,916 - INFO - Produit TOY-004-BLUE a terminé l'étape emballage en 1.41s.
+2025-03-11 17:58:14,183 - INFO - Produit TOY-005-RED a terminé l'étape assemblage en 2.58s.
+2025-03-11 17:58:14,183 - INFO - Produit TOY-005-RED ajouté à la file d'attente de peinture.
+2025-03-11 17:58:14,371 - INFO - Produit TOY-005-RED a terminé l'étape peinture en 1.82s.
+2025-03-11 17:58:14,374 - INFO - Produit TOY-005-RED ajouté à la file d'attente de controle_qualite.
+2025-03-11 17:58:14,475 - INFO - Produit TOY-005-RED a terminé l'étape controle_qualite en 0.99s.
+2025-03-11 17:58:14,475 - INFO - Produit TOY-005-RED ajouté à la file d'attente de emballage.
+2025-03-11 17:58:14,593 - INFO - Produit TOY-005-RED a terminé l'étape emballage en 1.09s.
+2025-03-11 17:58:14,593 - WARNING - La station assemblage est en panne pour 6.38s.
+2025-03-11 17:58:14,593 - WARNING - La station assemblage est en panne, aucun produit traité.
+2025-03-11 17:58:14,593 - WARNING - La station assemblage est en panne, aucun produit traité.
+2025-03-11 17:58:14,593 - WARNING - La station assemblage est en panne, aucun produit traité.
+2025-03-11 17:58:14,593 - WARNING - La station assemblage est en panne, aucun produit traité.
+2025-03-11 17:58:14,593 - WARNING - La station assemblage est en panne, aucun produit traité.
+2025-03-11 17:58:14,594 - WARNING - La station assemblage est en panne, aucun produit traité.
+2025-03-11 17:58:14,594 - WARNING - La station assemblage est en panne, aucun produit traité.
+2025-03-11 17:58:14,594 - INFO - La station assemblage est réparée et reprend son fonctionnement.
+2025-03-11 17:58:14,779 - INFO - Produit TOY-006-GREEN a terminé l'étape assemblage en 1.80s.
+2025-03-11 17:58:14,781 - INFO - Produit TOY-006-GREEN ajouté à la file d'attente de peinture.
+2025-03-11 17:58:15,146 - INFO - Produit TOY-006-GREEN a terminé l'étape peinture en 3.61s.
+2025-03-11 17:58:15,146 - INFO - Produit TOY-006-GREEN ajouté à la file d'attente de controle_qualite.
+2025-03-11 17:58:15,208 - INFO - Produit TOY-006-GREEN a terminé l'étape controle_qualite en 0.57s.
+2025-03-11 17:58:15,208 - INFO - Produit TOY-006-GREEN ajouté à la file d'attente de emballage.
+2025-03-11 17:58:15,289 - INFO - Produit TOY-006-GREEN a terminé l'étape emballage en 0.80s.
+2025-03-11 17:58:15,411 - INFO - Produit TOY-007-BLUE a terminé l'étape assemblage en 1.17s.
+2025-03-11 17:58:15,411 - INFO - Produit TOY-007-BLUE ajouté à la file d'attente de peinture.
+2025-03-11 17:58:15,705 - INFO - Produit TOY-007-BLUE a terminé l'étape peinture en 2.88s.
+2025-03-11 17:58:15,706 - INFO - Produit TOY-007-BLUE ajouté à la file d'attente de controle_qualite.
+2025-03-11 17:58:15,781 - INFO - Produit TOY-007-BLUE a terminé l'étape controle_qualite en 0.73s.
+2025-03-11 17:58:15,781 - INFO - Produit TOY-007-BLUE ajouté à la file d'attente de emballage.
+2025-03-11 17:58:15,920 - INFO - Produit TOY-007-BLUE a terminé l'étape emballage en 1.33s.
+2025-03-11 17:58:16,081 - INFO - Produit TOY-008-RED a terminé l'étape assemblage en 1.56s.
+2025-03-11 17:58:16,082 - INFO - Produit TOY-008-RED ajouté à la file d'attente de peinture.
+2025-03-11 17:58:16,305 - INFO - Produit TOY-008-RED a terminé l'étape peinture en 2.18s.
+2025-03-11 17:58:16,305 - INFO - Produit TOY-008-RED ajouté à la file d'attente de controle_qualite.
+2025-03-11 17:58:16,396 - INFO - Produit TOY-008-RED a terminé l'étape controle_qualite en 0.83s.
+2025-03-11 17:58:16,396 - INFO - Produit TOY-008-RED ajouté à la file d'attente de emballage.
+2025-03-11 17:58:16,471 - INFO - Produit TOY-008-RED a terminé l'étape emballage en 0.74s.
+2025-03-11 17:58:16,653 - INFO - Produit TOY-009-GREEN a terminé l'étape assemblage en 1.76s.
+2025-03-11 17:58:16,654 - INFO - Produit TOY-009-GREEN ajouté à la file d'attente de peinture.
+2025-03-11 17:58:16,877 - INFO - Produit TOY-009-GREEN a terminé l'étape peinture en 2.16s.
+2025-03-11 17:58:16,877 - INFO - Produit TOY-009-GREEN ajouté à la file d'attente de controle_qualite.
+2025-03-11 17:58:16,979 - INFO - Produit TOY-009-GREEN a terminé l'étape controle_qualite en 0.92s.
+2025-03-11 17:58:16,980 - WARNING - Produit TOY-009-GREEN marqué comme défectueux, ajouté à la pile.
+2025-03-11 17:58:16,980 - INFO - Produit TOY-009-GREEN renvoyé à l'étape assemblage pour correction (tentative 2).
+2025-03-11 17:58:16,980 - INFO - Produit TOY-009-GREEN ajouté à la file d'attente de assemblage.
+2025-03-11 17:58:17,120 - INFO - Produit TOY-010-RED a terminé l'étape assemblage en 1.36s.
+2025-03-11 17:58:17,120 - INFO - Produit TOY-010-RED ajouté à la file d'attente de peinture.
+2025-03-11 17:58:17,384 - INFO - Produit TOY-010-RED a terminé l'étape peinture en 2.59s.
+2025-03-11 17:58:17,384 - INFO - Produit TOY-010-RED ajouté à la file d'attente de controle_qualite.
+2025-03-11 17:58:17,440 - INFO - Produit TOY-010-RED a terminé l'étape controle_qualite en 0.53s.
+2025-03-11 17:58:17,440 - INFO - Produit TOY-010-RED ajouté à la file d'attente de emballage.
+2025-03-11 17:58:17,514 - INFO - Produit TOY-010-RED a terminé l'étape emballage en 0.73s.
+2025-03-11 17:58:17,757 - INFO - Produit TOY-009-GREEN a terminé l'étape assemblage en 2.37s.
+2025-03-11 17:58:17,757 - INFO - Produit TOY-009-GREEN ajouté à la file d'attente de peinture.
+2025-03-11 17:58:17,980 - INFO - Produit TOY-009-GREEN a terminé l'étape peinture en 2.21s.
+2025-03-11 17:58:17,980 - INFO - Produit TOY-009-GREEN ajouté à la file d'attente de controle_qualite.
+2025-03-11 17:58:18,046 - INFO - Produit TOY-009-GREEN a terminé l'étape controle_qualite en 0.61s.
+2025-03-11 17:58:18,047 - WARNING - Produit TOY-009-GREEN marqué comme défectueux, ajouté à la pile.
+2025-03-11 17:58:18,048 - INFO - Produit TOY-009-GREEN renvoyé à l'étape peinture pour correction (tentative 3).
+2025-03-11 17:58:18,048 - INFO - Produit TOY-009-GREEN ajouté à la file d'attente de peinture.
+2025-03-11 17:58:18,338 - INFO - Produit TOY-009-GREEN a terminé l'étape peinture en 2.87s.
+2025-03-11 17:58:18,338 - INFO - Produit TOY-009-GREEN ajouté à la file d'attente de controle_qualite.
+2025-03-11 17:58:18,466 - INFO - Produit TOY-009-GREEN a terminé l'étape controle_qualite en 1.23s.
+2025-03-11 17:58:18,466 - INFO - Produit TOY-009-GREEN ajouté à la file d'attente de emballage.
+2025-03-11 17:58:18,546 - INFO - Produit TOY-009-GREEN a terminé l'étape emballage en 0.70s.
+2025-03-11 18:20:12,225 - INFO - Produit TOY-001-RED ajouté à la file d'attente de assemblage.
+2025-03-11 18:20:12,225 - INFO - Produit TOY-002-BLUE ajouté à la file d'attente de assemblage.
+2025-03-11 18:20:12,225 - INFO - Produit TOY-003-RED ajouté à la file d'attente de assemblage.
+2025-03-11 18:20:12,225 - INFO - Produit TOY-004-GREEN ajouté à la file d'attente de assemblage.
+2025-03-11 18:20:12,226 - INFO - Produit TOY-005-RED ajouté à la file d'attente de assemblage.
+2025-03-11 18:20:12,226 - INFO - Produit TOY-006-GREEN ajouté à la file d'attente de assemblage.
+2025-03-11 18:20:12,226 - INFO - Produit TOY-007-GREEN ajouté à la file d'attente de assemblage.
+2025-03-11 18:20:12,226 - INFO - Produit TOY-008-BLUE ajouté à la file d'attente de assemblage.
+2025-03-11 18:20:12,226 - INFO - Produit TOY-009-BLUE ajouté à la file d'attente de assemblage.
+2025-03-11 18:20:12,226 - INFO - Produit TOY-010-GREEN ajouté à la file d'attente de assemblage.
+2025-03-11 18:20:12,521 - INFO - Produit TOY-001-RED a terminé l'étape assemblage en 2.89s.
+2025-03-11 18:20:12,521 - INFO - Produit TOY-001-RED ajouté à la file d'attente de peinture.
+2025-03-11 18:20:12,521 - WARNING - La station peinture est en panne pour 8.86s.
+2025-03-11 18:20:12,521 - WARNING - La station peinture est en panne, aucun produit traité.
+2025-03-11 18:20:12,685 - INFO - Produit TOY-002-BLUE a terminé l'étape assemblage en 1.59s.
+2025-03-11 18:20:12,685 - INFO - Produit TOY-002-BLUE ajouté à la file d'attente de peinture.
+2025-03-11 18:20:12,685 - WARNING - La station peinture est en panne, aucun produit traité.
+2025-03-11 18:20:12,894 - INFO - Produit TOY-003-RED a terminé l'étape assemblage en 2.05s.
+2025-03-11 18:20:12,895 - INFO - Produit TOY-003-RED ajouté à la file d'attente de peinture.
+2025-03-11 18:20:12,895 - WARNING - La station peinture est en panne, aucun produit traité.
+2025-03-11 18:20:13,106 - INFO - Produit TOY-004-GREEN a terminé l'étape assemblage en 2.06s.
+2025-03-11 18:20:13,106 - INFO - Produit TOY-004-GREEN ajouté à la file d'attente de peinture.
+2025-03-11 18:20:13,106 - WARNING - La station peinture est en panne, aucun produit traité.
+2025-03-11 18:20:13,351 - INFO - Produit TOY-005-RED a terminé l'étape assemblage en 2.42s.
+2025-03-11 18:20:13,352 - INFO - Produit TOY-005-RED ajouté à la file d'attente de peinture.
+2025-03-11 18:20:13,352 - WARNING - La station peinture est en panne, aucun produit traité.
+2025-03-11 18:20:13,352 - WARNING - La station assemblage est en panne pour 7.83s.
+2025-03-11 18:20:13,352 - WARNING - La station assemblage est en panne, aucun produit traité.
+2025-03-11 18:20:13,352 - WARNING - La station peinture est en panne, aucun produit traité.
+2025-03-11 18:20:13,352 - WARNING - La station assemblage est en panne, aucun produit traité.
+2025-03-11 18:20:13,352 - WARNING - La station peinture est en panne, aucun produit traité.
+2025-03-11 18:20:13,352 - WARNING - La station assemblage est en panne, aucun produit traité.
+2025-03-11 18:20:13,352 - WARNING - La station peinture est en panne, aucun produit traité.
+2025-03-11 18:20:13,352 - WARNING - La station assemblage est en panne, aucun produit traité.
+2025-03-11 18:20:13,352 - WARNING - La station peinture est en panne, aucun produit traité.
+2025-03-11 18:20:13,352 - WARNING - La station assemblage est en panne, aucun produit traité.
+2025-03-11 18:20:13,352 - INFO - La station peinture est réparée et reprend son fonctionnement.
+2025-03-11 18:20:13,504 - INFO - Produit TOY-001-RED a terminé l'étape peinture en 1.52s.
+2025-03-11 18:20:13,505 - INFO - Produit TOY-001-RED ajouté à la file d'attente de controle_qualite.
+2025-03-11 18:20:13,569 - INFO - Produit TOY-001-RED a terminé l'étape controle_qualite en 0.62s.
+2025-03-11 18:20:13,569 - INFO - Produit TOY-001-RED ajouté à la file d'attente de emballage.
+2025-03-11 18:20:13,718 - INFO - Produit TOY-001-RED a terminé l'étape emballage en 1.45s.
+2025-03-11 18:20:13,720 - WARNING - La station assemblage est en panne, aucun produit traité.
+2025-03-11 18:20:14,076 - INFO - Produit TOY-002-BLUE a terminé l'étape peinture en 3.51s.
+2025-03-11 18:20:14,076 - INFO - Produit TOY-002-BLUE ajouté à la file d'attente de controle_qualite.
+2025-03-11 18:20:14,230 - INFO - Produit TOY-002-BLUE a terminé l'étape controle_qualite en 1.43s.
+2025-03-11 18:20:14,230 - WARNING - Produit TOY-002-BLUE marqué comme défectueux, ajouté à la pile.
+2025-03-11 18:20:14,230 - INFO - Produit TOY-002-BLUE renvoyé à l'étape assemblage pour correction (tentative 2).
+2025-03-11 18:20:14,230 - INFO - Produit TOY-002-BLUE ajouté à la file d'attente de assemblage.
+2025-03-11 18:20:14,230 - WARNING - La station assemblage est en panne, aucun produit traité.
+2025-03-11 18:20:14,527 - INFO - Produit TOY-003-RED a terminé l'étape peinture en 2.91s.
+2025-03-11 18:20:14,529 - INFO - Produit TOY-003-RED ajouté à la file d'attente de controle_qualite.
+2025-03-11 18:20:14,612 - INFO - Produit TOY-003-RED a terminé l'étape controle_qualite en 0.75s.
+2025-03-11 18:20:14,613 - INFO - Produit TOY-003-RED ajouté à la file d'attente de emballage.
+2025-03-11 18:20:14,714 - INFO - Produit TOY-003-RED a terminé l'étape emballage en 0.97s.
+2025-03-11 18:20:14,715 - WARNING - La station assemblage est en panne, aucun produit traité.
+2025-03-11 18:20:15,002 - INFO - Produit TOY-004-GREEN a terminé l'étape peinture en 2.82s.
+2025-03-11 18:20:15,002 - INFO - Produit TOY-004-GREEN ajouté à la file d'attente de controle_qualite.
+2025-03-11 18:20:15,127 - INFO - Produit TOY-004-GREEN a terminé l'étape controle_qualite en 1.17s.
+2025-03-11 18:20:15,129 - WARNING - Produit TOY-004-GREEN marqué comme défectueux, ajouté à la pile.
+2025-03-11 18:20:15,129 - INFO - Produit TOY-004-GREEN renvoyé à l'étape peinture pour correction (tentative 2).
+2025-03-11 18:20:15,129 - INFO - Produit TOY-004-GREEN ajouté à la file d'attente de peinture.
+2025-03-11 18:20:15,129 - INFO - La station assemblage est réparée et reprend son fonctionnement.
+2025-03-11 18:20:15,338 - INFO - Produit TOY-006-GREEN a terminé l'étape assemblage en 2.08s.
+2025-03-11 18:20:15,339 - INFO - Produit TOY-006-GREEN ajouté à la file d'attente de peinture.
+2025-03-11 18:20:15,789 - INFO - Produit TOY-005-RED a terminé l'étape peinture en 4.44s.
+2025-03-11 18:20:15,791 - INFO - Produit TOY-005-RED ajouté à la file d'attente de controle_qualite.
+2025-03-11 18:20:15,924 - INFO - Produit TOY-005-RED a terminé l'étape controle_qualite en 1.27s.
+2025-03-11 18:20:15,924 - INFO - Produit TOY-005-RED ajouté à la file d'attente de emballage.
+2025-03-11 18:20:16,027 - INFO - Produit TOY-005-RED a terminé l'étape emballage en 1.02s.
+2025-03-11 18:20:16,144 - INFO - Produit TOY-007-GREEN a terminé l'étape assemblage en 1.11s.
+2025-03-11 18:20:16,144 - INFO - Produit TOY-007-GREEN ajouté à la file d'attente de peinture.
+2025-03-11 18:20:16,409 - INFO - Produit TOY-004-GREEN a terminé l'étape peinture en 2.51s.
+2025-03-11 18:20:16,410 - INFO - Produit TOY-004-GREEN ajouté à la file d'attente de controle_qualite.
+2025-03-11 18:20:16,557 - INFO - Produit TOY-004-GREEN a terminé l'étape controle_qualite en 1.42s.
+2025-03-11 18:20:16,557 - INFO - Produit TOY-004-GREEN ajouté à la file d'attente de emballage.
+2025-03-11 18:20:16,677 - INFO - Produit TOY-004-GREEN a terminé l'étape emballage en 1.14s.
+2025-03-11 18:20:16,677 - WARNING - La station assemblage est en panne pour 9.00s.
+2025-03-11 18:20:16,677 - WARNING - La station assemblage est en panne, aucun produit traité.
+2025-03-11 18:20:16,892 - INFO - Produit TOY-006-GREEN a terminé l'étape peinture en 2.02s.
+2025-03-11 18:20:16,893 - INFO - Produit TOY-006-GREEN ajouté à la file d'attente de controle_qualite.
+2025-03-11 18:20:17,026 - INFO - Produit TOY-006-GREEN a terminé l'étape controle_qualite en 1.27s.
+2025-03-11 18:20:17,026 - INFO - Produit TOY-006-GREEN ajouté à la file d'attente de emballage.
+2025-03-11 18:20:17,137 - INFO - Produit TOY-006-GREEN a terminé l'étape emballage en 1.06s.
+2025-03-11 18:20:17,137 - WARNING - La station assemblage est en panne, aucun produit traité.
+2025-03-11 18:20:17,427 - INFO - Produit TOY-007-GREEN a terminé l'étape peinture en 2.89s.
+2025-03-11 18:20:17,428 - INFO - Produit TOY-007-GREEN ajouté à la file d'attente de controle_qualite.
+2025-03-11 18:20:17,428 - WARNING - La station controle_qualite est en panne pour 8.90s.
+2025-03-11 18:20:17,428 - WARNING - La station controle_qualite est en panne, aucun produit traité.
+2025-03-11 18:20:17,428 - WARNING - La station assemblage est en panne, aucun produit traité.
+2025-03-11 18:20:17,428 - WARNING - La station controle_qualite est en panne, aucun produit traité.
+2025-03-11 18:20:17,428 - WARNING - La station assemblage est en panne, aucun produit traité.
+2025-03-11 18:20:17,428 - WARNING - La station controle_qualite est en panne, aucun produit traité.
+2025-03-11 18:20:17,428 - WARNING - La station assemblage est en panne, aucun produit traité.
+2025-03-11 18:20:17,428 - WARNING - La station controle_qualite est en panne, aucun produit traité.
+2025-03-11 18:20:17,428 - WARNING - La station assemblage est en panne, aucun produit traité.
+2025-03-11 18:20:17,428 - WARNING - La station controle_qualite est en panne, aucun produit traité.
+2025-03-11 18:20:17,428 - WARNING - La station assemblage est en panne, aucun produit traité.
+2025-03-11 18:20:17,428 - WARNING - La station controle_qualite est en panne, aucun produit traité.
+2025-03-11 18:20:17,428 - WARNING - La station assemblage est en panne, aucun produit traité.
+2025-03-11 18:20:17,428 - WARNING - La station controle_qualite est en panne, aucun produit traité.
+2025-03-11 18:20:17,428 - WARNING - La station assemblage est en panne, aucun produit traité.
+2025-03-11 18:20:17,428 - WARNING - La station controle_qualite est en panne, aucun produit traité.
+2025-03-11 18:20:17,428 - INFO - La station assemblage est réparée et reprend son fonctionnement.
+2025-03-11 18:20:17,623 - INFO - Produit TOY-008-BLUE a terminé l'étape assemblage en 1.89s.
+2025-03-11 18:20:17,624 - INFO - Produit TOY-008-BLUE ajouté à la file d'attente de peinture.
+2025-03-11 18:20:17,944 - INFO - Produit TOY-008-BLUE a terminé l'étape peinture en 3.14s.
+2025-03-11 18:20:17,952 - INFO - Produit TOY-008-BLUE ajouté à la file d'attente de controle_qualite.
+2025-03-11 18:20:17,952 - WARNING - La station controle_qualite est en panne, aucun produit traité.
+2025-03-11 18:20:18,228 - INFO - Produit TOY-009-BLUE a terminé l'étape assemblage en 2.70s.
+2025-03-11 18:20:18,228 - INFO - Produit TOY-009-BLUE ajouté à la file d'attente de peinture.
+2025-03-11 18:20:18,502 - INFO - Produit TOY-009-BLUE a terminé l'étape peinture en 2.69s.
+2025-03-11 18:20:18,502 - INFO - Produit TOY-009-BLUE ajouté à la file d'attente de controle_qualite.
+2025-03-11 18:20:18,502 - INFO - La station controle_qualite est réparée et reprend son fonctionnement.
+2025-03-11 18:20:18,619 - INFO - Produit TOY-007-GREEN a terminé l'étape controle_qualite en 1.12s.
+2025-03-11 18:20:18,619 - INFO - Produit TOY-007-GREEN ajouté à la file d'attente de emballage.
+2025-03-11 18:20:18,731 - INFO - Produit TOY-007-GREEN a terminé l'étape emballage en 1.06s.
+2025-03-11 18:20:18,929 - INFO - Produit TOY-010-GREEN a terminé l'étape assemblage en 1.92s.
+2025-03-11 18:20:18,930 - INFO - Produit TOY-010-GREEN ajouté à la file d'attente de peinture.
+2025-03-11 18:20:19,370 - INFO - Produit TOY-010-GREEN a terminé l'étape peinture en 4.38s.
+2025-03-11 18:20:19,371 - INFO - Produit TOY-010-GREEN ajouté à la file d'attente de controle_qualite.
+2025-03-11 18:20:19,507 - INFO - Produit TOY-008-BLUE a terminé l'étape controle_qualite en 1.31s.
+2025-03-11 18:20:19,507 - INFO - Produit TOY-008-BLUE ajouté à la file d'attente de emballage.
+2025-03-11 18:20:19,584 - INFO - Produit TOY-008-BLUE a terminé l'étape emballage en 0.72s.
+2025-03-11 18:20:19,851 - INFO - Produit TOY-002-BLUE a terminé l'étape assemblage en 2.64s.
+2025-03-11 18:20:19,851 - INFO - Produit TOY-002-BLUE ajouté à la file d'attente de peinture.
+2025-03-11 18:20:20,222 - INFO - Produit TOY-002-BLUE a terminé l'étape peinture en 3.65s.
+2025-03-11 18:20:20,223 - INFO - Produit TOY-002-BLUE ajouté à la file d'attente de controle_qualite.
+2025-03-11 18:20:20,297 - INFO - Produit TOY-009-BLUE a terminé l'étape controle_qualite en 0.70s.
+2025-03-11 18:20:20,298 - INFO - Produit TOY-009-BLUE ajouté à la file d'attente de emballage.
+2025-03-11 18:20:20,387 - INFO - Produit TOY-009-BLUE a terminé l'étape emballage en 0.84s.
+2025-03-11 18:20:20,519 - INFO - Produit TOY-010-GREEN a terminé l'étape controle_qualite en 1.28s.
+2025-03-11 18:20:20,520 - INFO - Produit TOY-010-GREEN ajouté à la file d'attente de emballage.
+2025-03-11 18:20:20,592 - INFO - Produit TOY-010-GREEN a terminé l'étape emballage en 0.67s.
+2025-03-11 18:20:20,673 - INFO - Produit TOY-002-BLUE a terminé l'étape controle_qualite en 0.75s.
+2025-03-11 18:20:20,673 - WARNING - Produit TOY-002-BLUE marqué comme défectueux, ajouté à la pile.
+2025-03-11 18:20:20,673 - INFO - Produit TOY-002-BLUE renvoyé à l'étape peinture pour correction (tentative 3).
+2025-03-11 18:20:20,673 - INFO - Produit TOY-002-BLUE ajouté à la file d'attente de peinture.
+2025-03-11 18:20:21,069 - INFO - Produit TOY-002-BLUE a terminé l'étape peinture en 3.91s.
+2025-03-11 18:20:21,070 - INFO - Produit TOY-002-BLUE ajouté à la file d'attente de controle_qualite.
+2025-03-11 18:20:21,178 - INFO - Produit TOY-002-BLUE a terminé l'étape controle_qualite en 1.03s.
+2025-03-11 18:20:21,178 - INFO - Produit TOY-002-BLUE ajouté à la file d'attente de emballage.
+2025-03-11 18:20:21,293 - INFO - Produit TOY-002-BLUE a terminé l'étape emballage en 1.09s.
+2025-03-11 18:32:19,883 - INFO - Produit TOY-001-BLUE ajouté à la file d'attente de assemblage.
+2025-03-11 18:32:19,883 - INFO - Produit TOY-002-RED ajouté à la file d'attente de assemblage.
+2025-03-11 18:32:19,884 - INFO - Produit TOY-003-BLUE ajouté à la file d'attente de assemblage.
+2025-03-11 18:32:19,884 - INFO - Produit TOY-004-GREEN ajouté à la file d'attente de assemblage.
+2025-03-11 18:32:19,884 - INFO - Produit TOY-005-BLUE ajouté à la file d'attente de assemblage.
+2025-03-11 18:32:19,884 - INFO - Produit TOY-006-GREEN ajouté à la file d'attente de assemblage.
+2025-03-11 18:32:19,884 - INFO - Produit TOY-007-GREEN ajouté à la file d'attente de assemblage.
+2025-03-11 18:32:19,884 - INFO - Produit TOY-008-RED ajouté à la file d'attente de assemblage.
+2025-03-11 18:32:19,884 - INFO - Produit TOY-009-BLUE ajouté à la file d'attente de assemblage.
+2025-03-11 18:32:19,884 - INFO - Produit TOY-010-GREEN ajouté à la file d'attente de assemblage.
+2025-03-11 18:32:20,115 - INFO - Produit TOY-001-BLUE a terminé l'étape assemblage en 2.26s.
+2025-03-11 18:32:20,115 - INFO - Produit TOY-001-BLUE ajouté à la file d'attente de peinture.
+2025-03-11 18:32:20,353 - INFO - Produit TOY-001-BLUE a terminé l'étape peinture en 2.34s.
+2025-03-11 18:32:20,353 - INFO - Produit TOY-001-BLUE ajouté à la file d'attente de controle_qualite.
+2025-03-11 18:32:20,476 - INFO - Produit TOY-001-BLUE a terminé l'étape controle_qualite en 1.18s.
+2025-03-11 18:32:20,476 - INFO - Produit TOY-001-BLUE ajouté à la file d'attente de emballage.
+2025-03-11 18:32:20,569 - INFO - Produit TOY-001-BLUE a terminé l'étape emballage en 0.88s.
+2025-03-11 18:32:20,786 - INFO - Produit TOY-002-RED a terminé l'étape assemblage en 2.12s.
+2025-03-11 18:32:20,787 - INFO - Produit TOY-002-RED ajouté à la file d'attente de peinture.
+2025-03-11 18:32:21,056 - INFO - Produit TOY-002-RED a terminé l'étape peinture en 2.64s.
+2025-03-11 18:32:21,056 - INFO - Produit TOY-002-RED ajouté à la file d'attente de controle_qualite.
+2025-03-11 18:32:21,144 - INFO - Produit TOY-002-RED a terminé l'étape controle_qualite en 0.84s.
+2025-03-11 18:32:21,145 - WARNING - Produit TOY-002-RED marqué comme défectueux, ajouté à la pile.
+2025-03-11 18:32:21,145 - INFO - Produit TOY-002-RED renvoyé à l'étape assemblage pour correction (tentative 2).
+2025-03-11 18:32:21,145 - INFO - Produit TOY-002-RED ajouté à la file d'attente de assemblage.
+2025-03-11 18:32:21,311 - INFO - Produit TOY-003-BLUE a terminé l'étape assemblage en 1.62s.
+2025-03-11 18:32:21,311 - INFO - Produit TOY-003-BLUE ajouté à la file d'attente de peinture.
+2025-03-11 18:32:21,765 - INFO - Produit TOY-003-BLUE a terminé l'étape peinture en 4.48s.
+2025-03-11 18:32:21,765 - INFO - Produit TOY-003-BLUE ajouté à la file d'attente de controle_qualite.
+2025-03-11 18:32:21,910 - INFO - Produit TOY-003-BLUE a terminé l'étape controle_qualite en 1.40s.
+2025-03-11 18:32:21,910 - INFO - Produit TOY-003-BLUE ajouté à la file d'attente de emballage.
+2025-03-11 18:32:21,973 - INFO - Produit TOY-003-BLUE a terminé l'étape emballage en 0.61s.
+2025-03-11 18:32:22,087 - INFO - Produit TOY-004-GREEN a terminé l'étape assemblage en 1.09s.
+2025-03-11 18:32:22,088 - INFO - Produit TOY-004-GREEN ajouté à la file d'attente de peinture.
+2025-03-11 18:32:22,505 - INFO - Produit TOY-004-GREEN a terminé l'étape peinture en 4.15s.
+2025-03-11 18:32:22,505 - INFO - Produit TOY-004-GREEN ajouté à la file d'attente de controle_qualite.
+2025-03-11 18:32:22,634 - INFO - Produit TOY-004-GREEN a terminé l'étape controle_qualite en 1.27s.
+2025-03-11 18:32:22,634 - INFO - Produit TOY-004-GREEN ajouté à la file d'attente de emballage.
+2025-03-11 18:32:22,757 - INFO - Produit TOY-004-GREEN a terminé l'étape emballage en 1.18s.
+2025-03-11 18:32:23,028 - INFO - Produit TOY-005-BLUE a terminé l'étape assemblage en 2.67s.
+2025-03-11 18:32:23,028 - INFO - Produit TOY-005-BLUE ajouté à la file d'attente de peinture.
+2025-03-11 18:32:23,028 - WARNING - La station peinture est en panne pour 8.46s.
+2025-03-11 18:32:23,028 - WARNING - La station peinture est en panne, aucun produit traité.
+2025-03-11 18:32:23,197 - INFO - Produit TOY-006-GREEN a terminé l'étape assemblage en 1.66s.
+2025-03-11 18:32:23,198 - INFO - Produit TOY-006-GREEN ajouté à la file d'attente de peinture.
+2025-03-11 18:32:23,198 - WARNING - La station peinture est en panne, aucun produit traité.
+2025-03-11 18:32:23,312 - INFO - Produit TOY-007-GREEN a terminé l'étape assemblage en 1.11s.
+2025-03-11 18:32:23,313 - INFO - Produit TOY-007-GREEN ajouté à la file d'attente de peinture.
+2025-03-11 18:32:23,313 - WARNING - La station peinture est en panne, aucun produit traité.
+2025-03-11 18:32:23,482 - INFO - Produit TOY-008-RED a terminé l'étape assemblage en 1.65s.
+2025-03-11 18:32:23,483 - INFO - Produit TOY-008-RED ajouté à la file d'attente de peinture.
+2025-03-11 18:32:23,483 - WARNING - La station peinture est en panne, aucun produit traité.
+2025-03-11 18:32:23,780 - INFO - Produit TOY-009-BLUE a terminé l'étape assemblage en 2.97s.
+2025-03-11 18:32:23,780 - INFO - Produit TOY-009-BLUE ajouté à la file d'attente de peinture.
+2025-03-11 18:32:23,780 - WARNING - La station peinture est en panne, aucun produit traité.
+2025-03-11 18:32:23,935 - INFO - Produit TOY-010-GREEN a terminé l'étape assemblage en 1.51s.
+2025-03-11 18:32:23,936 - INFO - Produit TOY-010-GREEN ajouté à la file d'attente de peinture.
+2025-03-11 18:32:23,936 - WARNING - La station peinture est en panne, aucun produit traité.
+2025-03-11 18:32:24,154 - INFO - Produit TOY-002-RED a terminé l'étape assemblage en 2.17s.
+2025-03-11 18:32:24,155 - INFO - Produit TOY-002-RED ajouté à la file d'attente de peinture.
+2025-03-11 18:32:24,155 - WARNING - La station peinture est en panne, aucun produit traité.
+2025-03-11 18:32:24,155 - WARNING - La station peinture est en panne, aucun produit traité.
+2025-03-11 18:32:24,155 - WARNING - La station assemblage est en panne pour 5.39s.
+2025-03-11 18:32:24,155 - WARNING - La station assemblage est en panne, aucun produit traité.
+2025-03-11 18:32:24,155 - WARNING - La station peinture est en panne, aucun produit traité.
+2025-03-11 18:32:24,155 - WARNING - La station emballage est en panne pour 6.16s.
+2025-03-11 18:32:24,155 - WARNING - La station emballage est en panne, aucun produit traité.
+2025-03-11 18:32:24,155 - WARNING - La station assemblage est en panne, aucun produit traité.
+2025-03-11 18:32:24,155 - INFO - La station peinture est réparée et reprend son fonctionnement.
+2025-03-11 18:32:24,347 - INFO - Produit TOY-005-BLUE a terminé l'étape peinture en 1.87s.
+2025-03-11 18:32:24,348 - INFO - Produit TOY-005-BLUE ajouté à la file d'attente de controle_qualite.
+2025-03-11 18:32:24,486 - INFO - Produit TOY-005-BLUE a terminé l'étape controle_qualite en 1.36s.
+2025-03-11 18:32:24,486 - INFO - Produit TOY-005-BLUE ajouté à la file d'attente de emballage.
+2025-03-11 18:32:24,486 - WARNING - La station emballage est en panne, aucun produit traité.
+2025-03-11 18:32:24,486 - WARNING - La station assemblage est en panne, aucun produit traité.
+2025-03-11 18:32:24,677 - INFO - Produit TOY-006-GREEN a terminé l'étape peinture en 1.86s.
+2025-03-11 18:32:24,678 - INFO - Produit TOY-006-GREEN ajouté à la file d'attente de controle_qualite.
+2025-03-11 18:32:24,785 - INFO - Produit TOY-006-GREEN a terminé l'étape controle_qualite en 1.02s.
+2025-03-11 18:32:24,786 - WARNING - Produit TOY-006-GREEN marqué comme défectueux, ajouté à la pile.
+2025-03-11 18:32:24,787 - INFO - Produit TOY-006-GREEN renvoyé à l'étape assemblage pour correction (tentative 2).
+2025-03-11 18:32:24,788 - INFO - Produit TOY-006-GREEN ajouté à la file d'attente de assemblage.
+2025-03-11 18:32:24,788 - WARNING - La station emballage est en panne, aucun produit traité.
+2025-03-11 18:32:24,788 - WARNING - La station assemblage est en panne, aucun produit traité.
+2025-03-11 18:32:25,197 - INFO - Produit TOY-007-GREEN a terminé l'étape peinture en 4.06s.
+2025-03-11 18:32:25,197 - INFO - Produit TOY-007-GREEN ajouté à la file d'attente de controle_qualite.
+2025-03-11 18:32:25,330 - INFO - Produit TOY-007-GREEN a terminé l'étape controle_qualite en 1.27s.
+2025-03-11 18:32:25,330 - INFO - Produit TOY-007-GREEN ajouté à la file d'attente de emballage.
+2025-03-11 18:32:25,330 - WARNING - La station emballage est en panne, aucun produit traité.
+2025-03-11 18:32:25,330 - WARNING - La station assemblage est en panne, aucun produit traité.
+2025-03-11 18:32:25,748 - INFO - Produit TOY-008-RED a terminé l'étape peinture en 4.12s.
+2025-03-11 18:32:25,749 - INFO - Produit TOY-008-RED ajouté à la file d'attente de controle_qualite.
+2025-03-11 18:32:25,873 - INFO - Produit TOY-008-RED a terminé l'étape controle_qualite en 1.21s.
+2025-03-11 18:32:25,874 - INFO - Produit TOY-008-RED ajouté à la file d'attente de emballage.
+2025-03-11 18:32:25,874 - WARNING - La station emballage est en panne, aucun produit traité.
+2025-03-11 18:32:25,874 - WARNING - La station assemblage est en panne, aucun produit traité.
+2025-03-11 18:32:26,312 - INFO - Produit TOY-009-BLUE a terminé l'étape peinture en 4.32s.
+2025-03-11 18:32:26,313 - INFO - Produit TOY-009-BLUE ajouté à la file d'attente de controle_qualite.
+2025-03-11 18:32:26,399 - INFO - Produit TOY-009-BLUE a terminé l'étape controle_qualite en 0.82s.
+2025-03-11 18:32:26,399 - INFO - Produit TOY-009-BLUE ajouté à la file d'attente de emballage.
+2025-03-11 18:32:26,399 - WARNING - La station emballage est en panne, aucun produit traité.
+2025-03-11 18:32:26,399 - INFO - La station assemblage est réparée et reprend son fonctionnement.
+2025-03-11 18:32:26,618 - INFO - Produit TOY-006-GREEN a terminé l'étape assemblage en 2.18s.
+2025-03-11 18:32:26,618 - INFO - Produit TOY-006-GREEN ajouté à la file d'attente de peinture.
+2025-03-11 18:32:26,958 - INFO - Produit TOY-010-GREEN a terminé l'étape peinture en 3.36s.
+2025-03-11 18:32:26,959 - INFO - Produit TOY-010-GREEN ajouté à la file d'attente de controle_qualite.
+2025-03-11 18:32:27,039 - INFO - Produit TOY-010-GREEN a terminé l'étape controle_qualite en 0.77s.
+2025-03-11 18:32:27,039 - INFO - Produit TOY-010-GREEN ajouté à la file d'attente de emballage.
+2025-03-11 18:32:27,040 - WARNING - La station emballage est en panne, aucun produit traité.
+2025-03-11 18:32:27,221 - INFO - Produit TOY-002-RED a terminé l'étape peinture en 1.75s.
+2025-03-11 18:32:27,222 - INFO - Produit TOY-002-RED ajouté à la file d'attente de controle_qualite.
+2025-03-11 18:32:27,310 - INFO - Produit TOY-002-RED a terminé l'étape controle_qualite en 0.84s.
+2025-03-11 18:32:27,312 - WARNING - Produit TOY-002-RED marqué comme défectueux, ajouté à la pile.
+2025-03-11 18:32:27,312 - INFO - Produit TOY-002-RED renvoyé à l'étape peinture pour correction (tentative 3).
+2025-03-11 18:32:27,312 - INFO - Produit TOY-002-RED ajouté à la file d'attente de peinture.
+2025-03-11 18:32:27,312 - INFO - La station emballage est réparée et reprend son fonctionnement.
+2025-03-11 18:32:27,374 - INFO - Produit TOY-005-BLUE a terminé l'étape emballage en 0.57s.
+2025-03-11 18:32:27,662 - INFO - Produit TOY-006-GREEN a terminé l'étape peinture en 2.81s.
+2025-03-11 18:32:27,663 - INFO - Produit TOY-006-GREEN ajouté à la file d'attente de controle_qualite.
+2025-03-11 18:32:27,663 - WARNING - La station controle_qualite est en panne pour 8.77s.
+2025-03-11 18:32:27,663 - WARNING - La station controle_qualite est en panne, aucun produit traité.
+2025-03-11 18:32:27,736 - INFO - Produit TOY-007-GREEN a terminé l'étape emballage en 0.69s.
+2025-03-11 18:32:28,096 - INFO - Produit TOY-002-RED a terminé l'étape peinture en 3.52s.
+2025-03-11 18:32:28,096 - INFO - Produit TOY-002-RED ajouté à la file d'attente de controle_qualite.
+2025-03-11 18:32:28,096 - WARNING - La station controle_qualite est en panne, aucun produit traité.
+2025-03-11 18:32:28,206 - INFO - Produit TOY-008-RED a terminé l'étape emballage en 1.09s.
+2025-03-11 18:32:28,206 - WARNING - La station controle_qualite est en panne, aucun produit traité.
+2025-03-11 18:32:28,335 - INFO - Produit TOY-009-BLUE a terminé l'étape emballage en 1.25s.
+2025-03-11 18:32:28,335 - WARNING - La station peinture est en panne pour 7.34s.
+2025-03-11 18:32:28,336 - WARNING - La station peinture est en panne, aucun produit traité.
+2025-03-11 18:32:28,336 - WARNING - La station controle_qualite est en panne, aucun produit traité.
+2025-03-11 18:32:28,419 - INFO - Produit TOY-010-GREEN a terminé l'étape emballage en 0.81s.
+2025-03-11 18:32:28,420 - WARNING - La station peinture est en panne, aucun produit traité.
+2025-03-11 18:32:28,420 - WARNING - La station controle_qualite est en panne, aucun produit traité.
+2025-03-11 18:32:28,420 - WARNING - La station emballage est en panne pour 5.98s.
+2025-03-11 18:32:28,420 - WARNING - La station emballage est en panne, aucun produit traité.
+2025-03-11 18:32:28,420 - WARNING - La station peinture est en panne, aucun produit traité.
+2025-03-11 18:32:28,420 - WARNING - La station controle_qualite est en panne, aucun produit traité.
+2025-03-11 18:32:28,420 - WARNING - La station emballage est en panne, aucun produit traité.
+2025-03-11 18:32:28,420 - WARNING - La station peinture est en panne, aucun produit traité.
+2025-03-11 18:32:28,420 - WARNING - La station controle_qualite est en panne, aucun produit traité.
+2025-03-11 18:32:28,420 - WARNING - La station emballage est en panne, aucun produit traité.
+2025-03-11 18:32:28,420 - WARNING - La station peinture est en panne, aucun produit traité.
+2025-03-11 18:32:28,420 - WARNING - La station controle_qualite est en panne, aucun produit traité.
+2025-03-11 18:32:28,420 - WARNING - La station emballage est en panne, aucun produit traité.
+2025-03-11 18:32:28,420 - WARNING - La station peinture est en panne, aucun produit traité.
+2025-03-11 18:32:28,420 - WARNING - La station controle_qualite est en panne, aucun produit traité.
+2025-03-11 18:32:28,420 - WARNING - La station emballage est en panne, aucun produit traité.
+2025-03-11 18:32:28,420 - WARNING - La station peinture est en panne, aucun produit traité.
+2025-03-11 18:32:28,420 - INFO - La station controle_qualite est réparée et reprend son fonctionnement.
+2025-03-11 18:32:28,555 - INFO - Produit TOY-006-GREEN a terminé l'étape controle_qualite en 1.30s.
+2025-03-11 18:32:28,555 - INFO - Produit TOY-006-GREEN ajouté à la file d'attente de emballage.
+2025-03-11 18:32:28,555 - WARNING - La station emballage est en panne, aucun produit traité.
+2025-03-11 18:32:28,555 - WARNING - La station peinture est en panne, aucun produit traité.
+2025-03-11 18:32:28,635 - INFO - Produit TOY-002-RED a terminé l'étape controle_qualite en 0.78s.
+2025-03-11 18:32:28,636 - INFO - Produit TOY-002-RED ajouté à la file d'attente de emballage.
+2025-03-11 18:32:28,636 - INFO - La station emballage est réparée et reprend son fonctionnement.
+2025-03-11 18:32:28,715 - INFO - Produit TOY-006-GREEN a terminé l'étape emballage en 0.74s.
+2025-03-11 18:32:28,715 - INFO - La station peinture est réparée et reprend son fonctionnement.
+2025-03-11 18:32:28,854 - INFO - Produit TOY-002-RED a terminé l'étape emballage en 1.36s.
+2025-03-11 19:01:46,066 - INFO - Produit TOY-001-BLUE ajouté à la file d'attente de assemblage.
+2025-03-11 19:01:46,068 - INFO - Produit TOY-002-GREEN ajouté à la file d'attente de assemblage.
+2025-03-11 19:01:46,068 - INFO - Produit TOY-003-RED ajouté à la file d'attente de assemblage.
+2025-03-11 19:01:46,068 - INFO - Produit TOY-004-RED ajouté à la file d'attente de assemblage.
+2025-03-11 19:01:46,068 - INFO - Produit TOY-005-GREEN ajouté à la file d'attente de assemblage.
+2025-03-11 19:01:46,068 - INFO - Produit TOY-006-BLUE ajouté à la file d'attente de assemblage.
+2025-03-11 19:01:46,068 - INFO - Produit TOY-007-GREEN ajouté à la file d'attente de assemblage.
+2025-03-11 19:01:46,068 - INFO - Produit TOY-008-GREEN ajouté à la file d'attente de assemblage.
+2025-03-11 19:01:46,068 - INFO - Produit TOY-009-GREEN ajouté à la file d'attente de assemblage.
+2025-03-11 19:01:46,068 - INFO - Produit TOY-010-BLUE ajouté à la file d'attente de assemblage.
+2025-03-11 19:01:46,304 - INFO - Produit TOY-001-BLUE a terminé l'étape assemblage en 2.33s.
+2025-03-11 19:01:46,304 - INFO - Produit TOY-001-BLUE ajouté à la file d'attente de peinture.
+2025-03-11 19:01:46,714 - INFO - Produit TOY-001-BLUE a terminé l'étape peinture en 4.00s.
+2025-03-11 19:01:46,715 - INFO - Produit TOY-001-BLUE ajouté à la file d'attente de controle_qualite.
+2025-03-11 19:01:46,796 - INFO - Produit TOY-001-BLUE a terminé l'étape controle_qualite en 0.71s.
+2025-03-11 19:01:46,796 - INFO - Produit TOY-001-BLUE ajouté à la file d'attente de emballage.
+2025-03-11 19:01:46,929 - INFO - Produit TOY-001-BLUE a terminé l'étape emballage en 1.32s.
+2025-03-11 19:01:47,139 - INFO - Produit TOY-002-GREEN a terminé l'étape assemblage en 2.06s.
+2025-03-11 19:01:47,140 - INFO - Produit TOY-002-GREEN ajouté à la file d'attente de peinture.
+2025-03-11 19:01:47,465 - INFO - Produit TOY-002-GREEN a terminé l'étape peinture en 3.23s.
+2025-03-11 19:01:47,465 - INFO - Produit TOY-002-GREEN ajouté à la file d'attente de controle_qualite.
+2025-03-11 19:01:47,594 - INFO - Produit TOY-002-GREEN a terminé l'étape controle_qualite en 1.27s.
+2025-03-11 19:01:47,594 - INFO - Produit TOY-002-GREEN ajouté à la file d'attente de emballage.
+2025-03-11 19:01:47,734 - INFO - Produit TOY-002-GREEN a terminé l'étape emballage en 1.35s.
+2025-03-11 19:01:47,734 - WARNING - La station assemblage est en panne pour 6.41s.
+2025-03-11 19:01:47,734 - WARNING - La station assemblage est en panne, aucun produit traité.
+2025-03-11 19:01:47,734 - WARNING - La station assemblage est en panne, aucun produit traité.
+2025-03-11 19:01:47,734 - WARNING - La station assemblage est en panne, aucun produit traité.
+2025-03-11 19:01:47,734 - WARNING - La station assemblage est en panne, aucun produit traité.
+2025-03-11 19:01:47,734 - WARNING - La station assemblage est en panne, aucun produit traité.
+2025-03-11 19:01:47,734 - WARNING - La station assemblage est en panne, aucun produit traité.
+2025-03-11 19:01:47,734 - WARNING - La station assemblage est en panne, aucun produit traité.
+2025-03-11 19:01:47,734 - INFO - La station assemblage est réparée et reprend son fonctionnement.
+2025-03-11 19:01:47,958 - INFO - Produit TOY-003-RED a terminé l'étape assemblage en 2.21s.
+2025-03-11 19:01:47,958 - INFO - Produit TOY-003-RED ajouté à la file d'attente de peinture.
+2025-03-11 19:01:48,242 - INFO - Produit TOY-003-RED a terminé l'étape peinture en 2.82s.
+2025-03-11 19:01:48,244 - INFO - Produit TOY-003-RED ajouté à la file d'attente de controle_qualite.
+2025-03-11 19:01:48,351 - INFO - Produit TOY-003-RED a terminé l'étape controle_qualite en 1.02s.
+2025-03-11 19:01:48,351 - INFO - Produit TOY-003-RED ajouté à la file d'attente de emballage.
+2025-03-11 19:01:48,476 - INFO - Produit TOY-003-RED a terminé l'étape emballage en 1.20s.
+2025-03-11 19:01:48,667 - INFO - Produit TOY-004-RED a terminé l'étape assemblage en 1.84s.
+2025-03-11 19:01:48,668 - INFO - Produit TOY-004-RED ajouté à la file d'attente de peinture.
+2025-03-11 19:01:48,875 - INFO - Produit TOY-004-RED a terminé l'étape peinture en 1.94s.
+2025-03-11 19:01:48,876 - INFO - Produit TOY-004-RED ajouté à la file d'attente de controle_qualite.
+2025-03-11 19:01:48,950 - INFO - Produit TOY-004-RED a terminé l'étape controle_qualite en 0.74s.
+2025-03-11 19:01:48,950 - INFO - Produit TOY-004-RED ajouté à la file d'attente de emballage.
+2025-03-11 19:01:49,057 - INFO - Produit TOY-004-RED a terminé l'étape emballage en 1.05s.
+2025-03-11 19:01:49,260 - INFO - Produit TOY-005-GREEN a terminé l'étape assemblage en 1.95s.
+2025-03-11 19:01:49,261 - INFO - Produit TOY-005-GREEN ajouté à la file d'attente de peinture.
+2025-03-11 19:01:49,596 - INFO - Produit TOY-005-GREEN a terminé l'étape peinture en 3.30s.
+2025-03-11 19:01:49,596 - INFO - Produit TOY-005-GREEN ajouté à la file d'attente de controle_qualite.
+2025-03-11 19:01:49,673 - INFO - Produit TOY-005-GREEN a terminé l'étape controle_qualite en 0.71s.
+2025-03-11 19:01:49,673 - WARNING - Produit TOY-005-GREEN marqué comme défectueux, ajouté à la pile.
+2025-03-11 19:01:49,673 - INFO - Produit TOY-005-GREEN renvoyé à l'étape peinture pour correction (tentative 2).
+2025-03-11 19:01:49,673 - INFO - Produit TOY-005-GREEN ajouté à la file d'attente de peinture.
+2025-03-11 19:01:49,948 - INFO - Produit TOY-006-BLUE a terminé l'étape assemblage en 2.73s.
+2025-03-11 19:01:49,949 - INFO - Produit TOY-006-BLUE ajouté à la file d'attente de peinture.
+2025-03-11 19:01:50,115 - INFO - Produit TOY-005-GREEN a terminé l'étape peinture en 1.65s.
+2025-03-11 19:01:50,115 - INFO - Produit TOY-005-GREEN ajouté à la file d'attente de controle_qualite.
+2025-03-11 19:01:50,115 - WARNING - La station controle_qualite est en panne pour 6.83s.
+2025-03-11 19:01:50,115 - WARNING - La station controle_qualite est en panne, aucun produit traité.
+2025-03-11 19:01:50,283 - INFO - Produit TOY-007-GREEN a terminé l'étape assemblage en 1.62s.
+2025-03-11 19:01:50,283 - INFO - Produit TOY-007-GREEN ajouté à la file d'attente de peinture.
+2025-03-11 19:01:50,466 - INFO - Produit TOY-006-BLUE a terminé l'étape peinture en 1.80s.
+2025-03-11 19:01:50,468 - INFO - Produit TOY-006-BLUE ajouté à la file d'attente de controle_qualite.
+2025-03-11 19:01:50,468 - WARNING - La station controle_qualite est en panne, aucun produit traité.
+2025-03-11 19:01:50,755 - INFO - Produit TOY-008-GREEN a terminé l'étape assemblage en 2.84s.
+2025-03-11 19:01:50,758 - INFO - Produit TOY-008-GREEN ajouté à la file d'attente de peinture.
+2025-03-11 19:01:50,983 - INFO - Produit TOY-007-GREEN a terminé l'étape peinture en 2.20s.
+2025-03-11 19:01:50,984 - INFO - Produit TOY-007-GREEN ajouté à la file d'attente de controle_qualite.
+2025-03-11 19:01:50,984 - WARNING - La station controle_qualite est en panne, aucun produit traité.
+2025-03-11 19:01:51,191 - INFO - Produit TOY-009-GREEN a terminé l'étape assemblage en 2.03s.
+2025-03-11 19:01:51,191 - INFO - Produit TOY-009-GREEN ajouté à la file d'attente de peinture.
+2025-03-11 19:01:51,535 - INFO - Produit TOY-008-GREEN a terminé l'étape peinture en 3.31s.
+2025-03-11 19:01:51,535 - INFO - Produit TOY-008-GREEN ajouté à la file d'attente de controle_qualite.
+2025-03-11 19:01:51,535 - WARNING - La station controle_qualite est en panne, aucun produit traité.
+2025-03-11 19:01:51,712 - INFO - Produit TOY-010-BLUE a terminé l'étape assemblage en 1.76s.
+2025-03-11 19:01:51,712 - INFO - Produit TOY-010-BLUE ajouté à la file d'attente de peinture.
+2025-03-11 19:01:52,069 - INFO - Produit TOY-009-GREEN a terminé l'étape peinture en 3.55s.
+2025-03-11 19:01:52,069 - INFO - Produit TOY-009-GREEN ajouté à la file d'attente de controle_qualite.
+2025-03-11 19:01:52,069 - WARNING - La station controle_qualite est en panne, aucun produit traité.
+2025-03-11 19:01:52,288 - INFO - Produit TOY-010-BLUE a terminé l'étape peinture en 2.17s.
+2025-03-11 19:01:52,288 - INFO - Produit TOY-010-BLUE ajouté à la file d'attente de controle_qualite.
+2025-03-11 19:01:52,288 - WARNING - La station controle_qualite est en panne, aucun produit traité.
+2025-03-11 19:01:52,288 - WARNING - La station controle_qualite est en panne, aucun produit traité.
+2025-03-11 19:01:52,288 - INFO - La station controle_qualite est réparée et reprend son fonctionnement.
+2025-03-11 19:01:52,397 - INFO - Produit TOY-005-GREEN a terminé l'étape controle_qualite en 1.04s.
+2025-03-11 19:01:52,397 - INFO - Produit TOY-005-GREEN ajouté à la file d'attente de emballage.
+2025-03-11 19:01:52,536 - INFO - Produit TOY-005-GREEN a terminé l'étape emballage en 1.32s.
+2025-03-11 19:01:52,536 - WARNING - La station peinture est en panne pour 5.46s.
+2025-03-11 19:01:52,536 - WARNING - La station peinture est en panne, aucun produit traité.
+2025-03-11 19:01:52,656 - INFO - Produit TOY-006-BLUE a terminé l'étape controle_qualite en 1.14s.
+2025-03-11 19:01:52,656 - WARNING - Produit TOY-006-BLUE marqué comme défectueux, ajouté à la pile.
+2025-03-11 19:01:52,656 - INFO - Produit TOY-006-BLUE renvoyé à l'étape peinture pour correction (tentative 2).
+2025-03-11 19:01:52,656 - INFO - Produit TOY-006-BLUE ajouté à la file d'attente de peinture.
+2025-03-11 19:01:52,656 - WARNING - La station peinture est en panne, aucun produit traité.
+2025-03-11 19:01:52,759 - INFO - Produit TOY-007-GREEN a terminé l'étape controle_qualite en 0.97s.
+2025-03-11 19:01:52,766 - INFO - Produit TOY-007-GREEN ajouté à la file d'attente de emballage.
+2025-03-11 19:01:52,890 - INFO - Produit TOY-007-GREEN a terminé l'étape emballage en 1.21s.
+2025-03-11 19:01:52,890 - WARNING - La station peinture est en panne, aucun produit traité.
+2025-03-11 19:01:52,978 - INFO - Produit TOY-008-GREEN a terminé l'étape controle_qualite en 0.83s.
+2025-03-11 19:01:52,978 - WARNING - Produit TOY-008-GREEN marqué comme défectueux, ajouté à la pile.
+2025-03-11 19:01:52,978 - INFO - Produit TOY-008-GREEN renvoyé à l'étape peinture pour correction (tentative 2).
+2025-03-11 19:01:52,978 - INFO - Produit TOY-008-GREEN ajouté à la file d'attente de peinture.
+2025-03-11 19:01:52,979 - WARNING - La station peinture est en panne, aucun produit traité.
+2025-03-11 19:01:53,084 - INFO - Produit TOY-009-GREEN a terminé l'étape controle_qualite en 0.99s.
+2025-03-11 19:01:53,084 - WARNING - Produit TOY-009-GREEN marqué comme défectueux, ajouté à la pile.
+2025-03-11 19:01:53,084 - INFO - Produit TOY-009-GREEN renvoyé à l'étape peinture pour correction (tentative 2).
+2025-03-11 19:01:53,084 - INFO - Produit TOY-009-GREEN ajouté à la file d'attente de peinture.
+2025-03-11 19:01:53,084 - WARNING - La station peinture est en panne, aucun produit traité.
+2025-03-11 19:01:53,140 - INFO - Produit TOY-010-BLUE a terminé l'étape controle_qualite en 0.50s.
+2025-03-11 19:01:53,142 - INFO - Produit TOY-010-BLUE ajouté à la file d'attente de emballage.
+2025-03-11 19:01:53,212 - INFO - Produit TOY-010-BLUE a terminé l'étape emballage en 0.67s.
+2025-03-11 19:01:53,213 - WARNING - La station peinture est en panne, aucun produit traité.
+2025-03-11 19:01:53,213 - WARNING - La station emballage est en panne pour 8.20s.
+2025-03-11 19:01:53,213 - WARNING - La station emballage est en panne, aucun produit traité.
+2025-03-11 19:01:53,213 - INFO - La station peinture est réparée et reprend son fonctionnement.
+2025-03-11 19:01:53,513 - INFO - Produit TOY-006-BLUE a terminé l'étape peinture en 2.95s.
+2025-03-11 19:01:53,514 - INFO - Produit TOY-006-BLUE ajouté à la file d'attente de controle_qualite.
+2025-03-11 19:01:53,661 - INFO - Produit TOY-006-BLUE a terminé l'étape controle_qualite en 1.42s.
+2025-03-11 19:01:53,661 - INFO - Produit TOY-006-BLUE ajouté à la file d'attente de emballage.
+2025-03-11 19:01:53,662 - WARNING - La station emballage est en panne, aucun produit traité.
+2025-03-11 19:01:53,957 - INFO - Produit TOY-008-GREEN a terminé l'étape peinture en 2.90s.
+2025-03-11 19:01:53,957 - INFO - Produit TOY-008-GREEN ajouté à la file d'attente de controle_qualite.
+2025-03-11 19:01:54,108 - INFO - Produit TOY-008-GREEN a terminé l'étape controle_qualite en 1.50s.
+2025-03-11 19:01:54,108 - INFO - Produit TOY-008-GREEN ajouté à la file d'attente de emballage.
+2025-03-11 19:01:54,108 - WARNING - La station emballage est en panne, aucun produit traité.
+2025-03-11 19:01:54,346 - INFO - Produit TOY-009-GREEN a terminé l'étape peinture en 2.33s.
+2025-03-11 19:01:54,346 - INFO - Produit TOY-009-GREEN ajouté à la file d'attente de controle_qualite.
+2025-03-11 19:01:54,438 - INFO - Produit TOY-009-GREEN a terminé l'étape controle_qualite en 0.87s.
+2025-03-11 19:01:54,438 - WARNING - Produit TOY-009-GREEN marqué comme défectueux, ajouté à la pile.
+2025-03-11 19:01:54,438 - INFO - Produit TOY-009-GREEN renvoyé à l'étape assemblage pour correction (tentative 3).
+2025-03-11 19:01:54,438 - INFO - Produit TOY-009-GREEN ajouté à la file d'attente de assemblage.
+2025-03-11 19:01:54,438 - WARNING - La station emballage est en panne, aucun produit traité.
+2025-03-11 19:01:54,701 - INFO - Produit TOY-009-GREEN a terminé l'étape assemblage en 2.58s.
+2025-03-11 19:01:54,702 - INFO - Produit TOY-009-GREEN ajouté à la file d'attente de peinture.
+2025-03-11 19:01:54,898 - INFO - Produit TOY-009-GREEN a terminé l'étape peinture en 1.92s.
+2025-03-11 19:01:54,899 - INFO - Produit TOY-009-GREEN ajouté à la file d'attente de controle_qualite.
+2025-03-11 19:01:54,987 - INFO - Produit TOY-009-GREEN a terminé l'étape controle_qualite en 0.83s.
+2025-03-11 19:01:54,987 - WARNING - Produit TOY-009-GREEN marqué comme défectueux, ajouté à la pile.
+2025-03-11 19:01:54,987 - ERROR - Produit TOY-009-GREEN rejeté après 3 tentatives.
+2025-03-11 19:01:54,988 - WARNING - La station emballage est en panne, aucun produit traité.
+2025-03-11 19:01:54,988 - WARNING - La station emballage est en panne, aucun produit traité.
+2025-03-11 19:01:54,988 - WARNING - La station emballage est en panne, aucun produit traité.
+2025-03-11 19:01:54,988 - WARNING - La station emballage est en panne, aucun produit traité.
+2025-03-11 19:01:54,988 - WARNING - La station emballage est en panne, aucun produit traité.
+2025-03-11 19:01:54,988 - INFO - La station emballage est réparée et reprend son fonctionnement.
+2025-03-11 19:01:55,074 - INFO - Produit TOY-006-BLUE a terminé l'étape emballage en 0.82s.
+2025-03-11 19:01:55,146 - INFO - Produit TOY-008-GREEN a terminé l'étape emballage en 0.66s.
+2025-03-11 19:02:05,470 - INFO - Produit TOY-001-RED ajouté à la file d'attente de assemblage.
+2025-03-11 19:02:05,471 - INFO - Produit TOY-002-GREEN ajouté à la file d'attente de assemblage.
+2025-03-11 19:02:05,471 - INFO - Produit TOY-003-RED ajouté à la file d'attente de assemblage.
+2025-03-11 19:02:05,471 - INFO - Produit TOY-004-BLUE ajouté à la file d'attente de assemblage.
+2025-03-11 19:02:05,471 - INFO - Produit TOY-005-GREEN ajouté à la file d'attente de assemblage.
+2025-03-11 19:02:05,471 - INFO - Produit TOY-006-RED ajouté à la file d'attente de assemblage.
+2025-03-11 19:02:05,471 - INFO - Produit TOY-007-GREEN ajouté à la file d'attente de assemblage.
+2025-03-11 19:02:05,472 - INFO - Produit TOY-008-GREEN ajouté à la file d'attente de assemblage.
+2025-03-11 19:02:05,472 - INFO - Produit TOY-009-BLUE ajouté à la file d'attente de assemblage.
+2025-03-11 19:02:05,472 - INFO - Produit TOY-010-RED ajouté à la file d'attente de assemblage.
+2025-03-11 19:02:05,661 - INFO - Produit TOY-001-RED a terminé l'étape assemblage en 1.84s.
+2025-03-11 19:02:05,661 - INFO - Produit TOY-001-RED ajouté à la file d'attente de peinture.
+2025-03-11 19:02:05,661 - WARNING - La station peinture est en panne pour 7.76s.
+2025-03-11 19:02:05,661 - WARNING - La station peinture est en panne, aucun produit traité.
+2025-03-11 19:02:05,848 - INFO - Produit TOY-002-GREEN a terminé l'étape assemblage en 1.82s.
+2025-03-11 19:02:05,848 - INFO - Produit TOY-002-GREEN ajouté à la file d'attente de peinture.
+2025-03-11 19:02:05,848 - WARNING - La station peinture est en panne, aucun produit traité.
+2025-03-11 19:02:06,082 - INFO - Produit TOY-003-RED a terminé l'étape assemblage en 2.29s.
+2025-03-11 19:02:06,082 - INFO - Produit TOY-003-RED ajouté à la file d'attente de peinture.
+2025-03-11 19:02:06,082 - WARNING - La station peinture est en panne, aucun produit traité.
+2025-03-11 19:02:06,318 - INFO - Produit TOY-004-BLUE a terminé l'étape assemblage en 2.31s.
+2025-03-11 19:02:06,318 - INFO - Produit TOY-004-BLUE ajouté à la file d'attente de peinture.
+2025-03-11 19:02:06,318 - WARNING - La station peinture est en panne, aucun produit traité.
+2025-03-11 19:02:06,465 - INFO - Produit TOY-005-GREEN a terminé l'étape assemblage en 1.43s.
+2025-03-11 19:02:06,466 - INFO - Produit TOY-005-GREEN ajouté à la file d'attente de peinture.
+2025-03-11 19:02:06,466 - WARNING - La station peinture est en panne, aucun produit traité.
+2025-03-11 19:02:06,650 - INFO - Produit TOY-006-RED a terminé l'étape assemblage en 1.82s.
+2025-03-11 19:02:06,650 - INFO - Produit TOY-006-RED ajouté à la file d'attente de peinture.
+2025-03-11 19:02:06,650 - WARNING - La station peinture est en panne, aucun produit traité.
+2025-03-11 19:02:06,827 - INFO - Produit TOY-007-GREEN a terminé l'étape assemblage en 1.72s.
+2025-03-11 19:02:06,827 - INFO - Produit TOY-007-GREEN ajouté à la file d'attente de peinture.
+2025-03-11 19:02:06,828 - WARNING - La station peinture est en panne, aucun produit traité.
+2025-03-11 19:02:06,965 - INFO - Produit TOY-008-GREEN a terminé l'étape assemblage en 1.36s.
+2025-03-11 19:02:06,965 - INFO - Produit TOY-008-GREEN ajouté à la file d'attente de peinture.
+2025-03-11 19:02:06,965 - WARNING - La station peinture est en panne, aucun produit traité.
+2025-03-11 19:02:07,142 - INFO - Produit TOY-009-BLUE a terminé l'étape assemblage en 1.72s.
+2025-03-11 19:02:07,142 - INFO - Produit TOY-009-BLUE ajouté à la file d'attente de peinture.
+2025-03-11 19:02:07,142 - INFO - La station peinture est réparée et reprend son fonctionnement.
+2025-03-11 19:02:07,373 - INFO - Produit TOY-001-RED a terminé l'étape peinture en 2.28s.
+2025-03-11 19:02:07,373 - INFO - Produit TOY-001-RED ajouté à la file d'attente de controle_qualite.
+2025-03-11 19:02:07,517 - INFO - Produit TOY-001-RED a terminé l'étape controle_qualite en 1.43s.
+2025-03-11 19:02:07,518 - INFO - Produit TOY-001-RED ajouté à la file d'attente de emballage.
+2025-03-11 19:02:07,632 - INFO - Produit TOY-001-RED a terminé l'étape emballage en 1.10s.
+2025-03-11 19:02:07,824 - INFO - Produit TOY-010-RED a terminé l'étape assemblage en 1.86s.
+2025-03-11 19:02:07,825 - INFO - Produit TOY-010-RED ajouté à la file d'attente de peinture.
+2025-03-11 19:02:08,225 - INFO - Produit TOY-002-GREEN a terminé l'étape peinture en 3.97s.
+2025-03-11 19:02:08,226 - INFO - Produit TOY-002-GREEN ajouté à la file d'attente de controle_qualite.
+2025-03-11 19:02:08,328 - INFO - Produit TOY-002-GREEN a terminé l'étape controle_qualite en 0.97s.
+2025-03-11 19:02:08,328 - INFO - Produit TOY-002-GREEN ajouté à la file d'attente de emballage.
+2025-03-11 19:02:08,422 - INFO - Produit TOY-002-GREEN a terminé l'étape emballage en 0.89s.
+2025-03-11 19:02:08,818 - INFO - Produit TOY-003-RED a terminé l'étape peinture en 3.94s.
+2025-03-11 19:02:08,819 - INFO - Produit TOY-003-RED ajouté à la file d'attente de controle_qualite.
+2025-03-11 19:02:08,907 - INFO - Produit TOY-003-RED a terminé l'étape controle_qualite en 0.84s.
+2025-03-11 19:02:08,907 - INFO - Produit TOY-003-RED ajouté à la file d'attente de emballage.
+2025-03-11 19:02:09,033 - INFO - Produit TOY-003-RED a terminé l'étape emballage en 1.17s.
+2025-03-11 19:02:09,315 - INFO - Produit TOY-004-BLUE a terminé l'étape peinture en 2.77s.
+2025-03-11 19:02:09,315 - INFO - Produit TOY-004-BLUE ajouté à la file d'attente de controle_qualite.
+2025-03-11 19:02:09,396 - INFO - Produit TOY-004-BLUE a terminé l'étape controle_qualite en 0.76s.
+2025-03-11 19:02:09,397 - INFO - Produit TOY-004-BLUE ajouté à la file d'attente de emballage.
+2025-03-11 19:02:09,509 - INFO - Produit TOY-004-BLUE a terminé l'étape emballage en 1.07s.
+2025-03-11 19:02:09,787 - INFO - Produit TOY-005-GREEN a terminé l'étape peinture en 2.72s.
+2025-03-11 19:02:09,787 - INFO - Produit TOY-005-GREEN ajouté à la file d'attente de controle_qualite.
+2025-03-11 19:02:09,787 - WARNING - La station controle_qualite est en panne pour 8.78s.
+2025-03-11 19:02:09,787 - WARNING - La station controle_qualite est en panne, aucun produit traité.
+2025-03-11 19:02:10,065 - INFO - Produit TOY-006-RED a terminé l'étape peinture en 2.78s.
+2025-03-11 19:02:10,066 - INFO - Produit TOY-006-RED ajouté à la file d'attente de controle_qualite.
+2025-03-11 19:02:10,066 - WARNING - La station controle_qualite est en panne, aucun produit traité.
+2025-03-11 19:02:10,497 - INFO - Produit TOY-007-GREEN a terminé l'étape peinture en 4.26s.
+2025-03-11 19:02:10,497 - INFO - Produit TOY-007-GREEN ajouté à la file d'attente de controle_qualite.
+2025-03-11 19:02:10,497 - WARNING - La station controle_qualite est en panne, aucun produit traité.
+2025-03-11 19:02:10,865 - INFO - Produit TOY-008-GREEN a terminé l'étape peinture en 3.67s.
+2025-03-11 19:02:10,865 - INFO - Produit TOY-008-GREEN ajouté à la file d'attente de controle_qualite.
+2025-03-11 19:02:10,865 - WARNING - La station controle_qualite est en panne, aucun produit traité.
+2025-03-11 19:02:11,042 - INFO - Produit TOY-009-BLUE a terminé l'étape peinture en 1.71s.
+2025-03-11 19:02:11,042 - INFO - Produit TOY-009-BLUE ajouté à la file d'attente de controle_qualite.
+2025-03-11 19:02:11,042 - WARNING - La station controle_qualite est en panne, aucun produit traité.
+2025-03-11 19:02:11,406 - INFO - Produit TOY-010-RED a terminé l'étape peinture en 3.59s.
+2025-03-11 19:02:11,407 - INFO - Produit TOY-010-RED ajouté à la file d'attente de controle_qualite.
+2025-03-11 19:02:11,408 - WARNING - La station controle_qualite est en panne, aucun produit traité.
+2025-03-11 19:02:11,408 - WARNING - La station emballage est en panne pour 5.15s.
+2025-03-11 19:02:11,408 - WARNING - La station emballage est en panne, aucun produit traité.
+2025-03-11 19:02:11,408 - WARNING - La station controle_qualite est en panne, aucun produit traité.
+2025-03-11 19:02:11,408 - WARNING - La station emballage est en panne, aucun produit traité.
+2025-03-11 19:02:11,408 - WARNING - La station controle_qualite est en panne, aucun produit traité.
+2025-03-11 19:02:11,408 - WARNING - La station emballage est en panne, aucun produit traité.
+2025-03-11 19:02:11,408 - WARNING - La station assemblage est en panne pour 7.93s.
+2025-03-11 19:02:11,408 - WARNING - La station assemblage est en panne, aucun produit traité.
+2025-03-11 19:02:11,408 - WARNING - La station controle_qualite est en panne, aucun produit traité.
+2025-03-11 19:02:11,409 - WARNING - La station emballage est en panne, aucun produit traité.
+2025-03-11 19:02:11,409 - WARNING - La station assemblage est en panne, aucun produit traité.
+2025-03-11 19:02:11,409 - WARNING - La station peinture est en panne pour 5.46s.
+2025-03-11 19:02:11,409 - WARNING - La station peinture est en panne, aucun produit traité.
+2025-03-11 19:02:11,409 - INFO - La station controle_qualite est réparée et reprend son fonctionnement.
+2025-03-11 19:02:11,473 - INFO - Produit TOY-005-GREEN a terminé l'étape controle_qualite en 0.59s.
+2025-03-11 19:02:11,473 - INFO - Produit TOY-005-GREEN ajouté à la file d'attente de emballage.
+2025-03-11 19:02:11,474 - WARNING - La station emballage est en panne, aucun produit traité.
+2025-03-11 19:02:11,474 - WARNING - La station assemblage est en panne, aucun produit traité.
+2025-03-11 19:02:11,474 - WARNING - La station peinture est en panne, aucun produit traité.
+2025-03-11 19:02:11,574 - INFO - Produit TOY-006-RED a terminé l'étape controle_qualite en 0.96s.
+2025-03-11 19:02:11,575 - INFO - Produit TOY-006-RED ajouté à la file d'attente de emballage.
+2025-03-11 19:02:11,575 - WARNING - La station emballage est en panne, aucun produit traité.
+2025-03-11 19:02:11,576 - WARNING - La station assemblage est en panne, aucun produit traité.
+2025-03-11 19:02:11,576 - WARNING - La station peinture est en panne, aucun produit traité.
+2025-03-11 19:02:11,682 - INFO - Produit TOY-007-GREEN a terminé l'étape controle_qualite en 1.03s.
+2025-03-11 19:02:11,683 - WARNING - Produit TOY-007-GREEN marqué comme défectueux, ajouté à la pile.
+2025-03-11 19:02:11,683 - INFO - Produit TOY-007-GREEN renvoyé à l'étape peinture pour correction (tentative 2).
+2025-03-11 19:02:11,683 - INFO - Produit TOY-007-GREEN ajouté à la file d'attente de peinture.
+2025-03-11 19:02:11,683 - INFO - La station emballage est réparée et reprend son fonctionnement.
+2025-03-11 19:02:11,807 - INFO - Produit TOY-005-GREEN a terminé l'étape emballage en 1.22s.
+2025-03-11 19:02:11,807 - WARNING - La station assemblage est en panne, aucun produit traité.
+2025-03-11 19:02:11,807 - WARNING - La station peinture est en panne, aucun produit traité.
+2025-03-11 19:02:11,956 - INFO - Produit TOY-008-GREEN a terminé l'étape controle_qualite en 1.43s.
+2025-03-11 19:02:11,956 - INFO - Produit TOY-008-GREEN ajouté à la file d'attente de emballage.
+2025-03-11 19:02:12,086 - INFO - Produit TOY-006-RED a terminé l'étape emballage en 1.28s.
+2025-03-11 19:02:12,086 - WARNING - La station assemblage est en panne, aucun produit traité.
+2025-03-11 19:02:12,086 - WARNING - La station peinture est en panne, aucun produit traité.
+2025-03-11 19:02:12,172 - INFO - Produit TOY-009-BLUE a terminé l'étape controle_qualite en 0.81s.
+2025-03-11 19:02:12,172 - INFO - Produit TOY-009-BLUE ajouté à la file d'attente de emballage.
+2025-03-11 19:02:12,235 - INFO - Produit TOY-008-GREEN a terminé l'étape emballage en 0.59s.
+2025-03-11 19:02:12,236 - WARNING - La station assemblage est en panne, aucun produit traité.
+2025-03-11 19:02:12,236 - WARNING - La station peinture est en panne, aucun produit traité.
+2025-03-11 19:02:12,333 - INFO - Produit TOY-010-RED a terminé l'étape controle_qualite en 0.93s.
+2025-03-11 19:02:12,334 - INFO - Produit TOY-010-RED ajouté à la file d'attente de emballage.
+2025-03-11 19:02:12,454 - INFO - Produit TOY-009-BLUE a terminé l'étape emballage en 1.17s.
+2025-03-11 19:02:12,454 - WARNING - La station assemblage est en panne, aucun produit traité.
+2025-03-11 19:02:12,454 - INFO - La station peinture est réparée et reprend son fonctionnement.
+2025-03-11 19:02:12,876 - INFO - Produit TOY-007-GREEN a terminé l'étape peinture en 4.16s.
+2025-03-11 19:02:12,876 - INFO - Produit TOY-007-GREEN ajouté à la file d'attente de controle_qualite.
+2025-03-11 19:02:12,995 - INFO - Produit TOY-007-GREEN a terminé l'étape controle_qualite en 1.15s.
+2025-03-11 19:02:12,996 - INFO - Produit TOY-007-GREEN ajouté à la file d'attente de emballage.
+2025-03-11 19:02:13,134 - INFO - Produit TOY-010-RED a terminé l'étape emballage en 1.35s.
+2025-03-11 19:02:13,135 - INFO - La station assemblage est réparée et reprend son fonctionnement.
+2025-03-11 19:02:13,233 - INFO - Produit TOY-007-GREEN a terminé l'étape emballage en 0.92s.
+2025-03-11 19:03:45,466 - INFO - Produit TOY-001-BLUE ajouté à la file d'attente de assemblage.
+2025-03-11 19:03:45,466 - INFO - Produit TOY-002-GREEN ajouté à la file d'attente de assemblage.
+2025-03-11 19:03:45,466 - INFO - Produit TOY-003-BLUE ajouté à la file d'attente de assemblage.
+2025-03-11 19:03:45,467 - INFO - Produit TOY-004-GREEN ajouté à la file d'attente de assemblage.
+2025-03-11 19:03:45,467 - INFO - Produit TOY-005-GREEN ajouté à la file d'attente de assemblage.
+2025-03-11 19:03:45,467 - INFO - Produit TOY-006-BLUE ajouté à la file d'attente de assemblage.
+2025-03-11 19:03:45,467 - INFO - Produit TOY-007-GREEN ajouté à la file d'attente de assemblage.
+2025-03-11 19:03:45,467 - INFO - Produit TOY-008-GREEN ajouté à la file d'attente de assemblage.
+2025-03-11 19:03:45,467 - INFO - Produit TOY-009-BLUE ajouté à la file d'attente de assemblage.
+2025-03-11 19:03:45,467 - INFO - Produit TOY-010-GREEN ajouté à la file d'attente de assemblage.
+2025-03-11 19:03:45,595 - INFO - Produit TOY-001-BLUE a terminé l'étape assemblage en 1.23s.
+2025-03-11 19:03:45,595 - INFO - Produit TOY-001-BLUE ajouté à la file d'attente de peinture.
+2025-03-11 19:03:46,047 - INFO - Produit TOY-001-BLUE a terminé l'étape peinture en 4.46s.
+2025-03-11 19:03:46,047 - INFO - Produit TOY-001-BLUE ajouté à la file d'attente de controle_qualite.
+2025-03-11 19:03:46,114 - INFO - Produit TOY-001-BLUE a terminé l'étape controle_qualite en 0.62s.
+2025-03-11 19:03:46,114 - WARNING - Produit TOY-001-BLUE marqué comme défectueux, ajouté à la pile.
+2025-03-11 19:03:46,115 - INFO - Produit TOY-001-BLUE renvoyé à l'étape assemblage pour correction (tentative 2).
+2025-03-11 19:03:46,115 - INFO - Produit TOY-001-BLUE ajouté à la file d'attente de assemblage.
+2025-03-11 19:03:46,398 - INFO - Produit TOY-002-GREEN a terminé l'étape assemblage en 2.83s.
+2025-03-11 19:03:46,398 - INFO - Produit TOY-002-GREEN ajouté à la file d'attente de peinture.
+2025-03-11 19:03:46,578 - INFO - Produit TOY-002-GREEN a terminé l'étape peinture en 1.74s.
+2025-03-11 19:03:46,578 - INFO - Produit TOY-002-GREEN ajouté à la file d'attente de controle_qualite.
+2025-03-11 19:03:46,708 - INFO - Produit TOY-002-GREEN a terminé l'étape controle_qualite en 1.25s.
+2025-03-11 19:03:46,708 - INFO - Produit TOY-002-GREEN ajouté à la file d'attente de emballage.
+2025-03-11 19:03:46,855 - INFO - Produit TOY-002-GREEN a terminé l'étape emballage en 1.43s.
+2025-03-11 19:03:47,109 - INFO - Produit TOY-003-BLUE a terminé l'étape assemblage en 2.52s.
+2025-03-11 19:03:47,109 - INFO - Produit TOY-003-BLUE ajouté à la file d'attente de peinture.
+2025-03-11 19:03:47,550 - INFO - Produit TOY-003-BLUE a terminé l'étape peinture en 4.35s.
+2025-03-11 19:03:47,551 - INFO - Produit TOY-003-BLUE ajouté à la file d'attente de controle_qualite.
+2025-03-11 19:03:47,625 - INFO - Produit TOY-003-BLUE a terminé l'étape controle_qualite en 0.69s.
+2025-03-11 19:03:47,626 - INFO - Produit TOY-003-BLUE ajouté à la file d'attente de emballage.
+2025-03-11 19:03:47,744 - INFO - Produit TOY-003-BLUE a terminé l'étape emballage en 1.16s.
+2025-03-11 19:03:48,040 - INFO - Produit TOY-004-GREEN a terminé l'étape assemblage en 2.95s.
+2025-03-11 19:03:48,040 - INFO - Produit TOY-004-GREEN ajouté à la file d'attente de peinture.
+2025-03-11 19:03:48,405 - INFO - Produit TOY-004-GREEN a terminé l'étape peinture en 3.59s.
+2025-03-11 19:03:48,406 - INFO - Produit TOY-004-GREEN ajouté à la file d'attente de controle_qualite.
+2025-03-11 19:03:48,519 - INFO - Produit TOY-004-GREEN a terminé l'étape controle_qualite en 1.07s.
+2025-03-11 19:03:48,519 - WARNING - Produit TOY-004-GREEN marqué comme défectueux, ajouté à la pile.
+2025-03-11 19:03:48,519 - INFO - Produit TOY-004-GREEN renvoyé à l'étape peinture pour correction (tentative 2).
+2025-03-11 19:03:48,519 - INFO - Produit TOY-004-GREEN ajouté à la file d'attente de peinture.
+2025-03-11 19:03:48,760 - INFO - Produit TOY-005-GREEN a terminé l'étape assemblage en 2.36s.
+2025-03-11 19:03:48,761 - INFO - Produit TOY-005-GREEN ajouté à la file d'attente de peinture.
+2025-03-11 19:03:49,195 - INFO - Produit TOY-004-GREEN a terminé l'étape peinture en 4.29s.
+2025-03-11 19:03:49,195 - INFO - Produit TOY-004-GREEN ajouté à la file d'attente de controle_qualite.
+2025-03-11 19:03:49,255 - INFO - Produit TOY-004-GREEN a terminé l'étape controle_qualite en 0.55s.
+2025-03-11 19:03:49,257 - INFO - Produit TOY-004-GREEN ajouté à la file d'attente de emballage.
+2025-03-11 19:03:49,340 - INFO - Produit TOY-004-GREEN a terminé l'étape emballage en 0.80s.
+2025-03-11 19:03:49,473 - INFO - Produit TOY-006-BLUE a terminé l'étape assemblage en 1.27s.
+2025-03-11 19:03:49,473 - INFO - Produit TOY-006-BLUE ajouté à la file d'attente de peinture.
+2025-03-11 19:03:49,716 - INFO - Produit TOY-005-GREEN a terminé l'étape peinture en 2.37s.
+2025-03-11 19:03:49,716 - INFO - Produit TOY-005-GREEN ajouté à la file d'attente de controle_qualite.
+2025-03-11 19:03:49,779 - INFO - Produit TOY-005-GREEN a terminé l'étape controle_qualite en 0.57s.
+2025-03-11 19:03:49,779 - INFO - Produit TOY-005-GREEN ajouté à la file d'attente de emballage.
+2025-03-11 19:03:49,881 - INFO - Produit TOY-005-GREEN a terminé l'étape emballage en 0.97s.
+2025-03-11 19:03:50,175 - INFO - Produit TOY-007-GREEN a terminé l'étape assemblage en 2.89s.
+2025-03-11 19:03:50,175 - INFO - Produit TOY-007-GREEN ajouté à la file d'attente de peinture.
+2025-03-11 19:03:50,619 - INFO - Produit TOY-006-BLUE a terminé l'étape peinture en 4.39s.
+2025-03-11 19:03:50,619 - INFO - Produit TOY-006-BLUE ajouté à la file d'attente de controle_qualite.
+2025-03-11 19:03:50,687 - INFO - Produit TOY-006-BLUE a terminé l'étape controle_qualite en 0.58s.
+2025-03-11 19:03:50,687 - INFO - Produit TOY-006-BLUE ajouté à la file d'attente de emballage.
+2025-03-11 19:03:50,803 - INFO - Produit TOY-006-BLUE a terminé l'étape emballage en 1.11s.
+2025-03-11 19:03:51,105 - INFO - Produit TOY-008-GREEN a terminé l'étape assemblage en 2.96s.
+2025-03-11 19:03:51,105 - INFO - Produit TOY-008-GREEN ajouté à la file d'attente de peinture.
+2025-03-11 19:03:51,435 - INFO - Produit TOY-007-GREEN a terminé l'étape peinture en 3.28s.
+2025-03-11 19:03:51,435 - INFO - Produit TOY-007-GREEN ajouté à la file d'attente de controle_qualite.
+2025-03-11 19:03:51,538 - INFO - Produit TOY-007-GREEN a terminé l'étape controle_qualite en 0.98s.
+2025-03-11 19:03:51,539 - INFO - Produit TOY-007-GREEN ajouté à la file d'attente de emballage.
+2025-03-11 19:03:51,683 - INFO - Produit TOY-007-GREEN a terminé l'étape emballage en 1.38s.
+2025-03-11 19:03:51,873 - INFO - Produit TOY-009-BLUE a terminé l'étape assemblage en 1.87s.
+2025-03-11 19:03:51,874 - INFO - Produit TOY-009-BLUE ajouté à la file d'attente de peinture.
+2025-03-11 19:03:52,217 - INFO - Produit TOY-008-GREEN a terminé l'étape peinture en 3.42s.
+2025-03-11 19:03:52,217 - INFO - Produit TOY-008-GREEN ajouté à la file d'attente de controle_qualite.
+2025-03-11 19:03:52,361 - INFO - Produit TOY-008-GREEN a terminé l'étape controle_qualite en 1.38s.
+2025-03-11 19:03:52,361 - INFO - Produit TOY-008-GREEN ajouté à la file d'attente de emballage.
+2025-03-11 19:03:52,433 - INFO - Produit TOY-008-GREEN a terminé l'étape emballage en 0.72s.
+2025-03-11 19:03:52,589 - INFO - Produit TOY-010-GREEN a terminé l'étape assemblage en 1.53s.
+2025-03-11 19:03:52,589 - INFO - Produit TOY-010-GREEN ajouté à la file d'attente de peinture.
+2025-03-11 19:03:52,957 - INFO - Produit TOY-009-BLUE a terminé l'étape peinture en 3.63s.
+2025-03-11 19:03:52,957 - INFO - Produit TOY-009-BLUE ajouté à la file d'attente de controle_qualite.
+2025-03-11 19:03:53,035 - INFO - Produit TOY-009-BLUE a terminé l'étape controle_qualite en 0.73s.
+2025-03-11 19:03:53,036 - INFO - Produit TOY-009-BLUE ajouté à la file d'attente de emballage.
+2025-03-11 19:03:53,130 - INFO - Produit TOY-009-BLUE a terminé l'étape emballage en 0.89s.
+2025-03-11 19:03:53,367 - INFO - Produit TOY-001-BLUE a terminé l'étape assemblage en 2.31s.
+2025-03-11 19:03:53,367 - INFO - Produit TOY-001-BLUE ajouté à la file d'attente de peinture.
+2025-03-11 19:03:53,601 - INFO - Produit TOY-010-GREEN a terminé l'étape peinture en 2.28s.
+2025-03-11 19:03:53,601 - INFO - Produit TOY-010-GREEN ajouté à la file d'attente de controle_qualite.
+2025-03-11 19:03:53,712 - INFO - Produit TOY-010-GREEN a terminé l'étape controle_qualite en 1.06s.
+2025-03-11 19:03:53,712 - WARNING - Produit TOY-010-GREEN marqué comme défectueux, ajouté à la pile.
+2025-03-11 19:03:53,712 - INFO - Produit TOY-010-GREEN renvoyé à l'étape assemblage pour correction (tentative 2).
+2025-03-11 19:03:53,712 - INFO - Produit TOY-010-GREEN ajouté à la file d'attente de assemblage.
+2025-03-11 19:03:53,932 - INFO - Produit TOY-010-GREEN a terminé l'étape assemblage en 2.18s.
+2025-03-11 19:03:53,932 - INFO - Produit TOY-010-GREEN ajouté à la file d'attente de peinture.
+2025-03-11 19:03:54,177 - INFO - Produit TOY-001-BLUE a terminé l'étape peinture en 2.44s.
+2025-03-11 19:03:54,178 - INFO - Produit TOY-001-BLUE ajouté à la file d'attente de controle_qualite.
+2025-03-11 19:03:54,272 - INFO - Produit TOY-001-BLUE a terminé l'étape controle_qualite en 0.90s.
+2025-03-11 19:03:54,273 - INFO - Produit TOY-001-BLUE ajouté à la file d'attente de emballage.
+2025-03-11 19:03:54,386 - INFO - Produit TOY-001-BLUE a terminé l'étape emballage en 1.08s.
+2025-03-11 19:03:54,814 - INFO - Produit TOY-010-GREEN a terminé l'étape peinture en 4.28s.
+2025-03-11 19:03:54,814 - INFO - Produit TOY-010-GREEN ajouté à la file d'attente de controle_qualite.
+2025-03-11 19:03:54,946 - INFO - Produit TOY-010-GREEN a terminé l'étape controle_qualite en 1.27s.
+2025-03-11 19:03:54,947 - INFO - Produit TOY-010-GREEN ajouté à la file d'attente de emballage.
+2025-03-11 19:03:55,056 - INFO - Produit TOY-010-GREEN a terminé l'étape emballage en 1.04s.
+2025-03-11 19:04:31,542 - INFO - Produit TOY-001-GREEN ajouté à la file d'attente de assemblage.
+2025-03-11 19:04:31,542 - INFO - Produit TOY-002-BLUE ajouté à la file d'attente de assemblage.
+2025-03-11 19:04:31,542 - INFO - Produit TOY-003-RED ajouté à la file d'attente de assemblage.
+2025-03-11 19:04:31,543 - INFO - Produit TOY-004-RED ajouté à la file d'attente de assemblage.
+2025-03-11 19:04:31,543 - INFO - Produit TOY-005-BLUE ajouté à la file d'attente de assemblage.
+2025-03-11 19:04:31,543 - INFO - Produit TOY-006-GREEN ajouté à la file d'attente de assemblage.
+2025-03-11 19:04:31,543 - INFO - Produit TOY-007-BLUE ajouté à la file d'attente de assemblage.
+2025-03-11 19:04:31,544 - INFO - Produit TOY-008-RED ajouté à la file d'attente de assemblage.
+2025-03-11 19:04:31,544 - INFO - Produit TOY-009-BLUE ajouté à la file d'attente de assemblage.
+2025-03-11 19:04:31,544 - INFO - Produit TOY-010-BLUE ajouté à la file d'attente de assemblage.
+2025-03-11 19:04:31,736 - INFO - Produit TOY-001-GREEN a terminé l'étape assemblage en 1.87s.
+2025-03-11 19:04:31,736 - INFO - Produit TOY-001-GREEN ajouté à la file d'attente de peinture.
+2025-03-11 19:04:31,961 - INFO - Produit TOY-001-GREEN a terminé l'étape peinture en 2.20s.
+2025-03-11 19:04:31,961 - INFO - Produit TOY-001-GREEN ajouté à la file d'attente de controle_qualite.
+2025-03-11 19:04:32,062 - INFO - Produit TOY-001-GREEN a terminé l'étape controle_qualite en 0.95s.
+2025-03-11 19:04:32,062 - WARNING - Produit TOY-001-GREEN marqué comme défectueux, ajouté à la pile.
+2025-03-11 19:04:32,063 - INFO - Produit TOY-001-GREEN renvoyé à l'étape assemblage pour correction (tentative 2).
+2025-03-11 19:04:32,063 - INFO - Produit TOY-001-GREEN ajouté à la file d'attente de assemblage.
+2025-03-11 19:04:32,206 - INFO - Produit TOY-002-BLUE a terminé l'étape assemblage en 1.41s.
+2025-03-11 19:04:32,206 - INFO - Produit TOY-002-BLUE ajouté à la file d'attente de peinture.
+2025-03-11 19:04:32,630 - INFO - Produit TOY-002-BLUE a terminé l'étape peinture en 4.18s.
+2025-03-11 19:04:32,630 - INFO - Produit TOY-002-BLUE ajouté à la file d'attente de controle_qualite.
+2025-03-11 19:04:32,735 - INFO - Produit TOY-002-BLUE a terminé l'étape controle_qualite en 1.02s.
+2025-03-11 19:04:32,736 - INFO - Produit TOY-002-BLUE ajouté à la file d'attente de emballage.
+2025-03-11 19:04:32,885 - INFO - Produit TOY-002-BLUE a terminé l'étape emballage en 1.46s.
+2025-03-11 19:04:33,087 - INFO - Produit TOY-003-RED a terminé l'étape assemblage en 1.97s.
+2025-03-11 19:04:33,088 - INFO - Produit TOY-003-RED ajouté à la file d'attente de peinture.
+2025-03-11 19:04:33,265 - INFO - Produit TOY-003-RED a terminé l'étape peinture en 1.72s.
+2025-03-11 19:04:33,266 - INFO - Produit TOY-003-RED ajouté à la file d'attente de controle_qualite.
+2025-03-11 19:04:33,408 - INFO - Produit TOY-003-RED a terminé l'étape controle_qualite en 1.36s.
+2025-03-11 19:04:33,408 - INFO - Produit TOY-003-RED ajouté à la file d'attente de emballage.
+2025-03-11 19:04:33,532 - INFO - Produit TOY-003-RED a terminé l'étape emballage en 1.22s.
+2025-03-11 19:04:33,812 - INFO - Produit TOY-004-RED a terminé l'étape assemblage en 2.74s.
+2025-03-11 19:04:33,813 - INFO - Produit TOY-004-RED ajouté à la file d'attente de peinture.
+2025-03-11 19:04:34,075 - INFO - Produit TOY-004-RED a terminé l'étape peinture en 2.60s.
+2025-03-11 19:04:34,075 - INFO - Produit TOY-004-RED ajouté à la file d'attente de controle_qualite.
+2025-03-11 19:04:34,195 - INFO - Produit TOY-004-RED a terminé l'étape controle_qualite en 1.15s.
+2025-03-11 19:04:34,196 - INFO - Produit TOY-004-RED ajouté à la file d'attente de emballage.
+2025-03-11 19:04:34,332 - INFO - Produit TOY-004-RED a terminé l'étape emballage en 1.33s.
+2025-03-11 19:04:34,569 - INFO - Produit TOY-005-BLUE a terminé l'étape assemblage en 2.33s.
+2025-03-11 19:04:34,569 - INFO - Produit TOY-005-BLUE ajouté à la file d'attente de peinture.
+2025-03-11 19:04:34,569 - WARNING - La station peinture est en panne pour 8.85s.
+2025-03-11 19:04:34,569 - WARNING - La station peinture est en panne, aucun produit traité.
+2025-03-11 19:04:34,832 - INFO - Produit TOY-006-GREEN a terminé l'étape assemblage en 2.58s.
+2025-03-11 19:04:34,833 - INFO - Produit TOY-006-GREEN ajouté à la file d'attente de peinture.
+2025-03-11 19:04:34,833 - WARNING - La station peinture est en panne, aucun produit traité.
+2025-03-11 19:04:34,973 - INFO - Produit TOY-007-BLUE a terminé l'étape assemblage en 1.35s.
+2025-03-11 19:04:34,973 - INFO - Produit TOY-007-BLUE ajouté à la file d'attente de peinture.
+2025-03-11 19:04:34,973 - WARNING - La station peinture est en panne, aucun produit traité.
+2025-03-11 19:04:35,227 - INFO - Produit TOY-008-RED a terminé l'étape assemblage en 2.48s.
+2025-03-11 19:04:35,227 - INFO - Produit TOY-008-RED ajouté à la file d'attente de peinture.
+2025-03-11 19:04:35,227 - WARNING - La station peinture est en panne, aucun produit traité.
+2025-03-11 19:04:35,337 - INFO - Produit TOY-009-BLUE a terminé l'étape assemblage en 1.05s.
+2025-03-11 19:04:35,337 - INFO - Produit TOY-009-BLUE ajouté à la file d'attente de peinture.
+2025-03-11 19:04:35,337 - WARNING - La station peinture est en panne, aucun produit traité.
+2025-03-11 19:04:35,637 - INFO - Produit TOY-010-BLUE a terminé l'étape assemblage en 2.95s.
+2025-03-11 19:04:35,638 - INFO - Produit TOY-010-BLUE ajouté à la file d'attente de peinture.
+2025-03-11 19:04:35,638 - WARNING - La station peinture est en panne, aucun produit traité.
+2025-03-11 19:04:35,764 - INFO - Produit TOY-001-GREEN a terminé l'étape assemblage en 1.20s.
+2025-03-11 19:04:35,764 - INFO - Produit TOY-001-GREEN ajouté à la file d'attente de peinture.
+2025-03-11 19:04:35,764 - WARNING - La station peinture est en panne, aucun produit traité.
+2025-03-11 19:04:35,764 - WARNING - La station peinture est en panne, aucun produit traité.
+2025-03-11 19:04:35,765 - WARNING - La station peinture est en panne, aucun produit traité.
+2025-03-11 19:04:35,765 - INFO - La station peinture est réparée et reprend son fonctionnement.
+2025-03-11 19:04:36,101 - INFO - Produit TOY-005-BLUE a terminé l'étape peinture en 3.31s.
+2025-03-11 19:04:36,101 - INFO - Produit TOY-005-BLUE ajouté à la file d'attente de controle_qualite.
+2025-03-11 19:04:36,187 - INFO - Produit TOY-005-BLUE a terminé l'étape controle_qualite en 0.85s.
+2025-03-11 19:04:36,188 - WARNING - Produit TOY-005-BLUE marqué comme défectueux, ajouté à la pile.
+2025-03-11 19:04:36,188 - INFO - Produit TOY-005-BLUE renvoyé à l'étape assemblage pour correction (tentative 2).
+2025-03-11 19:04:36,188 - INFO - Produit TOY-005-BLUE ajouté à la file d'attente de assemblage.
+2025-03-11 19:04:36,333 - INFO - Produit TOY-005-BLUE a terminé l'étape assemblage en 1.40s.
+2025-03-11 19:04:36,334 - INFO - Produit TOY-005-BLUE ajouté à la file d'attente de peinture.
+2025-03-11 19:04:36,633 - INFO - Produit TOY-006-GREEN a terminé l'étape peinture en 2.97s.
+2025-03-11 19:04:36,634 - INFO - Produit TOY-006-GREEN ajouté à la file d'attente de controle_qualite.
+2025-03-11 19:04:36,748 - INFO - Produit TOY-006-GREEN a terminé l'étape controle_qualite en 1.10s.
+2025-03-11 19:04:36,750 - INFO - Produit TOY-006-GREEN ajouté à la file d'attente de emballage.
+2025-03-11 19:04:36,833 - INFO - Produit TOY-006-GREEN a terminé l'étape emballage en 0.78s.
+2025-03-11 19:04:37,255 - INFO - Produit TOY-007-BLUE a terminé l'étape peinture en 4.16s.
+2025-03-11 19:04:37,256 - INFO - Produit TOY-007-BLUE ajouté à la file d'attente de controle_qualite.
+2025-03-11 19:04:37,349 - INFO - Produit TOY-007-BLUE a terminé l'étape controle_qualite en 0.87s.
+2025-03-11 19:04:37,349 - INFO - Produit TOY-007-BLUE ajouté à la file d'attente de emballage.
+2025-03-11 19:04:37,469 - INFO - Produit TOY-007-BLUE a terminé l'étape emballage en 1.14s.
+2025-03-11 19:04:37,641 - INFO - Produit TOY-008-RED a terminé l'étape peinture en 1.66s.
+2025-03-11 19:04:37,642 - INFO - Produit TOY-008-RED ajouté à la file d'attente de controle_qualite.
+2025-03-11 19:04:37,642 - WARNING - La station controle_qualite est en panne pour 5.58s.
+2025-03-11 19:04:37,642 - WARNING - La station controle_qualite est en panne, aucun produit traité.
+2025-03-11 19:04:38,075 - INFO - Produit TOY-009-BLUE a terminé l'étape peinture en 4.28s.
+2025-03-11 19:04:38,076 - INFO - Produit TOY-009-BLUE ajouté à la file d'attente de controle_qualite.
+2025-03-11 19:04:38,076 - WARNING - La station controle_qualite est en panne, aucun produit traité.
+2025-03-11 19:04:38,357 - INFO - Produit TOY-010-BLUE a terminé l'étape peinture en 2.77s.
+2025-03-11 19:04:38,358 - INFO - Produit TOY-010-BLUE ajouté à la file d'attente de controle_qualite.
+2025-03-11 19:04:38,358 - WARNING - La station controle_qualite est en panne, aucun produit traité.
+2025-03-11 19:04:38,770 - INFO - Produit TOY-001-GREEN a terminé l'étape peinture en 4.07s.
+2025-03-11 19:04:38,771 - INFO - Produit TOY-001-GREEN ajouté à la file d'attente de controle_qualite.
+2025-03-11 19:04:38,772 - WARNING - La station controle_qualite est en panne, aucun produit traité.
+2025-03-11 19:04:38,937 - INFO - Produit TOY-005-BLUE a terminé l'étape peinture en 1.63s.
+2025-03-11 19:04:38,937 - INFO - Produit TOY-005-BLUE ajouté à la file d'attente de controle_qualite.
+2025-03-11 19:04:38,937 - WARNING - La station controle_qualite est en panne, aucun produit traité.
+2025-03-11 19:04:38,937 - WARNING - La station controle_qualite est en panne, aucun produit traité.
+2025-03-11 19:04:38,937 - WARNING - La station emballage est en panne pour 9.76s.
+2025-03-11 19:04:38,937 - WARNING - La station emballage est en panne, aucun produit traité.
+2025-03-11 19:04:38,937 - WARNING - La station assemblage est en panne pour 6.99s.
+2025-03-11 19:04:38,938 - WARNING - La station assemblage est en panne, aucun produit traité.
+2025-03-11 19:04:38,938 - INFO - La station controle_qualite est réparée et reprend son fonctionnement.
+2025-03-11 19:04:39,038 - INFO - Produit TOY-008-RED a terminé l'étape controle_qualite en 0.95s.
+2025-03-11 19:04:39,039 - INFO - Produit TOY-008-RED ajouté à la file d'attente de emballage.
+2025-03-11 19:04:39,039 - WARNING - La station emballage est en panne, aucun produit traité.
+2025-03-11 19:04:39,039 - WARNING - La station assemblage est en panne, aucun produit traité.
+2025-03-11 19:04:39,182 - INFO - Produit TOY-009-BLUE a terminé l'étape controle_qualite en 1.38s.
+2025-03-11 19:04:39,182 - WARNING - Produit TOY-009-BLUE marqué comme défectueux, ajouté à la pile.
+2025-03-11 19:04:39,182 - INFO - Produit TOY-009-BLUE renvoyé à l'étape peinture pour correction (tentative 2).
+2025-03-11 19:04:39,182 - INFO - Produit TOY-009-BLUE ajouté à la file d'attente de peinture.
+2025-03-11 19:04:39,182 - WARNING - La station emballage est en panne, aucun produit traité.
+2025-03-11 19:04:39,182 - WARNING - La station assemblage est en panne, aucun produit traité.
+2025-03-11 19:04:39,564 - INFO - Produit TOY-009-BLUE a terminé l'étape peinture en 3.77s.
+2025-03-11 19:04:39,576 - INFO - Produit TOY-009-BLUE ajouté à la file d'attente de controle_qualite.
+2025-03-11 19:04:39,696 - INFO - Produit TOY-010-BLUE a terminé l'étape controle_qualite en 1.20s.
+2025-03-11 19:04:39,697 - WARNING - Produit TOY-010-BLUE marqué comme défectueux, ajouté à la pile.
+2025-03-11 19:04:39,697 - INFO - Produit TOY-010-BLUE renvoyé à l'étape peinture pour correction (tentative 2).
+2025-03-11 19:04:39,697 - INFO - Produit TOY-010-BLUE ajouté à la file d'attente de peinture.
+2025-03-11 19:04:39,697 - WARNING - La station emballage est en panne, aucun produit traité.
+2025-03-11 19:04:39,697 - WARNING - La station assemblage est en panne, aucun produit traité.
+2025-03-11 19:04:40,042 - INFO - Produit TOY-010-BLUE a terminé l'étape peinture en 3.41s.
+2025-03-11 19:04:40,043 - INFO - Produit TOY-010-BLUE ajouté à la file d'attente de controle_qualite.
+2025-03-11 19:04:40,133 - INFO - Produit TOY-001-GREEN a terminé l'étape controle_qualite en 0.85s.
+2025-03-11 19:04:40,134 - INFO - Produit TOY-001-GREEN ajouté à la file d'attente de emballage.
+2025-03-11 19:04:40,134 - WARNING - La station emballage est en panne, aucun produit traité.
+2025-03-11 19:04:40,134 - WARNING - La station assemblage est en panne, aucun produit traité.
+2025-03-11 19:04:40,245 - INFO - Produit TOY-005-BLUE a terminé l'étape controle_qualite en 1.06s.
+2025-03-11 19:04:40,245 - INFO - Produit TOY-005-BLUE ajouté à la file d'attente de emballage.
+2025-03-11 19:04:40,245 - WARNING - La station emballage est en panne, aucun produit traité.
+2025-03-11 19:04:40,245 - WARNING - La station assemblage est en panne, aucun produit traité.
+2025-03-11 19:04:40,366 - INFO - Produit TOY-009-BLUE a terminé l'étape controle_qualite en 1.16s.
+2025-03-11 19:04:40,366 - INFO - Produit TOY-009-BLUE ajouté à la file d'attente de emballage.
+2025-03-11 19:04:40,367 - WARNING - La station emballage est en panne, aucun produit traité.
+2025-03-11 19:04:40,367 - WARNING - La station assemblage est en panne, aucun produit traité.
+2025-03-11 19:04:40,486 - INFO - Produit TOY-010-BLUE a terminé l'étape controle_qualite en 1.16s.
+2025-03-11 19:04:40,487 - INFO - Produit TOY-010-BLUE ajouté à la file d'attente de emballage.
+2025-03-11 19:04:40,487 - WARNING - La station emballage est en panne, aucun produit traité.
+2025-03-11 19:04:40,487 - INFO - La station assemblage est réparée et reprend son fonctionnement.
+2025-03-11 19:04:40,487 - WARNING - La station emballage est en panne, aucun produit traité.
+2025-03-11 19:04:40,487 - WARNING - La station emballage est en panne, aucun produit traité.
+2025-03-11 19:04:40,487 - INFO - La station emballage est réparée et reprend son fonctionnement.
+2025-03-11 19:04:40,617 - INFO - Produit TOY-008-RED a terminé l'étape emballage en 1.29s.
+2025-03-11 19:04:40,722 - INFO - Produit TOY-001-GREEN a terminé l'étape emballage en 1.02s.
+2025-03-11 19:04:40,866 - INFO - Produit TOY-005-BLUE a terminé l'étape emballage en 1.41s.
+2025-03-11 19:04:40,922 - INFO - Produit TOY-009-BLUE a terminé l'étape emballage en 0.50s.
+2025-03-11 19:04:41,031 - INFO - Produit TOY-010-BLUE a terminé l'étape emballage en 1.02s.

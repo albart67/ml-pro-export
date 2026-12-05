@@ -1,0 +1,1001 @@
+age_group,region,type_contrat,support_utilise,produit_achete,mode_paiement,fidelite,nb_achats,satisfaction
+46-60,Ouest,Biennal,Souvent,Standard,Carte,Bronze,37,Moyen
+60+,Ouest,Biennal,Jamais,Basic,Chèque,Bronze,42,Faible
+36-45,Ouest,Annuel,Parfois,Standard,Carte,Or,13,Moyen
+60+,Ouest,Mensuel,Rarement,Standard,Chèque,Nouveau,36,Faible
+60+,Centre,Annuel,Souvent,Premium,Carte,Platine,13,Moyen
+26-35,Centre,Mensuel,Jamais,Standard,Chèque,Nouveau,12,Moyen
+36-45,Sud,Mensuel,Jamais,Premium,Chèque,Bronze,37,Moyen
+36-45,Nord,Mensuel,Parfois,Enterprise,Carte,Platine,10,Très Élevé
+36-45,Ouest,Annuel,Souvent,Basic,Carte,Nouveau,9,Faible
+60+,Sud,Mensuel,Parfois,Standard,Chèque,Argent,7,Élevé
+46-60,Nord,Annuel,Parfois,Basic,Espèces,Or,2,Élevé
+36-45,Est,Biennal,Souvent,Standard,Virement,Or,23,Moyen
+60+,Centre,Biennal,Souvent,Basic,Espèces,Argent,39,Faible
+26-35,Nord,Mensuel,Souvent,Standard,Espèces,Bronze,40,Faible
+46-60,Est,Annuel,Rarement,Standard,Carte,Platine,39,Très Élevé
+26-35,Nord,Biennal,Souvent,Standard,Virement,Or,21,Élevé
+46-60,Centre,Annuel,Jamais,Standard,Espèces,Argent,23,Élevé
+60+,Centre,Annuel,Parfois,Standard,Carte,Argent,29,Moyen
+18-25,Sud,Mensuel,Rarement,Standard,Espèces,Bronze,14,Faible
+46-60,Ouest,Biennal,Souvent,Standard,Espèces,Bronze,26,Faible
+26-35,Nord,Mensuel,Rarement,Standard,Carte,Nouveau,5,Moyen
+60+,Nord,Mensuel,Souvent,Standard,Carte,Or,31,Élevé
+46-60,Est,Biennal,Rarement,Basic,Carte,Nouveau,25,Faible
+18-25,Centre,Biennal,Parfois,Premium,Virement,Argent,31,Élevé
+18-25,Nord,Annuel,Parfois,Standard,Espèces,Platine,20,Élevé
+36-45,Centre,Biennal,Jamais,Premium,Carte,Platine,44,Très Élevé
+36-45,Nord,Annuel,Jamais,Standard,Chèque,Bronze,17,Faible
+26-35,Sud,Annuel,Souvent,Standard,Espèces,Platine,45,Élevé
+46-60,Ouest,Annuel,Parfois,Basic,Chèque,Platine,2,Élevé
+46-60,Nord,Biennal,Rarement,Enterprise,Virement,Platine,25,Élevé
+36-45,Centre,Mensuel,Rarement,Enterprise,Carte,Argent,13,Très Élevé
+46-60,Sud,Annuel,Rarement,Basic,Chèque,Platine,39,Très Élevé
+46-60,Nord,Mensuel,Jamais,Premium,Virement,Platine,28,Élevé
+18-25,Est,Mensuel,Rarement,Enterprise,Carte,Platine,42,Très Élevé
+36-45,Ouest,Biennal,Jamais,Basic,Chèque,Nouveau,6,Très Élevé
+60+,Nord,Mensuel,Jamais,Basic,Chèque,Argent,3,Moyen
+36-45,Sud,Mensuel,Souvent,Enterprise,Virement,Bronze,35,Élevé
+60+,Est,Biennal,Rarement,Premium,Carte,Nouveau,18,Élevé
+18-25,Sud,Annuel,Rarement,Basic,Carte,Or,11,Moyen
+26-35,Sud,Mensuel,Parfois,Standard,Chèque,Argent,20,Faible
+46-60,Est,Biennal,Souvent,Premium,Chèque,Argent,5,Moyen
+18-25,Sud,Mensuel,Parfois,Premium,Chèque,Or,19,Élevé
+46-60,Est,Mensuel,Souvent,Enterprise,Carte,Or,22,Faible
+26-35,Nord,Annuel,Rarement,Enterprise,Virement,Or,19,Très Élevé
+26-35,Est,Mensuel,Jamais,Standard,Virement,Bronze,47,Élevé
+18-25,Est,Biennal,Jamais,Basic,Carte,Platine,16,Élevé
+26-35,Ouest,Mensuel,Jamais,Enterprise,Espèces,Argent,24,Moyen
+60+,Est,Annuel,Jamais,Enterprise,Virement,Platine,41,Très Élevé
+26-35,Est,Annuel,Jamais,Premium,Chèque,Platine,4,Très Élevé
+46-60,Nord,Biennal,Parfois,Enterprise,Espèces,Or,15,Très Élevé
+46-60,Ouest,Annuel,Souvent,Enterprise,Espèces,Bronze,25,Moyen
+46-60,Centre,Mensuel,Rarement,Enterprise,Virement,Nouveau,44,Élevé
+46-60,Nord,Annuel,Parfois,Enterprise,Espèces,Bronze,35,Moyen
+60+,Nord,Biennal,Souvent,Premium,Espèces,Platine,14,Élevé
+36-45,Centre,Annuel,Jamais,Standard,Virement,Bronze,49,Moyen
+18-25,Est,Annuel,Souvent,Standard,Virement,Or,19,Élevé
+46-60,Sud,Annuel,Souvent,Basic,Espèces,Nouveau,38,Faible
+26-35,Ouest,Biennal,Jamais,Enterprise,Chèque,Or,36,Élevé
+46-60,Sud,Annuel,Jamais,Premium,Carte,Nouveau,7,Élevé
+26-35,Centre,Annuel,Jamais,Basic,Espèces,Platine,30,Moyen
+26-35,Nord,Mensuel,Rarement,Basic,Espèces,Nouveau,19,Moyen
+46-60,Nord,Biennal,Jamais,Standard,Chèque,Nouveau,49,Élevé
+60+,Ouest,Annuel,Rarement,Premium,Espèces,Nouveau,25,Élevé
+26-35,Nord,Biennal,Jamais,Premium,Espèces,Bronze,16,Élevé
+26-35,Nord,Annuel,Rarement,Premium,Carte,Bronze,47,Moyen
+46-60,Ouest,Annuel,Souvent,Standard,Carte,Platine,40,Très Élevé
+26-35,Ouest,Annuel,Parfois,Standard,Carte,Nouveau,8,Moyen
+26-35,Centre,Mensuel,Souvent,Standard,Virement,Argent,18,Faible
+46-60,Nord,Mensuel,Souvent,Standard,Virement,Platine,28,Moyen
+46-60,Nord,Mensuel,Jamais,Standard,Carte,Nouveau,16,Faible
+18-25,Centre,Biennal,Rarement,Enterprise,Carte,Nouveau,19,Très Élevé
+60+,Est,Biennal,Parfois,Enterprise,Virement,Bronze,42,Élevé
+60+,Est,Mensuel,Jamais,Premium,Chèque,Platine,17,Très Élevé
+26-35,Est,Biennal,Jamais,Basic,Espèces,Nouveau,45,Élevé
+60+,Centre,Annuel,Jamais,Premium,Espèces,Nouveau,13,Très Élevé
+26-35,Nord,Annuel,Souvent,Basic,Carte,Platine,7,Moyen
+18-25,Centre,Annuel,Rarement,Standard,Chèque,Argent,27,Faible
+46-60,Centre,Mensuel,Rarement,Basic,Virement,Platine,10,Faible
+46-60,Est,Biennal,Parfois,Premium,Carte,Platine,34,Très Élevé
+46-60,Sud,Mensuel,Rarement,Premium,Chèque,Argent,36,Très Élevé
+60+,Nord,Biennal,Rarement,Basic,Chèque,Platine,25,Très Élevé
+18-25,Est,Annuel,Jamais,Enterprise,Chèque,Nouveau,6,Élevé
+60+,Sud,Mensuel,Jamais,Standard,Virement,Platine,24,Moyen
+60+,Sud,Biennal,Souvent,Standard,Virement,Argent,18,Faible
+18-25,Ouest,Biennal,Jamais,Premium,Espèces,Or,23,Très Élevé
+18-25,Nord,Annuel,Jamais,Enterprise,Espèces,Platine,6,Très Élevé
+18-25,Sud,Mensuel,Jamais,Basic,Chèque,Bronze,29,Faible
+18-25,Est,Mensuel,Jamais,Standard,Chèque,Nouveau,25,Moyen
+46-60,Ouest,Mensuel,Souvent,Enterprise,Virement,Nouveau,17,Moyen
+36-45,Nord,Annuel,Jamais,Standard,Espèces,Bronze,46,Très Élevé
+36-45,Centre,Mensuel,Parfois,Enterprise,Chèque,Bronze,24,Élevé
+18-25,Est,Annuel,Parfois,Enterprise,Espèces,Platine,11,Très Élevé
+36-45,Sud,Annuel,Parfois,Premium,Espèces,Bronze,26,Très Élevé
+36-45,Sud,Annuel,Parfois,Standard,Chèque,Or,34,Élevé
+18-25,Est,Biennal,Jamais,Basic,Virement,Argent,28,Moyen
+36-45,Sud,Mensuel,Parfois,Premium,Chèque,Bronze,3,Moyen
+60+,Ouest,Mensuel,Jamais,Premium,Chèque,Bronze,11,Élevé
+26-35,Nord,Annuel,Souvent,Basic,Espèces,Or,38,Faible
+26-35,Ouest,Annuel,Parfois,Premium,Chèque,Nouveau,14,Faible
+18-25,Sud,Mensuel,Rarement,Enterprise,Virement,Nouveau,26,Moyen
+46-60,Centre,Annuel,Parfois,Enterprise,Chèque,Platine,48,Très Élevé
+18-25,Nord,Mensuel,Parfois,Standard,Virement,Or,21,Moyen
+46-60,Nord,Biennal,Jamais,Standard,Virement,Argent,39,Moyen
+26-35,Est,Annuel,Parfois,Basic,Espèces,Argent,30,Moyen
+18-25,Est,Mensuel,Rarement,Standard,Carte,Or,8,Élevé
+60+,Centre,Annuel,Jamais,Enterprise,Carte,Argent,20,Très Élevé
+36-45,Nord,Mensuel,Jamais,Basic,Espèces,Nouveau,48,Faible
+46-60,Centre,Mensuel,Souvent,Basic,Chèque,Argent,32,Faible
+36-45,Est,Annuel,Souvent,Standard,Espèces,Argent,22,Élevé
+36-45,Est,Biennal,Parfois,Enterprise,Virement,Or,7,Très Élevé
+18-25,Nord,Mensuel,Souvent,Basic,Carte,Or,9,Moyen
+36-45,Ouest,Mensuel,Souvent,Enterprise,Espèces,Argent,45,Faible
+60+,Sud,Mensuel,Souvent,Enterprise,Chèque,Bronze,1,Moyen
+36-45,Est,Biennal,Jamais,Enterprise,Espèces,Or,29,Très Élevé
+18-25,Est,Biennal,Jamais,Standard,Carte,Platine,8,Très Élevé
+60+,Ouest,Annuel,Jamais,Premium,Espèces,Platine,4,Très Élevé
+26-35,Ouest,Biennal,Souvent,Premium,Espèces,Nouveau,35,Faible
+36-45,Centre,Annuel,Jamais,Basic,Carte,Argent,3,Faible
+18-25,Centre,Annuel,Souvent,Enterprise,Virement,Bronze,45,Élevé
+26-35,Sud,Biennal,Jamais,Standard,Virement,Nouveau,40,Moyen
+26-35,Sud,Annuel,Jamais,Enterprise,Carte,Argent,7,Très Élevé
+46-60,Nord,Biennal,Rarement,Enterprise,Espèces,Or,27,Très Élevé
+60+,Centre,Annuel,Parfois,Standard,Carte,Platine,1,Très Élevé
+36-45,Est,Biennal,Souvent,Premium,Virement,Bronze,27,Moyen
+18-25,Centre,Biennal,Rarement,Enterprise,Chèque,Platine,16,Très Élevé
+46-60,Est,Annuel,Jamais,Enterprise,Espèces,Or,38,Élevé
+60+,Ouest,Mensuel,Souvent,Premium,Virement,Argent,7,Moyen
+46-60,Centre,Annuel,Jamais,Standard,Espèces,Or,44,Très Élevé
+60+,Ouest,Biennal,Parfois,Basic,Carte,Or,23,Moyen
+60+,Sud,Mensuel,Rarement,Premium,Chèque,Platine,41,Très Élevé
+36-45,Sud,Annuel,Parfois,Basic,Carte,Bronze,11,Faible
+60+,Nord,Annuel,Rarement,Basic,Chèque,Or,42,Faible
+46-60,Centre,Annuel,Jamais,Premium,Espèces,Platine,33,Très Élevé
+60+,Ouest,Mensuel,Parfois,Enterprise,Espèces,Bronze,36,Moyen
+36-45,Est,Biennal,Parfois,Basic,Carte,Argent,37,Élevé
+36-45,Sud,Annuel,Jamais,Basic,Chèque,Argent,41,Très Élevé
+46-60,Sud,Annuel,Parfois,Standard,Chèque,Nouveau,17,Élevé
+26-35,Est,Annuel,Souvent,Enterprise,Espèces,Platine,35,Très Élevé
+26-35,Ouest,Annuel,Rarement,Basic,Carte,Bronze,48,Faible
+60+,Ouest,Annuel,Rarement,Standard,Chèque,Or,5,Très Élevé
+18-25,Centre,Biennal,Rarement,Enterprise,Espèces,Argent,48,Très Élevé
+60+,Centre,Biennal,Souvent,Premium,Virement,Bronze,32,Faible
+46-60,Nord,Annuel,Rarement,Premium,Carte,Platine,3,Très Élevé
+46-60,Sud,Mensuel,Jamais,Standard,Virement,Nouveau,47,Faible
+46-60,Centre,Biennal,Parfois,Premium,Carte,Argent,35,Élevé
+46-60,Ouest,Mensuel,Souvent,Basic,Espèces,Bronze,14,Faible
+46-60,Est,Biennal,Rarement,Enterprise,Chèque,Bronze,48,Très Élevé
+36-45,Ouest,Annuel,Jamais,Basic,Chèque,Bronze,31,Élevé
+26-35,Sud,Biennal,Parfois,Basic,Chèque,Platine,31,Élevé
+46-60,Ouest,Annuel,Parfois,Premium,Carte,Platine,17,Très Élevé
+18-25,Nord,Biennal,Souvent,Basic,Espèces,Platine,24,Très Élevé
+18-25,Sud,Annuel,Souvent,Premium,Virement,Or,23,Élevé
+18-25,Est,Annuel,Souvent,Enterprise,Espèces,Bronze,18,Moyen
+18-25,Nord,Annuel,Jamais,Enterprise,Virement,Argent,14,Très Élevé
+36-45,Sud,Annuel,Jamais,Basic,Carte,Platine,15,Élevé
+18-25,Est,Mensuel,Souvent,Standard,Carte,Platine,15,Moyen
+46-60,Nord,Annuel,Rarement,Premium,Virement,Bronze,6,Élevé
+60+,Nord,Mensuel,Parfois,Premium,Virement,Platine,27,Élevé
+18-25,Sud,Mensuel,Parfois,Basic,Virement,Or,15,Faible
+36-45,Centre,Annuel,Jamais,Premium,Espèces,Or,36,Moyen
+36-45,Nord,Mensuel,Parfois,Premium,Virement,Platine,8,Très Élevé
+18-25,Nord,Biennal,Rarement,Standard,Carte,Bronze,15,Élevé
+60+,Est,Annuel,Parfois,Standard,Carte,Bronze,3,Faible
+18-25,Ouest,Mensuel,Jamais,Basic,Chèque,Bronze,47,Faible
+36-45,Sud,Annuel,Jamais,Standard,Virement,Nouveau,13,Moyen
+26-35,Sud,Annuel,Rarement,Basic,Espèces,Platine,41,Très Élevé
+46-60,Centre,Annuel,Rarement,Enterprise,Espèces,Bronze,34,Moyen
+36-45,Centre,Mensuel,Parfois,Basic,Espèces,Or,24,Faible
+18-25,Sud,Biennal,Parfois,Enterprise,Chèque,Argent,40,Très Élevé
+46-60,Centre,Biennal,Jamais,Basic,Carte,Argent,32,Moyen
+18-25,Est,Mensuel,Rarement,Premium,Espèces,Bronze,32,Moyen
+18-25,Sud,Annuel,Rarement,Standard,Carte,Argent,30,Moyen
+26-35,Centre,Mensuel,Rarement,Enterprise,Chèque,Argent,49,Très Élevé
+46-60,Sud,Mensuel,Parfois,Basic,Virement,Nouveau,13,Faible
+46-60,Ouest,Mensuel,Rarement,Standard,Virement,Or,1,Moyen
+26-35,Nord,Annuel,Jamais,Basic,Virement,Or,34,Moyen
+36-45,Sud,Mensuel,Jamais,Standard,Espèces,Nouveau,15,Faible
+18-25,Nord,Annuel,Parfois,Standard,Virement,Nouveau,44,Faible
+60+,Centre,Mensuel,Souvent,Basic,Espèces,Argent,14,Faible
+18-25,Nord,Biennal,Parfois,Enterprise,Chèque,Platine,29,Très Élevé
+18-25,Sud,Mensuel,Souvent,Enterprise,Chèque,Argent,34,Faible
+36-45,Ouest,Mensuel,Rarement,Premium,Espèces,Nouveau,18,Faible
+18-25,Centre,Biennal,Parfois,Standard,Carte,Or,7,Moyen
+26-35,Sud,Annuel,Jamais,Premium,Virement,Argent,29,Élevé
+26-35,Centre,Annuel,Rarement,Premium,Virement,Platine,31,Élevé
+46-60,Est,Mensuel,Jamais,Basic,Virement,Argent,25,Moyen
+60+,Nord,Biennal,Rarement,Basic,Espèces,Bronze,38,Moyen
+18-25,Est,Annuel,Parfois,Basic,Chèque,Argent,14,Faible
+18-25,Sud,Mensuel,Souvent,Standard,Virement,Nouveau,8,Faible
+36-45,Ouest,Biennal,Rarement,Basic,Chèque,Or,27,Élevé
+26-35,Centre,Annuel,Souvent,Basic,Virement,Or,2,Faible
+60+,Nord,Annuel,Rarement,Standard,Virement,Nouveau,17,Élevé
+46-60,Centre,Biennal,Jamais,Standard,Espèces,Bronze,37,Très Élevé
+26-35,Sud,Biennal,Jamais,Enterprise,Carte,Nouveau,14,Très Élevé
+46-60,Centre,Biennal,Rarement,Basic,Espèces,Argent,25,Faible
+36-45,Nord,Biennal,Souvent,Basic,Virement,Nouveau,30,Faible
+36-45,Sud,Mensuel,Parfois,Basic,Virement,Nouveau,29,Moyen
+18-25,Centre,Biennal,Parfois,Enterprise,Carte,Bronze,20,Faible
+60+,Ouest,Annuel,Jamais,Basic,Chèque,Argent,21,Très Élevé
+46-60,Sud,Annuel,Parfois,Enterprise,Chèque,Platine,22,Très Élevé
+26-35,Sud,Mensuel,Jamais,Premium,Virement,Platine,35,Très Élevé
+36-45,Ouest,Annuel,Parfois,Enterprise,Chèque,Or,37,Élevé
+18-25,Est,Annuel,Rarement,Premium,Virement,Nouveau,16,Moyen
+18-25,Nord,Biennal,Jamais,Basic,Carte,Or,49,Très Élevé
+46-60,Est,Annuel,Jamais,Premium,Carte,Bronze,43,Moyen
+36-45,Centre,Mensuel,Rarement,Enterprise,Virement,Platine,17,Très Élevé
+60+,Ouest,Biennal,Jamais,Standard,Carte,Nouveau,16,Élevé
+36-45,Est,Biennal,Parfois,Premium,Espèces,Bronze,2,Moyen
+46-60,Sud,Mensuel,Parfois,Premium,Espèces,Bronze,4,Moyen
+46-60,Centre,Biennal,Jamais,Basic,Carte,Nouveau,21,Faible
+36-45,Centre,Biennal,Parfois,Enterprise,Virement,Bronze,39,Élevé
+46-60,Est,Mensuel,Souvent,Premium,Virement,Nouveau,34,Faible
+36-45,Est,Biennal,Jamais,Premium,Carte,Nouveau,30,Faible
+26-35,Ouest,Mensuel,Rarement,Premium,Chèque,Argent,6,Élevé
+36-45,Nord,Mensuel,Souvent,Premium,Espèces,Or,17,Faible
+36-45,Est,Annuel,Jamais,Standard,Chèque,Bronze,39,Moyen
+46-60,Est,Annuel,Rarement,Enterprise,Virement,Bronze,25,Très Élevé
+46-60,Sud,Biennal,Parfois,Basic,Virement,Argent,5,Faible
+18-25,Centre,Biennal,Rarement,Basic,Chèque,Argent,5,Élevé
+18-25,Nord,Mensuel,Souvent,Standard,Carte,Argent,20,Faible
+26-35,Sud,Biennal,Parfois,Enterprise,Chèque,Platine,16,Très Élevé
+18-25,Ouest,Mensuel,Jamais,Premium,Chèque,Platine,41,Très Élevé
+36-45,Ouest,Mensuel,Parfois,Standard,Espèces,Platine,37,Élevé
+46-60,Est,Biennal,Jamais,Enterprise,Espèces,Nouveau,40,Élevé
+18-25,Est,Mensuel,Jamais,Premium,Chèque,Bronze,9,Faible
+18-25,Ouest,Annuel,Rarement,Standard,Chèque,Or,5,Très Élevé
+26-35,Est,Biennal,Rarement,Enterprise,Virement,Nouveau,42,Élevé
+26-35,Nord,Annuel,Rarement,Basic,Espèces,Bronze,2,Moyen
+36-45,Est,Biennal,Souvent,Basic,Espèces,Bronze,9,Faible
+46-60,Centre,Mensuel,Souvent,Enterprise,Virement,Argent,43,Élevé
+26-35,Est,Biennal,Rarement,Basic,Carte,Argent,36,Faible
+18-25,Sud,Annuel,Souvent,Enterprise,Espèces,Nouveau,22,Faible
+46-60,Nord,Mensuel,Parfois,Premium,Espèces,Argent,22,Moyen
+46-60,Sud,Biennal,Parfois,Enterprise,Carte,Bronze,22,Élevé
+18-25,Sud,Biennal,Souvent,Premium,Espèces,Argent,34,Moyen
+26-35,Centre,Biennal,Souvent,Standard,Espèces,Platine,29,Très Élevé
+18-25,Nord,Annuel,Parfois,Enterprise,Carte,Argent,38,Très Élevé
+46-60,Nord,Annuel,Jamais,Standard,Carte,Bronze,46,Moyen
+60+,Nord,Biennal,Parfois,Basic,Chèque,Nouveau,33,Moyen
+60+,Nord,Mensuel,Parfois,Premium,Virement,Or,18,Élevé
+36-45,Nord,Mensuel,Souvent,Enterprise,Virement,Argent,7,Faible
+18-25,Centre,Annuel,Parfois,Standard,Carte,Bronze,1,Faible
+18-25,Est,Mensuel,Souvent,Premium,Carte,Or,33,Élevé
+36-45,Sud,Annuel,Souvent,Premium,Espèces,Or,1,Très Élevé
+36-45,Nord,Biennal,Rarement,Basic,Chèque,Platine,24,Très Élevé
+36-45,Est,Annuel,Parfois,Basic,Chèque,Or,4,Faible
+46-60,Est,Annuel,Jamais,Premium,Carte,Bronze,4,Moyen
+18-25,Sud,Biennal,Rarement,Premium,Espèces,Bronze,18,Moyen
+46-60,Centre,Mensuel,Souvent,Enterprise,Espèces,Argent,27,Élevé
+36-45,Ouest,Annuel,Souvent,Premium,Virement,Argent,43,Faible
+18-25,Ouest,Annuel,Jamais,Enterprise,Virement,Argent,32,Très Élevé
+46-60,Est,Biennal,Souvent,Premium,Espèces,Or,33,Très Élevé
+46-60,Sud,Mensuel,Parfois,Basic,Virement,Or,28,Très Élevé
+36-45,Ouest,Annuel,Rarement,Enterprise,Carte,Platine,42,Très Élevé
+18-25,Est,Biennal,Souvent,Standard,Espèces,Argent,41,Moyen
+36-45,Centre,Annuel,Souvent,Basic,Virement,Nouveau,36,Faible
+18-25,Ouest,Biennal,Jamais,Enterprise,Chèque,Platine,6,Très Élevé
+60+,Est,Mensuel,Parfois,Enterprise,Espèces,Nouveau,16,Moyen
+26-35,Est,Mensuel,Souvent,Standard,Espèces,Or,34,Élevé
+26-35,Nord,Mensuel,Jamais,Enterprise,Chèque,Platine,23,Très Élevé
+26-35,Centre,Mensuel,Souvent,Premium,Carte,Platine,42,Moyen
+36-45,Nord,Annuel,Jamais,Standard,Chèque,Bronze,24,Faible
+60+,Sud,Annuel,Jamais,Basic,Espèces,Or,49,Élevé
+18-25,Nord,Mensuel,Parfois,Basic,Carte,Or,13,Faible
+46-60,Nord,Mensuel,Souvent,Premium,Virement,Platine,18,Élevé
+18-25,Ouest,Mensuel,Parfois,Basic,Virement,Or,13,Moyen
+46-60,Est,Annuel,Jamais,Enterprise,Virement,Platine,49,Élevé
+18-25,Centre,Mensuel,Rarement,Enterprise,Espèces,Bronze,37,Élevé
+60+,Nord,Mensuel,Souvent,Premium,Chèque,Platine,43,Très Élevé
+46-60,Centre,Mensuel,Rarement,Basic,Carte,Or,39,Élevé
+36-45,Nord,Biennal,Souvent,Basic,Virement,Or,42,Faible
+18-25,Sud,Mensuel,Parfois,Premium,Carte,Platine,17,Très Élevé
+18-25,Nord,Biennal,Parfois,Standard,Espèces,Platine,15,Très Élevé
+46-60,Ouest,Biennal,Parfois,Basic,Virement,Platine,18,Élevé
+36-45,Est,Mensuel,Parfois,Standard,Espèces,Argent,23,Faible
+36-45,Sud,Biennal,Parfois,Basic,Chèque,Or,30,Très Élevé
+60+,Nord,Mensuel,Rarement,Basic,Espèces,Or,34,Moyen
+36-45,Centre,Annuel,Parfois,Basic,Espèces,Argent,4,Faible
+36-45,Sud,Annuel,Jamais,Basic,Chèque,Platine,3,Élevé
+36-45,Sud,Annuel,Jamais,Enterprise,Carte,Bronze,7,Très Élevé
+26-35,Nord,Annuel,Rarement,Standard,Chèque,Platine,18,Très Élevé
+60+,Sud,Biennal,Souvent,Standard,Chèque,Platine,42,Très Élevé
+18-25,Centre,Mensuel,Jamais,Basic,Espèces,Argent,7,Moyen
+46-60,Sud,Mensuel,Souvent,Basic,Carte,Or,40,Moyen
+18-25,Centre,Mensuel,Rarement,Standard,Virement,Platine,6,Élevé
+60+,Nord,Annuel,Souvent,Enterprise,Chèque,Or,22,Élevé
+46-60,Est,Annuel,Souvent,Premium,Carte,Nouveau,1,Moyen
+60+,Sud,Mensuel,Souvent,Premium,Chèque,Or,4,Faible
+36-45,Est,Annuel,Souvent,Standard,Chèque,Bronze,46,Faible
+46-60,Centre,Mensuel,Rarement,Basic,Chèque,Bronze,49,Faible
+36-45,Sud,Mensuel,Jamais,Basic,Chèque,Platine,43,Très Élevé
+18-25,Ouest,Mensuel,Parfois,Enterprise,Espèces,Or,29,Élevé
+18-25,Est,Mensuel,Souvent,Premium,Carte,Platine,21,Élevé
+46-60,Sud,Mensuel,Jamais,Enterprise,Carte,Argent,26,Très Élevé
+46-60,Est,Mensuel,Jamais,Premium,Carte,Bronze,14,Faible
+60+,Sud,Mensuel,Rarement,Standard,Chèque,Platine,9,Très Élevé
+60+,Nord,Annuel,Jamais,Premium,Espèces,Argent,47,Élevé
+36-45,Est,Mensuel,Rarement,Enterprise,Chèque,Platine,12,Très Élevé
+46-60,Ouest,Mensuel,Souvent,Enterprise,Chèque,Or,42,Très Élevé
+18-25,Ouest,Annuel,Souvent,Enterprise,Carte,Or,6,Élevé
+60+,Centre,Annuel,Parfois,Standard,Chèque,Or,20,Faible
+60+,Sud,Annuel,Parfois,Premium,Virement,Or,24,Moyen
+18-25,Est,Mensuel,Parfois,Premium,Chèque,Nouveau,27,Faible
+60+,Centre,Biennal,Jamais,Enterprise,Virement,Argent,38,Très Élevé
+36-45,Est,Biennal,Souvent,Premium,Chèque,Argent,8,Élevé
+46-60,Sud,Annuel,Rarement,Basic,Espèces,Or,1,Très Élevé
+18-25,Ouest,Biennal,Parfois,Basic,Espèces,Nouveau,49,Élevé
+46-60,Nord,Annuel,Rarement,Basic,Carte,Or,49,Très Élevé
+60+,Ouest,Mensuel,Rarement,Premium,Chèque,Nouveau,24,Très Élevé
+60+,Centre,Biennal,Parfois,Standard,Virement,Or,47,Très Élevé
+18-25,Nord,Mensuel,Souvent,Standard,Virement,Bronze,7,Faible
+36-45,Centre,Biennal,Parfois,Standard,Chèque,Bronze,19,Élevé
+26-35,Sud,Mensuel,Rarement,Standard,Virement,Platine,22,Très Élevé
+18-25,Nord,Biennal,Parfois,Basic,Espèces,Or,35,Élevé
+26-35,Centre,Mensuel,Rarement,Basic,Virement,Argent,30,Faible
+26-35,Sud,Mensuel,Rarement,Enterprise,Carte,Platine,29,Très Élevé
+36-45,Ouest,Biennal,Parfois,Premium,Espèces,Bronze,22,Moyen
+26-35,Sud,Mensuel,Jamais,Premium,Espèces,Or,11,Très Élevé
+26-35,Est,Mensuel,Parfois,Standard,Espèces,Platine,20,Élevé
+36-45,Sud,Mensuel,Jamais,Basic,Chèque,Or,29,Faible
+26-35,Sud,Biennal,Rarement,Standard,Chèque,Bronze,41,Moyen
+26-35,Est,Biennal,Rarement,Enterprise,Espèces,Platine,42,Très Élevé
+26-35,Centre,Mensuel,Jamais,Premium,Chèque,Bronze,34,Moyen
+18-25,Centre,Mensuel,Rarement,Premium,Virement,Nouveau,1,Élevé
+18-25,Sud,Biennal,Jamais,Standard,Chèque,Bronze,31,Élevé
+18-25,Est,Biennal,Jamais,Enterprise,Chèque,Or,30,Très Élevé
+36-45,Est,Mensuel,Rarement,Premium,Espèces,Argent,48,Très Élevé
+60+,Ouest,Mensuel,Souvent,Enterprise,Carte,Bronze,18,Élevé
+26-35,Centre,Mensuel,Jamais,Enterprise,Carte,Argent,17,Très Élevé
+26-35,Nord,Annuel,Parfois,Standard,Carte,Nouveau,38,Moyen
+36-45,Centre,Biennal,Parfois,Basic,Virement,Platine,14,Très Élevé
+26-35,Centre,Annuel,Rarement,Standard,Chèque,Platine,23,Élevé
+18-25,Ouest,Biennal,Souvent,Basic,Carte,Argent,25,Moyen
+60+,Nord,Biennal,Rarement,Enterprise,Espèces,Platine,15,Très Élevé
+46-60,Ouest,Biennal,Souvent,Basic,Carte,Bronze,46,Faible
+26-35,Nord,Biennal,Jamais,Enterprise,Carte,Argent,22,Très Élevé
+18-25,Sud,Biennal,Jamais,Premium,Chèque,Or,3,Moyen
+46-60,Nord,Biennal,Jamais,Premium,Chèque,Bronze,19,Élevé
+60+,Ouest,Biennal,Jamais,Premium,Chèque,Bronze,44,Très Élevé
+46-60,Centre,Annuel,Parfois,Standard,Virement,Bronze,34,Faible
+18-25,Nord,Mensuel,Parfois,Standard,Virement,Or,35,Élevé
+46-60,Nord,Mensuel,Rarement,Enterprise,Carte,Nouveau,1,Moyen
+36-45,Est,Annuel,Souvent,Premium,Chèque,Platine,21,Élevé
+46-60,Centre,Annuel,Jamais,Standard,Carte,Argent,29,Moyen
+26-35,Sud,Annuel,Jamais,Premium,Espèces,Nouveau,6,Élevé
+26-35,Ouest,Annuel,Souvent,Standard,Espèces,Argent,37,Moyen
+36-45,Sud,Biennal,Souvent,Basic,Chèque,Platine,1,Élevé
+18-25,Centre,Mensuel,Rarement,Basic,Chèque,Or,1,Moyen
+26-35,Nord,Biennal,Souvent,Premium,Espèces,Bronze,27,Faible
+60+,Nord,Mensuel,Jamais,Enterprise,Chèque,Bronze,21,Élevé
+26-35,Centre,Mensuel,Jamais,Standard,Virement,Or,16,Élevé
+26-35,Nord,Annuel,Jamais,Standard,Virement,Nouveau,44,Moyen
+18-25,Nord,Biennal,Jamais,Basic,Chèque,Nouveau,40,Moyen
+46-60,Nord,Annuel,Jamais,Basic,Espèces,Argent,26,Faible
+26-35,Ouest,Biennal,Rarement,Enterprise,Carte,Or,16,Très Élevé
+36-45,Ouest,Mensuel,Jamais,Enterprise,Chèque,Nouveau,28,Moyen
+46-60,Est,Annuel,Rarement,Enterprise,Chèque,Or,1,Très Élevé
+60+,Sud,Annuel,Jamais,Premium,Carte,Platine,36,Très Élevé
+18-25,Centre,Mensuel,Parfois,Basic,Chèque,Bronze,10,Faible
+60+,Centre,Mensuel,Parfois,Premium,Carte,Bronze,43,Faible
+46-60,Centre,Mensuel,Parfois,Basic,Espèces,Bronze,17,Faible
+46-60,Est,Annuel,Parfois,Basic,Virement,Or,23,Élevé
+46-60,Ouest,Biennal,Rarement,Standard,Espèces,Or,7,Très Élevé
+60+,Est,Annuel,Rarement,Basic,Virement,Argent,44,Élevé
+46-60,Centre,Biennal,Souvent,Basic,Carte,Bronze,7,Faible
+60+,Sud,Annuel,Jamais,Premium,Virement,Argent,44,Élevé
+46-60,Nord,Annuel,Parfois,Basic,Espèces,Bronze,15,Faible
+36-45,Ouest,Mensuel,Rarement,Premium,Virement,Argent,34,Élevé
+46-60,Ouest,Biennal,Jamais,Enterprise,Carte,Argent,46,Élevé
+60+,Est,Annuel,Jamais,Basic,Virement,Platine,45,Très Élevé
+26-35,Ouest,Annuel,Rarement,Basic,Chèque,Argent,4,Très Élevé
+46-60,Centre,Mensuel,Parfois,Premium,Espèces,Or,14,Élevé
+26-35,Centre,Mensuel,Souvent,Enterprise,Chèque,Argent,14,Moyen
+36-45,Est,Biennal,Jamais,Standard,Carte,Bronze,16,Faible
+18-25,Centre,Annuel,Souvent,Enterprise,Virement,Argent,7,Moyen
+36-45,Sud,Biennal,Parfois,Premium,Chèque,Nouveau,32,Moyen
+46-60,Est,Annuel,Parfois,Enterprise,Chèque,Bronze,19,Moyen
+26-35,Sud,Biennal,Souvent,Premium,Virement,Nouveau,2,Élevé
+26-35,Nord,Mensuel,Parfois,Premium,Virement,Bronze,10,Moyen
+60+,Sud,Annuel,Jamais,Standard,Espèces,Or,17,Très Élevé
+26-35,Nord,Biennal,Souvent,Basic,Chèque,Or,37,Faible
+60+,Nord,Mensuel,Parfois,Premium,Chèque,Or,12,Élevé
+18-25,Sud,Mensuel,Souvent,Premium,Carte,Nouveau,6,Faible
+46-60,Est,Biennal,Jamais,Standard,Espèces,Platine,22,Moyen
+60+,Centre,Annuel,Parfois,Premium,Carte,Bronze,32,Élevé
+18-25,Centre,Annuel,Jamais,Basic,Chèque,Or,41,Élevé
+26-35,Nord,Mensuel,Parfois,Standard,Carte,Bronze,20,Faible
+26-35,Nord,Annuel,Rarement,Basic,Chèque,Nouveau,1,Faible
+18-25,Est,Annuel,Parfois,Basic,Chèque,Platine,47,Moyen
+26-35,Ouest,Annuel,Souvent,Standard,Carte,Nouveau,6,Faible
+18-25,Sud,Mensuel,Parfois,Premium,Carte,Bronze,19,Faible
+60+,Nord,Biennal,Jamais,Basic,Virement,Platine,18,Élevé
+60+,Centre,Annuel,Jamais,Basic,Virement,Platine,6,Moyen
+18-25,Est,Mensuel,Parfois,Basic,Virement,Nouveau,45,Faible
+60+,Sud,Mensuel,Souvent,Basic,Chèque,Or,33,Faible
+60+,Est,Biennal,Rarement,Standard,Carte,Bronze,23,Faible
+60+,Sud,Annuel,Souvent,Standard,Espèces,Argent,23,Faible
+36-45,Sud,Annuel,Rarement,Enterprise,Chèque,Argent,26,Élevé
+46-60,Nord,Biennal,Jamais,Enterprise,Espèces,Nouveau,13,Élevé
+26-35,Est,Biennal,Souvent,Basic,Carte,Bronze,7,Faible
+36-45,Est,Mensuel,Rarement,Premium,Chèque,Bronze,15,Moyen
+60+,Centre,Mensuel,Parfois,Basic,Espèces,Nouveau,44,Faible
+18-25,Centre,Biennal,Jamais,Premium,Espèces,Bronze,27,Moyen
+60+,Nord,Annuel,Parfois,Basic,Virement,Or,26,Élevé
+46-60,Nord,Mensuel,Jamais,Enterprise,Virement,Nouveau,33,Moyen
+60+,Ouest,Mensuel,Souvent,Enterprise,Virement,Or,15,Moyen
+18-25,Centre,Annuel,Souvent,Premium,Chèque,Bronze,36,Faible
+46-60,Sud,Mensuel,Jamais,Basic,Carte,Nouveau,45,Faible
+60+,Est,Annuel,Jamais,Premium,Carte,Bronze,27,Moyen
+46-60,Nord,Annuel,Jamais,Enterprise,Virement,Nouveau,5,Faible
+26-35,Est,Annuel,Souvent,Basic,Virement,Bronze,2,Faible
+26-35,Est,Biennal,Rarement,Basic,Virement,Or,33,Élevé
+60+,Ouest,Biennal,Parfois,Premium,Espèces,Or,16,Très Élevé
+46-60,Centre,Biennal,Parfois,Standard,Virement,Bronze,23,Moyen
+18-25,Nord,Annuel,Souvent,Premium,Espèces,Nouveau,38,Faible
+60+,Est,Annuel,Parfois,Enterprise,Carte,Argent,16,Très Élevé
+26-35,Nord,Biennal,Jamais,Enterprise,Chèque,Or,14,Très Élevé
+26-35,Sud,Mensuel,Rarement,Enterprise,Chèque,Or,29,Très Élevé
+60+,Ouest,Annuel,Parfois,Enterprise,Chèque,Argent,26,Moyen
+46-60,Sud,Mensuel,Rarement,Enterprise,Chèque,Bronze,35,Moyen
+26-35,Nord,Mensuel,Jamais,Standard,Espèces,Nouveau,15,Moyen
+46-60,Nord,Annuel,Parfois,Basic,Espèces,Bronze,3,Moyen
+26-35,Centre,Annuel,Souvent,Premium,Virement,Platine,23,Élevé
+26-35,Est,Mensuel,Rarement,Premium,Espèces,Or,29,Moyen
+36-45,Est,Mensuel,Jamais,Enterprise,Virement,Platine,34,Très Élevé
+26-35,Sud,Biennal,Rarement,Premium,Virement,Or,33,Très Élevé
+18-25,Ouest,Biennal,Parfois,Enterprise,Chèque,Or,41,Très Élevé
+60+,Est,Annuel,Parfois,Standard,Espèces,Platine,41,Élevé
+60+,Centre,Biennal,Souvent,Standard,Espèces,Platine,23,Élevé
+46-60,Sud,Biennal,Jamais,Basic,Virement,Bronze,7,Faible
+26-35,Sud,Biennal,Jamais,Standard,Virement,Platine,3,Élevé
+18-25,Centre,Biennal,Souvent,Standard,Carte,Bronze,32,Moyen
+46-60,Ouest,Mensuel,Souvent,Basic,Carte,Bronze,31,Faible
+36-45,Centre,Annuel,Jamais,Premium,Virement,Bronze,18,Moyen
+46-60,Ouest,Biennal,Rarement,Enterprise,Carte,Or,43,Très Élevé
+46-60,Centre,Mensuel,Rarement,Enterprise,Carte,Or,7,Très Élevé
+26-35,Centre,Mensuel,Souvent,Premium,Virement,Platine,41,Élevé
+36-45,Nord,Mensuel,Rarement,Basic,Virement,Or,1,Très Élevé
+46-60,Sud,Biennal,Jamais,Premium,Espèces,Platine,14,Très Élevé
+18-25,Centre,Biennal,Parfois,Standard,Virement,Or,32,Moyen
+18-25,Centre,Annuel,Parfois,Basic,Virement,Nouveau,6,Faible
+60+,Est,Biennal,Rarement,Basic,Chèque,Nouveau,39,Faible
+36-45,Sud,Biennal,Souvent,Basic,Espèces,Platine,10,Moyen
+36-45,Est,Mensuel,Souvent,Enterprise,Espèces,Or,7,Moyen
+60+,Sud,Annuel,Souvent,Premium,Espèces,Or,26,Élevé
+46-60,Est,Biennal,Souvent,Basic,Chèque,Bronze,34,Faible
+36-45,Centre,Biennal,Souvent,Basic,Virement,Argent,30,Moyen
+18-25,Centre,Mensuel,Rarement,Basic,Espèces,Platine,36,Élevé
+18-25,Nord,Mensuel,Parfois,Premium,Espèces,Argent,21,Élevé
+26-35,Est,Biennal,Parfois,Enterprise,Carte,Argent,17,Très Élevé
+36-45,Ouest,Annuel,Rarement,Standard,Espèces,Platine,33,Élevé
+46-60,Nord,Annuel,Souvent,Enterprise,Virement,Or,10,Très Élevé
+60+,Est,Mensuel,Rarement,Basic,Virement,Platine,47,Élevé
+60+,Est,Mensuel,Parfois,Enterprise,Carte,Argent,42,Faible
+46-60,Nord,Biennal,Jamais,Enterprise,Espèces,Or,12,Très Élevé
+26-35,Centre,Mensuel,Rarement,Standard,Espèces,Nouveau,16,Faible
+60+,Est,Biennal,Souvent,Premium,Espèces,Platine,41,Très Élevé
+36-45,Centre,Annuel,Parfois,Premium,Chèque,Platine,32,Très Élevé
+26-35,Nord,Annuel,Parfois,Enterprise,Espèces,Or,15,Très Élevé
+36-45,Centre,Biennal,Parfois,Enterprise,Virement,Nouveau,27,Moyen
+18-25,Sud,Mensuel,Parfois,Premium,Virement,Nouveau,28,Moyen
+26-35,Ouest,Annuel,Souvent,Premium,Chèque,Or,17,Élevé
+60+,Est,Mensuel,Jamais,Standard,Chèque,Bronze,46,Faible
+26-35,Ouest,Annuel,Parfois,Basic,Espèces,Platine,2,Faible
+26-35,Centre,Biennal,Rarement,Enterprise,Carte,Platine,36,Très Élevé
+26-35,Est,Biennal,Jamais,Premium,Chèque,Argent,7,Très Élevé
+26-35,Centre,Biennal,Parfois,Enterprise,Chèque,Or,13,Très Élevé
+36-45,Sud,Annuel,Jamais,Enterprise,Espèces,Argent,15,Très Élevé
+18-25,Nord,Mensuel,Rarement,Premium,Espèces,Argent,25,Moyen
+46-60,Est,Mensuel,Parfois,Standard,Chèque,Nouveau,23,Moyen
+26-35,Sud,Mensuel,Rarement,Enterprise,Carte,Platine,22,Élevé
+60+,Sud,Annuel,Souvent,Standard,Chèque,Argent,26,Faible
+26-35,Est,Annuel,Parfois,Premium,Espèces,Nouveau,33,Moyen
+60+,Centre,Annuel,Parfois,Basic,Espèces,Or,11,Faible
+36-45,Sud,Annuel,Parfois,Basic,Chèque,Argent,10,Moyen
+60+,Ouest,Annuel,Parfois,Enterprise,Carte,Platine,25,Très Élevé
+46-60,Sud,Mensuel,Souvent,Premium,Chèque,Argent,37,Faible
+18-25,Centre,Annuel,Parfois,Standard,Chèque,Or,48,Très Élevé
+60+,Centre,Annuel,Jamais,Enterprise,Espèces,Argent,43,Très Élevé
+60+,Ouest,Mensuel,Parfois,Premium,Carte,Platine,38,Très Élevé
+18-25,Sud,Annuel,Souvent,Premium,Virement,Nouveau,41,Moyen
+46-60,Centre,Mensuel,Parfois,Standard,Carte,Platine,45,Faible
+26-35,Est,Mensuel,Jamais,Enterprise,Chèque,Nouveau,24,Élevé
+60+,Nord,Biennal,Souvent,Premium,Chèque,Bronze,40,Faible
+18-25,Nord,Biennal,Souvent,Premium,Chèque,Platine,46,Élevé
+36-45,Nord,Biennal,Jamais,Premium,Carte,Platine,33,Très Élevé
+18-25,Sud,Biennal,Jamais,Standard,Espèces,Or,17,Élevé
+36-45,Ouest,Annuel,Jamais,Enterprise,Chèque,Argent,24,Très Élevé
+46-60,Centre,Biennal,Jamais,Enterprise,Chèque,Nouveau,37,Très Élevé
+26-35,Est,Mensuel,Jamais,Enterprise,Carte,Nouveau,2,Élevé
+18-25,Est,Annuel,Souvent,Enterprise,Virement,Or,32,Élevé
+60+,Sud,Biennal,Souvent,Basic,Virement,Or,24,Faible
+46-60,Nord,Mensuel,Parfois,Basic,Espèces,Argent,9,Faible
+18-25,Sud,Annuel,Parfois,Enterprise,Espèces,Argent,4,Élevé
+60+,Ouest,Annuel,Rarement,Standard,Chèque,Platine,17,Très Élevé
+18-25,Ouest,Biennal,Parfois,Basic,Carte,Bronze,17,Élevé
+36-45,Centre,Annuel,Parfois,Premium,Chèque,Argent,48,Moyen
+18-25,Centre,Mensuel,Jamais,Basic,Espèces,Or,30,Moyen
+18-25,Ouest,Annuel,Jamais,Premium,Carte,Argent,40,Élevé
+18-25,Ouest,Mensuel,Parfois,Enterprise,Carte,Nouveau,11,Moyen
+46-60,Ouest,Annuel,Rarement,Basic,Espèces,Bronze,21,Faible
+18-25,Sud,Biennal,Jamais,Standard,Virement,Platine,21,Très Élevé
+60+,Ouest,Mensuel,Parfois,Basic,Virement,Nouveau,18,Faible
+36-45,Est,Annuel,Parfois,Basic,Carte,Nouveau,29,Faible
+36-45,Nord,Annuel,Souvent,Basic,Chèque,Bronze,24,Faible
+18-25,Ouest,Annuel,Rarement,Enterprise,Virement,Platine,10,Très Élevé
+46-60,Nord,Mensuel,Souvent,Standard,Chèque,Or,45,Moyen
+46-60,Sud,Mensuel,Rarement,Basic,Virement,Platine,17,Très Élevé
+60+,Nord,Mensuel,Jamais,Standard,Virement,Argent,18,Élevé
+18-25,Sud,Biennal,Rarement,Enterprise,Chèque,Nouveau,42,Élevé
+36-45,Est,Biennal,Parfois,Premium,Espèces,Argent,48,Moyen
+46-60,Sud,Mensuel,Parfois,Basic,Virement,Or,20,Faible
+18-25,Sud,Annuel,Rarement,Standard,Virement,Argent,37,Élevé
+46-60,Centre,Biennal,Rarement,Standard,Chèque,Platine,45,Très Élevé
+46-60,Ouest,Mensuel,Rarement,Enterprise,Espèces,Argent,18,Élevé
+36-45,Ouest,Annuel,Souvent,Basic,Virement,Or,17,Moyen
+26-35,Est,Biennal,Rarement,Premium,Virement,Or,9,Élevé
+60+,Est,Annuel,Jamais,Standard,Espèces,Or,14,Élevé
+60+,Ouest,Annuel,Souvent,Basic,Virement,Platine,49,Moyen
+36-45,Centre,Annuel,Souvent,Premium,Espèces,Or,29,Moyen
+46-60,Ouest,Annuel,Rarement,Standard,Espèces,Nouveau,31,Élevé
+18-25,Centre,Biennal,Jamais,Standard,Chèque,Or,4,Très Élevé
+46-60,Est,Biennal,Souvent,Premium,Carte,Argent,18,Moyen
+36-45,Nord,Biennal,Parfois,Premium,Espèces,Argent,20,Moyen
+60+,Est,Mensuel,Souvent,Enterprise,Chèque,Argent,47,Élevé
+46-60,Est,Biennal,Rarement,Basic,Carte,Platine,43,Moyen
+60+,Sud,Annuel,Jamais,Basic,Virement,Argent,44,Faible
+18-25,Sud,Biennal,Rarement,Enterprise,Carte,Platine,9,Très Élevé
+60+,Sud,Annuel,Parfois,Standard,Espèces,Platine,13,Très Élevé
+60+,Sud,Mensuel,Parfois,Premium,Espèces,Or,15,Élevé
+26-35,Centre,Annuel,Parfois,Premium,Espèces,Nouveau,27,Moyen
+26-35,Ouest,Annuel,Rarement,Premium,Espèces,Or,15,Élevé
+26-35,Nord,Annuel,Souvent,Standard,Espèces,Or,28,Moyen
+60+,Est,Mensuel,Rarement,Premium,Chèque,Platine,37,Très Élevé
+36-45,Centre,Biennal,Jamais,Premium,Espèces,Platine,19,Très Élevé
+60+,Nord,Biennal,Souvent,Enterprise,Chèque,Argent,26,Moyen
+36-45,Centre,Mensuel,Parfois,Standard,Virement,Argent,26,Moyen
+36-45,Centre,Annuel,Rarement,Basic,Espèces,Or,25,Élevé
+26-35,Est,Biennal,Parfois,Enterprise,Espèces,Bronze,26,Élevé
+46-60,Ouest,Mensuel,Parfois,Enterprise,Carte,Bronze,26,Élevé
+18-25,Sud,Biennal,Jamais,Basic,Virement,Argent,46,Élevé
+26-35,Ouest,Mensuel,Souvent,Enterprise,Espèces,Bronze,28,Faible
+26-35,Est,Annuel,Jamais,Standard,Espèces,Argent,49,Faible
+46-60,Est,Biennal,Jamais,Premium,Virement,Platine,18,Très Élevé
+18-25,Est,Mensuel,Jamais,Standard,Chèque,Or,32,Élevé
+60+,Nord,Biennal,Parfois,Basic,Espèces,Nouveau,3,Faible
+60+,Ouest,Biennal,Jamais,Basic,Carte,Or,2,Très Élevé
+26-35,Ouest,Biennal,Jamais,Enterprise,Espèces,Argent,33,Très Élevé
+18-25,Centre,Biennal,Souvent,Standard,Carte,Argent,42,Élevé
+26-35,Centre,Mensuel,Souvent,Standard,Carte,Or,19,Moyen
+36-45,Centre,Annuel,Jamais,Basic,Espèces,Argent,17,Faible
+26-35,Est,Mensuel,Souvent,Standard,Espèces,Bronze,44,Faible
+26-35,Ouest,Mensuel,Souvent,Basic,Carte,Bronze,33,Faible
+60+,Est,Mensuel,Jamais,Standard,Virement,Argent,12,Faible
+60+,Nord,Annuel,Parfois,Standard,Virement,Argent,49,Élevé
+60+,Centre,Biennal,Jamais,Standard,Espèces,Bronze,3,Très Élevé
+36-45,Est,Biennal,Souvent,Basic,Chèque,Argent,43,Faible
+60+,Est,Biennal,Parfois,Enterprise,Virement,Argent,49,Élevé
+18-25,Nord,Annuel,Rarement,Standard,Espèces,Or,26,Élevé
+46-60,Sud,Biennal,Parfois,Basic,Virement,Nouveau,35,Moyen
+18-25,Ouest,Annuel,Souvent,Basic,Chèque,Bronze,8,Faible
+18-25,Sud,Biennal,Parfois,Standard,Espèces,Or,36,Élevé
+60+,Centre,Biennal,Jamais,Standard,Chèque,Nouveau,7,Élevé
+46-60,Est,Mensuel,Rarement,Enterprise,Espèces,Argent,46,Moyen
+46-60,Nord,Annuel,Rarement,Basic,Chèque,Argent,46,Moyen
+46-60,Nord,Mensuel,Rarement,Basic,Virement,Or,36,Moyen
+36-45,Ouest,Mensuel,Souvent,Premium,Virement,Argent,16,Faible
+60+,Sud,Mensuel,Souvent,Basic,Chèque,Platine,24,Faible
+46-60,Ouest,Annuel,Rarement,Enterprise,Chèque,Or,1,Très Élevé
+36-45,Est,Annuel,Parfois,Premium,Chèque,Nouveau,49,Moyen
+26-35,Ouest,Biennal,Rarement,Premium,Espèces,Or,25,Élevé
+26-35,Nord,Mensuel,Parfois,Premium,Virement,Bronze,10,Moyen
+36-45,Nord,Biennal,Parfois,Standard,Espèces,Or,16,Élevé
+36-45,Centre,Mensuel,Souvent,Standard,Virement,Argent,16,Faible
+60+,Centre,Annuel,Parfois,Basic,Carte,Argent,8,Moyen
+60+,Est,Annuel,Rarement,Premium,Espèces,Platine,29,Très Élevé
+26-35,Sud,Annuel,Souvent,Enterprise,Virement,Platine,39,Très Élevé
+46-60,Ouest,Mensuel,Jamais,Standard,Virement,Platine,28,Très Élevé
+26-35,Est,Annuel,Jamais,Enterprise,Espèces,Nouveau,6,Très Élevé
+46-60,Centre,Mensuel,Souvent,Enterprise,Espèces,Platine,16,Très Élevé
+46-60,Ouest,Biennal,Rarement,Standard,Virement,Nouveau,20,Élevé
+60+,Centre,Mensuel,Jamais,Standard,Espèces,Platine,16,Élevé
+18-25,Ouest,Biennal,Jamais,Standard,Chèque,Nouveau,7,Moyen
+18-25,Sud,Mensuel,Parfois,Standard,Espèces,Or,41,Faible
+36-45,Est,Biennal,Parfois,Premium,Espèces,Or,14,Très Élevé
+60+,Ouest,Annuel,Rarement,Premium,Espèces,Argent,43,Très Élevé
+46-60,Nord,Biennal,Souvent,Premium,Virement,Nouveau,26,Moyen
+18-25,Nord,Annuel,Rarement,Premium,Chèque,Bronze,26,Élevé
+46-60,Ouest,Annuel,Souvent,Basic,Carte,Argent,14,Faible
+18-25,Ouest,Biennal,Jamais,Premium,Carte,Or,7,Très Élevé
+18-25,Ouest,Mensuel,Parfois,Standard,Chèque,Nouveau,33,Moyen
+18-25,Nord,Mensuel,Rarement,Enterprise,Chèque,Platine,26,Très Élevé
+60+,Nord,Mensuel,Rarement,Premium,Chèque,Bronze,45,Faible
+26-35,Ouest,Mensuel,Souvent,Basic,Virement,Or,20,Faible
+46-60,Centre,Mensuel,Souvent,Standard,Carte,Argent,3,Faible
+60+,Centre,Annuel,Rarement,Enterprise,Chèque,Nouveau,4,Élevé
+60+,Sud,Mensuel,Souvent,Enterprise,Virement,Bronze,26,Moyen
+60+,Est,Annuel,Rarement,Premium,Carte,Nouveau,11,Moyen
+60+,Centre,Annuel,Rarement,Enterprise,Espèces,Platine,2,Très Élevé
+60+,Nord,Annuel,Rarement,Premium,Virement,Argent,14,Très Élevé
+36-45,Centre,Biennal,Jamais,Premium,Carte,Nouveau,44,Très Élevé
+46-60,Sud,Biennal,Souvent,Standard,Virement,Or,30,Élevé
+60+,Sud,Annuel,Parfois,Standard,Carte,Argent,49,Faible
+46-60,Est,Biennal,Parfois,Basic,Carte,Or,12,Faible
+36-45,Centre,Mensuel,Souvent,Standard,Espèces,Nouveau,26,Faible
+36-45,Nord,Mensuel,Rarement,Standard,Virement,Argent,44,Moyen
+46-60,Nord,Annuel,Parfois,Premium,Chèque,Or,33,Élevé
+18-25,Ouest,Mensuel,Parfois,Standard,Espèces,Platine,13,Moyen
+26-35,Nord,Annuel,Souvent,Premium,Espèces,Platine,14,Très Élevé
+18-25,Est,Annuel,Parfois,Premium,Carte,Nouveau,24,Moyen
+18-25,Est,Mensuel,Rarement,Standard,Chèque,Argent,34,Moyen
+18-25,Nord,Biennal,Souvent,Basic,Virement,Bronze,44,Faible
+60+,Nord,Mensuel,Rarement,Basic,Chèque,Argent,26,Faible
+36-45,Ouest,Mensuel,Parfois,Enterprise,Chèque,Platine,21,Très Élevé
+18-25,Nord,Annuel,Parfois,Enterprise,Chèque,Or,28,Très Élevé
+36-45,Ouest,Annuel,Rarement,Standard,Chèque,Bronze,48,Faible
+46-60,Ouest,Annuel,Jamais,Basic,Chèque,Nouveau,36,Faible
+26-35,Nord,Annuel,Parfois,Premium,Carte,Bronze,40,Élevé
+46-60,Sud,Biennal,Jamais,Enterprise,Carte,Nouveau,2,Élevé
+46-60,Sud,Biennal,Parfois,Premium,Espèces,Bronze,42,Moyen
+60+,Ouest,Biennal,Jamais,Enterprise,Carte,Nouveau,9,Élevé
+26-35,Nord,Annuel,Jamais,Standard,Espèces,Nouveau,23,Faible
+46-60,Sud,Annuel,Jamais,Basic,Espèces,Bronze,15,Faible
+46-60,Nord,Annuel,Rarement,Enterprise,Virement,Bronze,13,Moyen
+26-35,Nord,Biennal,Jamais,Basic,Chèque,Nouveau,23,Moyen
+26-35,Nord,Annuel,Jamais,Premium,Carte,Platine,17,Très Élevé
+46-60,Centre,Mensuel,Jamais,Standard,Virement,Bronze,48,Faible
+26-35,Nord,Mensuel,Parfois,Basic,Carte,Argent,2,Faible
+46-60,Centre,Annuel,Jamais,Standard,Espèces,Or,20,Très Élevé
+46-60,Ouest,Mensuel,Parfois,Basic,Carte,Nouveau,20,Faible
+60+,Sud,Mensuel,Jamais,Premium,Chèque,Nouveau,46,Élevé
+18-25,Sud,Biennal,Jamais,Premium,Espèces,Or,3,Très Élevé
+46-60,Sud,Annuel,Rarement,Standard,Espèces,Platine,12,Très Élevé
+36-45,Sud,Annuel,Parfois,Premium,Virement,Or,40,Élevé
+18-25,Sud,Biennal,Jamais,Enterprise,Chèque,Bronze,2,Élevé
+18-25,Sud,Mensuel,Parfois,Basic,Espèces,Or,36,Faible
+18-25,Sud,Mensuel,Parfois,Premium,Chèque,Nouveau,14,Très Élevé
+60+,Ouest,Annuel,Souvent,Enterprise,Carte,Or,16,Très Élevé
+46-60,Nord,Mensuel,Rarement,Standard,Chèque,Argent,19,Moyen
+60+,Est,Biennal,Rarement,Enterprise,Espèces,Bronze,34,Très Élevé
+46-60,Centre,Biennal,Rarement,Standard,Virement,Or,44,Très Élevé
+60+,Est,Annuel,Souvent,Standard,Espèces,Nouveau,46,Élevé
+60+,Est,Biennal,Souvent,Basic,Chèque,Bronze,6,Faible
+36-45,Nord,Biennal,Rarement,Basic,Chèque,Nouveau,13,Moyen
+60+,Nord,Annuel,Souvent,Enterprise,Espèces,Platine,36,Élevé
+26-35,Nord,Biennal,Souvent,Basic,Chèque,Argent,22,Faible
+36-45,Sud,Biennal,Souvent,Basic,Carte,Platine,18,Moyen
+60+,Ouest,Biennal,Rarement,Basic,Espèces,Argent,12,Élevé
+18-25,Sud,Mensuel,Rarement,Enterprise,Virement,Or,30,Élevé
+26-35,Ouest,Annuel,Rarement,Premium,Espèces,Bronze,40,Moyen
+26-35,Ouest,Annuel,Souvent,Basic,Carte,Or,7,Moyen
+26-35,Est,Annuel,Rarement,Basic,Carte,Argent,32,Moyen
+36-45,Est,Mensuel,Souvent,Enterprise,Carte,Argent,48,Moyen
+60+,Ouest,Mensuel,Jamais,Premium,Carte,Argent,19,Élevé
+60+,Ouest,Annuel,Souvent,Basic,Carte,Nouveau,6,Faible
+18-25,Sud,Mensuel,Parfois,Standard,Virement,Bronze,20,Faible
+18-25,Sud,Annuel,Rarement,Enterprise,Chèque,Or,27,Élevé
+26-35,Est,Mensuel,Rarement,Basic,Carte,Or,43,Faible
+18-25,Nord,Biennal,Parfois,Basic,Carte,Platine,37,Élevé
+36-45,Ouest,Biennal,Souvent,Standard,Espèces,Argent,48,Faible
+60+,Sud,Annuel,Jamais,Standard,Virement,Argent,7,Élevé
+26-35,Est,Mensuel,Parfois,Enterprise,Virement,Argent,5,Moyen
+18-25,Sud,Mensuel,Parfois,Enterprise,Chèque,Or,11,Très Élevé
+36-45,Ouest,Biennal,Souvent,Standard,Virement,Platine,15,Élevé
+36-45,Ouest,Biennal,Rarement,Enterprise,Espèces,Nouveau,3,Très Élevé
+18-25,Centre,Mensuel,Souvent,Standard,Espèces,Bronze,5,Faible
+60+,Nord,Mensuel,Parfois,Basic,Chèque,Nouveau,23,Faible
+18-25,Centre,Mensuel,Parfois,Standard,Espèces,Or,37,Faible
+26-35,Est,Mensuel,Rarement,Standard,Carte,Argent,9,Faible
+18-25,Sud,Mensuel,Rarement,Premium,Carte,Bronze,15,Très Élevé
+36-45,Est,Mensuel,Rarement,Standard,Espèces,Or,3,Élevé
+18-25,Ouest,Annuel,Souvent,Standard,Chèque,Or,29,Élevé
+60+,Centre,Mensuel,Rarement,Premium,Virement,Or,6,Très Élevé
+46-60,Centre,Biennal,Parfois,Enterprise,Chèque,Bronze,17,Élevé
+18-25,Centre,Annuel,Parfois,Premium,Virement,Bronze,26,Faible
+60+,Est,Mensuel,Jamais,Basic,Espèces,Platine,21,Moyen
+60+,Ouest,Biennal,Souvent,Premium,Espèces,Platine,8,Élevé
+36-45,Sud,Annuel,Jamais,Basic,Carte,Nouveau,21,Faible
+60+,Sud,Biennal,Parfois,Enterprise,Virement,Bronze,11,Moyen
+60+,Est,Mensuel,Jamais,Premium,Chèque,Bronze,38,Moyen
+60+,Centre,Mensuel,Parfois,Premium,Espèces,Bronze,8,Élevé
+60+,Nord,Mensuel,Jamais,Enterprise,Chèque,Platine,42,Très Élevé
+26-35,Est,Mensuel,Rarement,Basic,Carte,Or,24,Moyen
+26-35,Est,Annuel,Jamais,Premium,Virement,Argent,35,Élevé
+36-45,Ouest,Annuel,Rarement,Basic,Virement,Platine,14,Faible
+18-25,Sud,Biennal,Rarement,Premium,Espèces,Bronze,14,Élevé
+60+,Est,Mensuel,Souvent,Standard,Virement,Platine,10,Faible
+18-25,Est,Biennal,Rarement,Premium,Espèces,Nouveau,12,Élevé
+18-25,Centre,Annuel,Rarement,Enterprise,Carte,Bronze,38,Élevé
+36-45,Centre,Mensuel,Jamais,Enterprise,Virement,Nouveau,44,Moyen
+60+,Nord,Mensuel,Parfois,Basic,Espèces,Bronze,46,Faible
+60+,Ouest,Annuel,Souvent,Premium,Chèque,Platine,34,Élevé
+46-60,Nord,Annuel,Rarement,Basic,Espèces,Or,41,Très Élevé
+18-25,Centre,Annuel,Souvent,Basic,Virement,Argent,10,Faible
+18-25,Sud,Annuel,Jamais,Standard,Carte,Nouveau,17,Moyen
+26-35,Centre,Annuel,Rarement,Standard,Virement,Platine,17,Élevé
+46-60,Ouest,Mensuel,Jamais,Enterprise,Virement,Or,3,Élevé
+26-35,Centre,Annuel,Souvent,Basic,Espèces,Platine,31,Moyen
+26-35,Ouest,Mensuel,Jamais,Enterprise,Chèque,Nouveau,1,Élevé
+26-35,Ouest,Mensuel,Souvent,Premium,Virement,Argent,12,Moyen
+36-45,Ouest,Annuel,Jamais,Basic,Chèque,Platine,39,Très Élevé
+36-45,Ouest,Annuel,Souvent,Basic,Espèces,Bronze,4,Faible
+26-35,Ouest,Mensuel,Parfois,Premium,Chèque,Or,42,Très Élevé
+46-60,Sud,Annuel,Jamais,Premium,Espèces,Platine,13,Très Élevé
+18-25,Nord,Annuel,Jamais,Enterprise,Carte,Or,34,Moyen
+46-60,Est,Annuel,Parfois,Enterprise,Chèque,Bronze,42,Très Élevé
+60+,Nord,Biennal,Parfois,Premium,Chèque,Argent,21,Élevé
+36-45,Ouest,Mensuel,Jamais,Enterprise,Carte,Argent,22,Élevé
+18-25,Sud,Biennal,Parfois,Premium,Chèque,Bronze,4,Élevé
+18-25,Centre,Annuel,Rarement,Basic,Carte,Or,18,Moyen
+60+,Sud,Biennal,Souvent,Basic,Virement,Platine,5,Élevé
+60+,Ouest,Annuel,Souvent,Standard,Espèces,Bronze,19,Faible
+26-35,Sud,Biennal,Souvent,Basic,Carte,Nouveau,2,Moyen
+36-45,Sud,Annuel,Rarement,Premium,Chèque,Or,12,Très Élevé
+36-45,Ouest,Biennal,Parfois,Enterprise,Carte,Argent,17,Très Élevé
+46-60,Sud,Biennal,Parfois,Standard,Chèque,Bronze,10,Faible
+26-35,Est,Biennal,Jamais,Enterprise,Virement,Argent,34,Très Élevé
+26-35,Est,Mensuel,Parfois,Premium,Carte,Or,6,Élevé
+26-35,Sud,Biennal,Jamais,Basic,Virement,Argent,8,Faible
+26-35,Centre,Mensuel,Rarement,Standard,Espèces,Bronze,11,Faible
+36-45,Ouest,Annuel,Souvent,Premium,Chèque,Or,12,Très Élevé
+36-45,Est,Biennal,Souvent,Standard,Chèque,Nouveau,9,Moyen
+26-35,Centre,Annuel,Souvent,Standard,Virement,Bronze,2,Faible
+46-60,Sud,Annuel,Parfois,Basic,Espèces,Platine,8,Faible
+18-25,Centre,Biennal,Jamais,Premium,Carte,Bronze,11,Moyen
+18-25,Nord,Mensuel,Jamais,Enterprise,Carte,Or,36,Élevé
+46-60,Est,Biennal,Rarement,Standard,Chèque,Bronze,10,Faible
+26-35,Sud,Annuel,Parfois,Standard,Virement,Nouveau,21,Moyen
+36-45,Ouest,Annuel,Rarement,Enterprise,Virement,Nouveau,20,Élevé
+18-25,Sud,Biennal,Jamais,Premium,Carte,Platine,48,Très Élevé
+60+,Ouest,Mensuel,Jamais,Standard,Espèces,Argent,8,Faible
+60+,Sud,Mensuel,Souvent,Standard,Espèces,Or,36,Moyen
+46-60,Centre,Annuel,Parfois,Standard,Carte,Or,29,Faible
+26-35,Centre,Annuel,Jamais,Premium,Carte,Argent,42,Élevé
+18-25,Centre,Mensuel,Souvent,Premium,Virement,Nouveau,12,Faible
+26-35,Nord,Biennal,Parfois,Enterprise,Espèces,Nouveau,14,Élevé
+18-25,Ouest,Annuel,Rarement,Premium,Carte,Bronze,48,Élevé
+46-60,Centre,Mensuel,Parfois,Premium,Carte,Platine,21,Très Élevé
+46-60,Nord,Annuel,Parfois,Basic,Chèque,Platine,22,Élevé
+60+,Ouest,Biennal,Jamais,Enterprise,Carte,Platine,21,Très Élevé
+26-35,Sud,Mensuel,Jamais,Standard,Carte,Bronze,44,Moyen
+60+,Nord,Annuel,Parfois,Premium,Espèces,Platine,30,Très Élevé
+26-35,Est,Biennal,Jamais,Standard,Virement,Argent,39,Très Élevé
+60+,Nord,Annuel,Jamais,Standard,Espèces,Bronze,20,Faible
+36-45,Nord,Biennal,Jamais,Basic,Virement,Argent,24,Élevé
+36-45,Ouest,Biennal,Souvent,Premium,Chèque,Bronze,23,Moyen
+36-45,Sud,Mensuel,Souvent,Enterprise,Carte,Platine,7,Moyen
+36-45,Est,Biennal,Parfois,Premium,Chèque,Argent,9,Très Élevé
+18-25,Centre,Annuel,Jamais,Standard,Virement,Argent,1,Élevé
+36-45,Centre,Biennal,Souvent,Enterprise,Espèces,Argent,26,Faible
+46-60,Nord,Biennal,Parfois,Premium,Espèces,Bronze,38,Moyen
+46-60,Ouest,Mensuel,Jamais,Standard,Chèque,Or,38,Élevé
+18-25,Ouest,Biennal,Rarement,Standard,Virement,Platine,44,Très Élevé
+36-45,Centre,Biennal,Jamais,Basic,Chèque,Argent,22,Très Élevé
+36-45,Est,Annuel,Jamais,Basic,Chèque,Or,44,Très Élevé
+36-45,Sud,Mensuel,Souvent,Basic,Carte,Platine,10,Faible
+60+,Est,Mensuel,Parfois,Standard,Chèque,Platine,6,Moyen
+26-35,Sud,Mensuel,Parfois,Premium,Carte,Argent,17,Moyen
+60+,Centre,Biennal,Souvent,Basic,Carte,Argent,38,Faible
+26-35,Sud,Mensuel,Jamais,Premium,Espèces,Bronze,24,Moyen
+36-45,Ouest,Biennal,Rarement,Basic,Carte,Or,10,Faible
+36-45,Nord,Biennal,Jamais,Enterprise,Carte,Or,8,Très Élevé
+60+,Nord,Annuel,Jamais,Enterprise,Espèces,Argent,21,Très Élevé
+60+,Centre,Annuel,Rarement,Basic,Chèque,Platine,6,Élevé
+26-35,Ouest,Annuel,Souvent,Standard,Virement,Argent,21,Moyen
+46-60,Est,Annuel,Parfois,Basic,Virement,Platine,39,Moyen
+26-35,Ouest,Annuel,Souvent,Basic,Virement,Platine,24,Faible
+60+,Nord,Biennal,Souvent,Standard,Chèque,Argent,33,Faible
+60+,Nord,Biennal,Jamais,Enterprise,Carte,Nouveau,18,Moyen
+18-25,Ouest,Mensuel,Parfois,Premium,Virement,Or,28,Moyen
+60+,Ouest,Biennal,Parfois,Basic,Chèque,Platine,32,Moyen
+18-25,Nord,Biennal,Souvent,Standard,Carte,Platine,12,Très Élevé
+46-60,Est,Annuel,Rarement,Basic,Espèces,Nouveau,48,Moyen
+26-35,Centre,Biennal,Souvent,Standard,Virement,Bronze,42,Faible
+26-35,Centre,Annuel,Rarement,Premium,Carte,Nouveau,27,Faible
+18-25,Ouest,Mensuel,Parfois,Premium,Virement,Nouveau,10,Moyen
+26-35,Centre,Mensuel,Souvent,Enterprise,Virement,Platine,46,Élevé
+60+,Nord,Biennal,Jamais,Standard,Virement,Or,42,Élevé
+36-45,Nord,Mensuel,Souvent,Standard,Carte,Nouveau,32,Faible
+18-25,Ouest,Biennal,Parfois,Enterprise,Chèque,Bronze,42,Élevé
+26-35,Ouest,Mensuel,Jamais,Enterprise,Carte,Argent,26,Moyen
+18-25,Ouest,Annuel,Jamais,Standard,Virement,Nouveau,25,Faible
+18-25,Est,Annuel,Rarement,Enterprise,Carte,Nouveau,11,Élevé
+36-45,Centre,Annuel,Jamais,Premium,Espèces,Bronze,23,Moyen
+60+,Ouest,Annuel,Jamais,Basic,Chèque,Or,34,Moyen
+18-25,Sud,Biennal,Souvent,Premium,Carte,Nouveau,40,Élevé
+26-35,Sud,Mensuel,Parfois,Enterprise,Espèces,Nouveau,23,Faible
+46-60,Nord,Biennal,Rarement,Standard,Chèque,Or,29,Très Élevé
+18-25,Centre,Annuel,Souvent,Standard,Espèces,Bronze,31,Faible
+18-25,Ouest,Biennal,Jamais,Premium,Chèque,Nouveau,7,Élevé
+36-45,Sud,Mensuel,Jamais,Standard,Carte,Or,40,Élevé
+60+,Centre,Biennal,Rarement,Enterprise,Espèces,Nouveau,33,Élevé
+46-60,Nord,Mensuel,Parfois,Premium,Virement,Argent,21,Moyen
+26-35,Est,Biennal,Rarement,Standard,Espèces,Platine,2,Très Élevé
+46-60,Centre,Mensuel,Souvent,Basic,Chèque,Argent,18,Faible
+26-35,Centre,Mensuel,Rarement,Basic,Carte,Nouveau,47,Élevé
+60+,Est,Annuel,Jamais,Enterprise,Chèque,Bronze,33,Très Élevé
+26-35,Centre,Mensuel,Souvent,Standard,Espèces,Platine,37,Élevé
+36-45,Nord,Annuel,Jamais,Enterprise,Espèces,Argent,34,Très Élevé
+36-45,Nord,Annuel,Parfois,Premium,Virement,Or,20,Élevé
+36-45,Est,Annuel,Jamais,Basic,Carte,Bronze,35,Moyen
+36-45,Ouest,Biennal,Jamais,Premium,Carte,Argent,18,Très Élevé
+46-60,Sud,Biennal,Rarement,Standard,Espèces,Or,46,Élevé
+60+,Ouest,Biennal,Jamais,Enterprise,Carte,Nouveau,24,Très Élevé
+26-35,Centre,Biennal,Souvent,Enterprise,Virement,Or,8,Élevé
+26-35,Sud,Mensuel,Souvent,Enterprise,Chèque,Argent,30,Faible
+36-45,Est,Mensuel,Parfois,Premium,Carte,Argent,44,Faible
+36-45,Est,Biennal,Souvent,Basic,Espèces,Nouveau,10,Faible
+18-25,Sud,Mensuel,Rarement,Premium,Chèque,Or,23,Très Élevé
+60+,Nord,Mensuel,Parfois,Premium,Chèque,Or,49,Moyen
+46-60,Sud,Annuel,Souvent,Standard,Virement,Nouveau,11,Moyen
+26-35,Centre,Annuel,Rarement,Standard,Espèces,Or,2,Moyen
+18-25,Nord,Annuel,Souvent,Standard,Carte,Nouveau,26,Faible
+18-25,Est,Annuel,Souvent,Basic,Espèces,Bronze,36,Faible
+26-35,Sud,Mensuel,Jamais,Basic,Chèque,Argent,33,Moyen
+46-60,Ouest,Biennal,Souvent,Standard,Espèces,Bronze,47,Faible
+18-25,Ouest,Mensuel,Souvent,Standard,Carte,Platine,13,Moyen
+18-25,Centre,Mensuel,Rarement,Basic,Carte,Platine,40,Moyen
+60+,Ouest,Mensuel,Rarement,Enterprise,Virement,Platine,25,Très Élevé
+46-60,Sud,Annuel,Jamais,Basic,Carte,Nouveau,4,Faible
+18-25,Sud,Annuel,Souvent,Basic,Carte,Or,42,Moyen
+46-60,Ouest,Annuel,Jamais,Basic,Espèces,Bronze,19,Faible
+26-35,Sud,Biennal,Souvent,Standard,Espèces,Bronze,18,Élevé
+36-45,Centre,Mensuel,Parfois,Enterprise,Chèque,Bronze,37,Moyen
+18-25,Nord,Biennal,Parfois,Basic,Virement,Bronze,30,Faible
+60+,Centre,Annuel,Jamais,Standard,Espèces,Platine,19,Moyen
+26-35,Centre,Biennal,Jamais,Premium,Carte,Bronze,23,Élevé
+46-60,Sud,Mensuel,Jamais,Premium,Chèque,Or,16,Moyen
+26-35,Nord,Mensuel,Rarement,Basic,Espèces,Platine,1,Moyen
+18-25,Sud,Annuel,Rarement,Premium,Virement,Bronze,12,Moyen
+46-60,Est,Annuel,Rarement,Enterprise,Virement,Nouveau,24,Très Élevé
+36-45,Sud,Biennal,Jamais,Premium,Chèque,Argent,34,Très Élevé
+26-35,Sud,Annuel,Souvent,Premium,Chèque,Argent,8,Faible
+18-25,Sud,Annuel,Parfois,Enterprise,Chèque,Argent,18,Élevé
+60+,Nord,Mensuel,Jamais,Basic,Chèque,Platine,48,Faible
+46-60,Sud,Annuel,Rarement,Basic,Chèque,Bronze,5,Faible
+26-35,Nord,Annuel,Rarement,Enterprise,Carte,Platine,26,Très Élevé
+26-35,Ouest,Mensuel,Jamais,Enterprise,Carte,Or,30,Très Élevé
+36-45,Est,Mensuel,Jamais,Enterprise,Espèces,Nouveau,13,Très Élevé
+36-45,Nord,Biennal,Rarement,Premium,Virement,Nouveau,19,Élevé
+60+,Ouest,Annuel,Souvent,Enterprise,Carte,Argent,29,Faible
+60+,Nord,Mensuel,Rarement,Standard,Carte,Argent,3,Faible
+18-25,Nord,Biennal,Rarement,Premium,Carte,Argent,26,Élevé
+18-25,Est,Biennal,Jamais,Basic,Espèces,Bronze,40,Moyen
+60+,Centre,Annuel,Souvent,Basic,Chèque,Or,12,Faible
+60+,Centre,Annuel,Rarement,Basic,Espèces,Or,2,Moyen
+46-60,Nord,Biennal,Rarement,Premium,Virement,Or,11,Très Élevé
+36-45,Sud,Mensuel,Parfois,Standard,Virement,Or,44,Moyen
+18-25,Ouest,Biennal,Jamais,Enterprise,Virement,Argent,28,Très Élevé
+36-45,Sud,Annuel,Parfois,Enterprise,Virement,Nouveau,18,Élevé
+36-45,Sud,Mensuel,Parfois,Basic,Carte,Argent,13,Moyen
+60+,Nord,Mensuel,Rarement,Basic,Carte,Or,37,Très Élevé
+46-60,Nord,Biennal,Jamais,Premium,Espèces,Argent,22,Très Élevé
+26-35,Nord,Annuel,Souvent,Standard,Chèque,Or,12,Moyen
+46-60,Nord,Biennal,Rarement,Enterprise,Virement,Platine,2,Très Élevé
+46-60,Centre,Biennal,Souvent,Premium,Espèces,Nouveau,37,Élevé
+36-45,Nord,Biennal,Souvent,Enterprise,Carte,Platine,7,Élevé
+46-60,Centre,Mensuel,Jamais,Basic,Carte,Bronze,26,Moyen
+18-25,Centre,Mensuel,Parfois,Enterprise,Chèque,Argent,26,Moyen
+36-45,Nord,Annuel,Jamais,Standard,Chèque,Bronze,24,Élevé
+18-25,Est,Annuel,Souvent,Standard,Chèque,Argent,12,Moyen
+26-35,Ouest,Biennal,Rarement,Basic,Espèces,Platine,16,Très Élevé
+36-45,Sud,Biennal,Souvent,Standard,Carte,Or,23,Moyen
+26-35,Centre,Biennal,Rarement,Standard,Carte,Or,40,Très Élevé
+36-45,Ouest,Annuel,Rarement,Premium,Chèque,Argent,9,Très Élevé
+60+,Est,Mensuel,Jamais,Enterprise,Virement,Or,32,Très Élevé
+46-60,Sud,Mensuel,Souvent,Basic,Chèque,Platine,15,Moyen
+60+,Sud,Biennal,Parfois,Basic,Espèces,Or,37,Élevé
+26-35,Centre,Biennal,Souvent,Basic,Chèque,Platine,13,Faible
+46-60,Nord,Biennal,Souvent,Basic,Chèque,Bronze,5,Faible
+36-45,Est,Biennal,Parfois,Basic,Espèces,Platine,11,Très Élevé
+46-60,Centre,Annuel,Jamais,Standard,Chèque,Nouveau,10,Élevé
+18-25,Est,Mensuel,Souvent,Premium,Carte,Nouveau,13,Faible
+46-60,Nord,Biennal,Souvent,Basic,Virement,Nouveau,41,Faible
+18-25,Nord,Annuel,Rarement,Premium,Chèque,Argent,46,Élevé
+46-60,Centre,Biennal,Souvent,Premium,Espèces,Argent,15,Élevé
+18-25,Nord,Biennal,Parfois,Standard,Virement,Argent,42,Élevé
+26-35,Ouest,Mensuel,Rarement,Basic,Espèces,Platine,7,Moyen
+60+,Sud,Biennal,Jamais,Standard,Virement,Argent,40,Élevé
+36-45,Centre,Mensuel,Rarement,Basic,Virement,Bronze,28,Élevé
+46-60,Est,Mensuel,Parfois,Standard,Chèque,Nouveau,32,Faible
+60+,Ouest,Mensuel,Parfois,Premium,Carte,Platine,35,Très Élevé
+36-45,Centre,Annuel,Rarement,Basic,Chèque,Nouveau,15,Moyen
+36-45,Nord,Annuel,Jamais,Enterprise,Espèces,Argent,48,Très Élevé
+18-25,Nord,Mensuel,Rarement,Premium,Espèces,Platine,36,Très Élevé
+26-35,Nord,Biennal,Jamais,Enterprise,Virement,Or,21,Très Élevé
+26-35,Nord,Mensuel,Rarement,Premium,Virement,Bronze,6,Moyen
+60+,Est,Biennal,Parfois,Standard,Carte,Argent,1,Moyen
+26-35,Ouest,Mensuel,Souvent,Basic,Chèque,Argent,4,Faible
+46-60,Sud,Biennal,Souvent,Premium,Espèces,Bronze,11,Faible
+26-35,Est,Annuel,Jamais,Standard,Virement,Bronze,44,Très Élevé
+60+,Est,Biennal,Jamais,Basic,Carte,Or,26,Moyen
+26-35,Sud,Mensuel,Jamais,Basic,Espèces,Argent,37,Moyen
+46-60,Sud,Annuel,Parfois,Premium,Virement,Argent,23,Très Élevé
+18-25,Nord,Biennal,Rarement,Basic,Espèces,Nouveau,29,Moyen
+60+,Est,Biennal,Parfois,Premium,Carte,Platine,21,Élevé
+18-25,Centre,Biennal,Souvent,Basic,Carte,Platine,48,Très Élevé
+18-25,Sud,Biennal,Jamais,Enterprise,Espèces,Nouveau,45,Très Élevé
+18-25,Sud,Biennal,Rarement,Standard,Chèque,Platine,45,Très Élevé
+36-45,Ouest,Annuel,Souvent,Enterprise,Espèces,Bronze,49,Moyen
+36-45,Centre,Annuel,Souvent,Premium,Virement,Platine,27,Très Élevé
+18-25,Centre,Annuel,Souvent,Enterprise,Chèque,Platine,39,Moyen
+60+,Sud,Annuel,Parfois,Premium,Virement,Nouveau,40,Moyen
+46-60,Nord,Mensuel,Jamais,Basic,Espèces,Or,13,Élevé
+46-60,Ouest,Annuel,Souvent,Basic,Chèque,Platine,23,Moyen
+26-35,Centre,Biennal,Jamais,Premium,Virement,Platine,16,Très Élevé
+60+,Sud,Biennal,Parfois,Enterprise,Espèces,Or,30,Très Élevé
+36-45,Centre,Annuel,Souvent,Basic,Espèces,Nouveau,4,Faible
+18-25,Ouest,Biennal,Parfois,Standard,Chèque,Or,40,Moyen
+26-35,Ouest,Annuel,Parfois,Basic,Espèces,Nouveau,16,Faible
+46-60,Est,Biennal,Jamais,Standard,Carte,Bronze,31,Moyen
+36-45,Sud,Mensuel,Souvent,Enterprise,Virement,Nouveau,42,Moyen
+36-45,Ouest,Mensuel,Parfois,Standard,Virement,Bronze,25,Faible
+18-25,Est,Annuel,Souvent,Standard,Espèces,Bronze,44,Faible
+46-60,Est,Annuel,Jamais,Standard,Espèces,Nouveau,12,Faible
+60+,Centre,Annuel,Parfois,Standard,Carte,Argent,26,Faible
+36-45,Centre,Biennal,Jamais,Basic,Chèque,Nouveau,37,Moyen
+18-25,Est,Annuel,Souvent,Standard,Espèces,Platine,48,Élevé
+60+,Centre,Mensuel,Souvent,Basic,Espèces,Platine,33,Moyen
+46-60,Ouest,Biennal,Jamais,Standard,Espèces,Argent,28,Très Élevé
+36-45,Nord,Annuel,Rarement,Premium,Espèces,Bronze,9,Élevé
+60+,Ouest,Biennal,Parfois,Enterprise,Virement,Argent,12,Élevé
+60+,Est,Biennal,Souvent,Standard,Espèces,Platine,5,Élevé
+60+,Est,Annuel,Souvent,Premium,Virement,Argent,28,Faible
+36-45,Ouest,Biennal,Parfois,Standard,Espèces,Nouveau,35,Faible
+36-45,Centre,Mensuel,Jamais,Standard,Chèque,Argent,5,Moyen
+26-35,Centre,Mensuel,Jamais,Standard,Carte,Bronze,34,Faible
+46-60,Est,Biennal,Jamais,Premium,Chèque,Nouveau,46,Très Élevé
+18-25,Sud,Annuel,Rarement,Enterprise,Espèces,Or,34,Très Élevé
+60+,Centre,Biennal,Rarement,Premium,Espèces,Platine,13,Très Élevé
+26-35,Ouest,Mensuel,Souvent,Enterprise,Espèces,Platine,39,Très Élevé
+18-25,Centre,Biennal,Jamais,Standard,Chèque,Argent,42,Moyen
+26-35,Ouest,Biennal,Parfois,Basic,Espèces,Nouveau,45,Faible
+36-45,Est,Mensuel,Souvent,Standard,Chèque,Or,48,Faible
+60+,Centre,Biennal,Parfois,Enterprise,Virement,Nouveau,14,Élevé
+18-25,Ouest,Biennal,Souvent,Premium,Carte,Platine,11,Élevé
+18-25,Est,Annuel,Rarement,Standard,Carte,Nouveau,42,Faible
+18-25,Sud,Annuel,Souvent,Premium,Chèque,Or,38,Très Élevé
+18-25,Ouest,Mensuel,Rarement,Premium,Virement,Argent,4,Très Élevé
+18-25,Sud,Mensuel,Souvent,Premium,Chèque,Bronze,33,Moyen
+26-35,Sud,Mensuel,Jamais,Standard,Virement,Nouveau,7,Moyen
+60+,Nord,Annuel,Parfois,Premium,Espèces,Bronze,41,Faible
+36-45,Centre,Mensuel,Jamais,Premium,Virement,Platine,8,Très Élevé
+36-45,Ouest,Mensuel,Souvent,Standard,Virement,Argent,37,Faible
+36-45,Sud,Mensuel,Souvent,Premium,Virement,Argent,10,Faible
+36-45,Nord,Annuel,Souvent,Standard,Carte,Nouveau,43,Faible
+26-35,Est,Biennal,Rarement,Enterprise,Virement,Argent,15,Très Élevé
+46-60,Ouest,Mensuel,Parfois,Enterprise,Espèces,Nouveau,38,Moyen
+60+,Sud,Biennal,Parfois,Enterprise,Espèces,Nouveau,15,Très Élevé
+18-25,Centre,Mensuel,Souvent,Premium,Espèces,Bronze,5,Faible
+46-60,Nord,Biennal,Souvent,Basic,Virement,Argent,29,Faible
+36-45,Sud,Annuel,Rarement,Basic,Chèque,Nouveau,19,Faible
+46-60,Centre,Annuel,Jamais,Premium,Chèque,Bronze,10,Élevé
+60+,Sud,Mensuel,Jamais,Basic,Espèces,Or,12,Faible
+18-25,Ouest,Biennal,Parfois,Standard,Carte,Bronze,4,Très Élevé
+18-25,Ouest,Annuel,Rarement,Basic,Chèque,Bronze,31,Faible
+60+,Ouest,Mensuel,Souvent,Premium,Virement,Nouveau,18,Faible
+60+,Nord,Mensuel,Parfois,Premium,Chèque,Platine,16,Très Élevé
+36-45,Ouest,Annuel,Rarement,Standard,Espèces,Platine,40,Élevé
+18-25,Centre,Annuel,Jamais,Enterprise,Carte,Platine,36,Très Élevé
+46-60,Sud,Mensuel,Rarement,Premium,Chèque,Bronze,25,Élevé
+26-35,Est,Biennal,Jamais,Standard,Chèque,Nouveau,23,Moyen
+26-35,Centre,Biennal,Rarement,Basic,Espèces,Argent,12,Très Élevé
+60+,Centre,Biennal,Parfois,Basic,Carte,Bronze,34,Moyen
+36-45,Ouest,Mensuel,Jamais,Standard,Carte,Bronze,36,Moyen
+26-35,Nord,Annuel,Parfois,Standard,Espèces,Nouveau,37,Moyen
+18-25,Sud,Mensuel,Parfois,Premium,Virement,Or,3,Très Élevé
+60+,Nord,Annuel,Jamais,Basic,Chèque,Bronze,9,Faible
+46-60,Sud,Biennal,Jamais,Standard,Virement,Or,18,Très Élevé
+60+,Sud,Biennal,Souvent,Basic,Chèque,Or,43,Élevé
+46-60,Nord,Annuel,Souvent,Standard,Chèque,Platine,35,Faible
+60+,Centre,Annuel,Souvent,Basic,Virement,Nouveau,34,Faible
+60+,Sud,Mensuel,Parfois,Enterprise,Espèces,Or,41,Élevé
+60+,Nord,Biennal,Parfois,Premium,Espèces,Nouveau,14,Faible
+46-60,Sud,Mensuel,Souvent,Basic,Chèque,Platine,4,Faible
+46-60,Est,Mensuel,Parfois,Enterprise,Espèces,Nouveau,29,Moyen
+60+,Centre,Mensuel,Parfois,Basic,Chèque,Bronze,41,Faible
+26-35,Ouest,Biennal,Jamais,Basic,Espèces,Or,45,Élevé
+36-45,Sud,Mensuel,Jamais,Enterprise,Chèque,Nouveau,15,Moyen
+36-45,Est,Mensuel,Parfois,Basic,Espèces,Argent,28,Moyen
+36-45,Ouest,Mensuel,Souvent,Basic,Carte,Nouveau,42,Faible
+46-60,Ouest,Mensuel,Rarement,Premium,Virement,Or,16,Faible
+46-60,Sud,Mensuel,Souvent,Enterprise,Carte,Platine,12,Élevé
+26-35,Nord,Mensuel,Rarement,Enterprise,Virement,Platine,5,Très Élevé
+36-45,Sud,Biennal,Souvent,Standard,Virement,Or,34,Élevé
+36-45,Est,Mensuel,Jamais,Basic,Chèque,Bronze,42,Faible
+60+,Ouest,Annuel,Parfois,Premium,Virement,Bronze,1,Moyen
+46-60,Sud,Mensuel,Parfois,Basic,Carte,Platine,39,Élevé
+36-45,Nord,Mensuel,Jamais,Basic,Carte,Platine,32,Élevé
+26-35,Sud,Biennal,Rarement,Standard,Espèces,Or,26,Élevé
+26-35,Centre,Biennal,Rarement,Basic,Carte,Bronze,17,Moyen
+36-45,Nord,Annuel,Rarement,Premium,Espèces,Platine,48,Élevé
+46-60,Est,Annuel,Jamais,Premium,Virement,Bronze,27,Moyen
+26-35,Ouest,Biennal,Rarement,Standard,Carte,Platine,24,Élevé
+60+,Sud,Biennal,Jamais,Basic,Virement,Nouveau,35,Élevé
+26-35,Nord,Mensuel,Souvent,Premium,Carte,Argent,46,Moyen
+18-25,Centre,Biennal,Souvent,Basic,Carte,Nouveau,42,Faible
+18-25,Nord,Annuel,Jamais,Basic,Espèces,Platine,39,Moyen
+46-60,Centre,Mensuel,Parfois,Basic,Virement,Argent,26,Moyen
+36-45,Est,Annuel,Souvent,Standard,Carte,Argent,49,Élevé

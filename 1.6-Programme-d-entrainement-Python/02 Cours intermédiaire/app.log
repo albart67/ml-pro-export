@@ -1,0 +1,9 @@
+2025-04-14 14:19:19,824 - app - INFO - Démarrage de l’application
+2025-04-14 14:19:19,825 - app - DEBUG - Initialisation des composants
+2025-04-14 14:19:19,826 - app - CRITICAL - Échec critique au démarrage : Composant non trouvé
+Traceback (most recent call last):
+  File "/var/folders/7c/qh_f77q909x2hjyg13cbq0600000gn/T/ipykernel_28688/2452878516.py", line 25, in demarrer
+    self._initialiser()
+  File "/var/folders/7c/qh_f77q909x2hjyg13cbq0600000gn/T/ipykernel_28688/2452878516.py", line 34, in _initialiser
+    raise RuntimeError("Composant non trouvé")
+RuntimeError: Composant non trouvé
